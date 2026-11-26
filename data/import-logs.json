@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1795657025260-683kn6",
+    "runAt": "2026-11-26T01:37:05.259Z",
+    "triggerType": "cli",
+    "status": "success",
+    "issueKey": "2026-11-24",
+    "issueTitle": "2026年11月第4周",
+    "projectsTotal": 20,
+    "projectsAdded": 11,
+    "projectsUpdated": 9,
+    "message": "成功导入 2026年11月第4周（共 20 个项目，新增 11，更新 9）"
+  },
+  {
+    "id": "1795657024934-l6f5hr",
+    "runAt": "2026-11-26T01:37:04.931Z",
+    "triggerType": "cli",
+    "status": "success",
+    "issueKey": "2026-11-16",
+    "issueTitle": "2026年11月第3周",
+    "projectsTotal": 20,
+    "projectsAdded": 20,
+    "projectsUpdated": 0,
+    "message": "成功导入 2026年11月第3周（共 20 个项目，新增 20，更新 0）"
+  }
+]

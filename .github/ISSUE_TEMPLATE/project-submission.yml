@@ -1,0 +1,57 @@
+name: 开源项目自荐投稿
+description: 提交你的公开开源项目，审核通过后将在 OpenWeekly 首发亮相
+title: "[自荐] owner/repo - 一句话项目定位"
+labels: ["submission"]
+body:
+  - type: input
+    id: repo_url
+    attributes:
+      label: 仓库地址
+      description: 请填写公开可访问的 GitHub 仓库完整 URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 所属分类
+      options:
+        - AI Agent
+        - AI
+        - 开发工具
+        - 前端
+        - 后端
+        - 数据库
+        - 效率工具
+        - 其他
+      default: 2
+    validations:
+      required: true
+
+  - type: input
+    id: tagline
+    attributes:
+      label: 一句话定位
+      description: 简明扼要说明项目解决什么问题、适合谁使用
+    validations:
+      required: true
+
+  - type: textarea
+    id: highlights
+    attributes:
+      label: 核心亮点
+      description: 请列出至少 2 条核心亮点或与同类工具的差异
+      placeholder: |
+        - 亮点一：...
+        - 亮点二：...
+    validations:
+      required: true
+
+  - type: input
+    id: author_github
+    attributes:
+      label: 开发者 GitHub
+      description: 选填，填写作者 GitHub 用户名（如 @yourname）
+    validations:
+      required: false
