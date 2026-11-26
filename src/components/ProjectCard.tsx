@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowUpRight, Calendar, Star, TrendingUp } from 'lucide-react';
+import { ArrowUpRight, Calendar, Star, TrendingUp, User } from 'lucide-react';
 import { formatIssueTitle, MESSAGES } from '@/lib/i18n';
 import type { Project } from '@/lib/types';
 import { usePreferences } from './AppPreferencesProvider';
@@ -75,8 +75,9 @@ export function ProjectCard({
                 {project.name}
               </a>
             </div>
-            <p className="mt-0.5 truncate font-mono text-xs text-zinc-500 dark:text-zinc-400">
-              {project.owner}
+            <p className="mt-0.5 flex items-center gap-1 truncate font-mono text-xs text-zinc-500 dark:text-zinc-400">
+              <User className="h-3 w-3 shrink-0" />
+              <span className="truncate">{project.owner}</span>
             </p>
           </div>
 

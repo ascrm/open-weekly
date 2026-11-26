@@ -322,7 +322,8 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
                           >
                             {item.name}
                           </a>
-                          <span className="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                          <span className="inline-flex items-center gap-1 font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                            <User className="h-3 w-3 shrink-0" />
                             {item.owner}
                           </span>
                         </div>

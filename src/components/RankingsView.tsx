@@ -10,6 +10,7 @@ import {
   Sparkles,
   Star,
   TrendingUp,
+  User,
 } from 'lucide-react';
 import { CATEGORY_LABELS, MESSAGES } from '@/lib/i18n';
 import type { RankedProject, RankingsData } from '@/lib/types';
@@ -248,8 +249,9 @@ export function RankingsView({ rankings }: { rankings: RankingsData | null }) {
                         {item.name}
                       </a>
                     </div>
-                    <p className="mt-0.5 truncate font-mono text-xs text-zinc-500 dark:text-zinc-400">
-                      {item.owner}
+                    <p className="mt-0.5 flex items-center gap-1 truncate font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                      <User className="h-3 w-3 shrink-0" />
+                      <span className="truncate">{item.owner}</span>
                     </p>
                   </div>
 
