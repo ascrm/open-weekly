@@ -81,7 +81,7 @@
     "starsText": "31.4k",
     "weeklyStars": 8254,
     "repoCreatedAt": "2022-09-29",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "使用 Univer Office SDK 构建您自己的 AI 办公室。将编辑、计算、协作和文件处理引入您的产品中，供人员和 AI 代理使用。基于可扩展的开源核心构建。"
   },
   {
@@ -149,7 +149,7 @@
     "starsText": "14.3k",
     "weeklyStars": 3982,
     "repoCreatedAt": "2025-07-08",
-    "language": null,
+    "language": "Python",
     "descriptionZh": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing."
   },
   {
@@ -183,7 +183,7 @@
     "starsText": "13.3k",
     "weeklyStars": 3286,
     "repoCreatedAt": "2026-08-22",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。"
   },
   {
@@ -200,7 +200,7 @@
     "starsText": "18.7k",
     "weeklyStars": 2720,
     "repoCreatedAt": "2026-01-23",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "光标插件规范和官方插件"
   },
   {
@@ -217,7 +217,7 @@
     "starsText": "23.6k",
     "weeklyStars": 2691,
     "repoCreatedAt": "2026-07-19",
-    "language": null,
+    "language": "JavaScript",
     "descriptionZh": "开源健身房和体重追踪器，现已在 App Store（iPhone + Apple Watch）中以 Android APK 形式提供。计划日常活动、记录锻炼、查看哪些肌肉得到了训练、从 Strong/Hevy/FitNotes 导入。自行托管或单独在手机上使用。"
   },
   {
@@ -234,7 +234,7 @@
     "starsText": "11.3k",
     "weeklyStars": 2683,
     "repoCreatedAt": "2026-01-17",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
   },
   {
@@ -251,7 +251,7 @@
     "starsText": "5.3k",
     "weeklyStars": 2443,
     "repoCreatedAt": "2026-11-16",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "聊天演示"
   },
   {
@@ -268,7 +268,7 @@
     "starsText": "4.2k",
     "weeklyStars": 2218,
     "repoCreatedAt": "2026-11-11",
-    "language": null
+    "language": "JavaScript"
   },
   {
     "repoFullName": "wheresryan22/anatomy",
@@ -301,7 +301,7 @@
     "starsText": "8.9k",
     "weeklyStars": 1920,
     "repoCreatedAt": "2026-11-02",
-    "language": null,
+    "language": "JavaScript",
     "descriptionZh": "244 个像素艺术效果，每一个都是一小段代码。加上克劳德代码技能来创造你自己的。"
   },
   {
@@ -318,7 +318,7 @@
     "starsText": "6.6k",
     "weeklyStars": 1896,
     "repoCreatedAt": "2026-08-31",
-    "language": null,
+    "language": "C++",
     "descriptionZh": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
   },
   {
@@ -335,7 +335,7 @@
     "starsText": "6.4k",
     "weeklyStars": 1864,
     "repoCreatedAt": "2026-11-05",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
   },
   {
@@ -369,7 +369,7 @@
     "starsText": "39.5k",
     "weeklyStars": 8510,
     "repoCreatedAt": "2026-02-12",
-    "language": null,
+    "language": "Shell",
     "descriptionZh": "将 Claude Code 转变为完整的游戏开发工作室 — 49 个 AI 代理、72 种工作流程技能以及反映真实工作室层次结构的完整协调系统。"
   },
   {
@@ -403,7 +403,7 @@
     "starsText": "8.6k",
     "weeklyStars": 5931,
     "repoCreatedAt": "2026-11-01",
-    "language": null,
+    "language": "Kotlin",
     "descriptionZh": "适用于 Android 的设备上 AI 代理，可运行应用程序和网络来为您完成工作。"
   },
   {
@@ -420,7 +420,7 @@
     "starsText": "7.2k",
     "weeklyStars": 4662,
     "repoCreatedAt": "2026-11-01",
-    "language": null,
+    "language": "C",
     "descriptionZh": "使用 Vulkan 渲染器将《塞尔达传说：王国之泪》静态重新编译到本机 Windows 和 Linux x86-64。不包括游戏文件。"
   },
   {
@@ -470,7 +470,7 @@
     "starsText": "34.7k",
     "weeklyStars": 4291,
     "repoCreatedAt": "2026-06-12",
-    "language": null,
+    "language": "Swift",
     "descriptionZh": "免费开源 macOS 菜单栏工具包。"
   },
   {
@@ -487,7 +487,7 @@
     "starsText": "7k",
     "weeklyStars": 3854,
     "repoCreatedAt": "2026-10-30",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊"
   },
   {
@@ -504,7 +504,7 @@
     "starsText": "8k",
     "weeklyStars": 3776,
     "repoCreatedAt": "2026-10-28",
-    "language": null,
+    "language": "Python",
     "descriptionZh": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。"
   },
   {
@@ -521,7 +521,7 @@
     "starsText": "29.8k",
     "weeklyStars": 3602,
     "repoCreatedAt": "2026-07-30",
-    "language": null,
+    "language": "TypeScript",
     "descriptionZh": "使用人工智能代理克隆任何病毒视频。不仅仅是一个脚本，而是整个工作流程：交换面孔、文字、幕后花絮，在一个命令中发送 100 个变体，并获得 1 亿次观看。"
   }
 ]
