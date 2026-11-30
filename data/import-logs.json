@@ -1,5 +1,17 @@
 [
   {
+    "id": "1796028430368-dktc10",
+    "runAt": "2026-11-30T08:47:09.073Z",
+    "triggerType": "schedule",
+    "status": "success",
+    "issueKey": "2026-11-30",
+    "issueTitle": "2026年11月第5周",
+    "projectsTotal": 20,
+    "projectsAdded": 6,
+    "projectsUpdated": 14,
+    "message": "成功导入 2026年11月第5周（共 20 个项目，新增 6，更新 14）"
+  },
+  {
     "id": "1795657025260-683kn6",
     "runAt": "2026-11-26T01:37:05.259Z",
     "triggerType": "cli",
