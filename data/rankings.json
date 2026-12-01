@@ -1,60 +1,9 @@
 {
-  "updatedAt": "2026-11-30T08:13:49.605Z",
-  "snapshotDate": "2026-11-30",
+  "updatedAt": "2026-12-01T16:01:19.392Z",
+  "snapshotDate": "2026-12-02",
   "darkHorses": [
     {
       "rank": 1,
-      "repoFullName": "storytold/craft-anything",
-      "name": "craft-anything",
-      "owner": "storytold",
-      "githubUrl": "https://github.com/storytold/craft-anything",
-      "description": "Craft Anything: understand how any software works, and craft your own.",
-      "descriptionZh": "制作任何东西：了解任何软件的工作原理，并制作自己的软件。",
-      "category": "后端",
-      "stars": 45937,
-      "starsText": "45.9k",
-      "forks": 9049,
-      "language": "Rust",
-      "topics": [],
-      "createdAt": "2026-10-31",
-      "weeklyStars": 28744
-    },
-    {
-      "rank": 2,
-      "repoFullName": "deepseek-ai/dsh-superagent-prototype",
-      "name": "dsh-superagent-prototype",
-      "owner": "deepseek-ai",
-      "githubUrl": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-      "description": "Towards a More Autonomous Agent System",
-      "descriptionZh": "迈向更加自主的代理系统",
-      "category": "AI Agent",
-      "stars": 24843,
-      "starsText": "24.8k",
-      "forks": 3141,
-      "language": "TypeScript",
-      "topics": [],
-      "createdAt": "2026-10-31",
-      "weeklyStars": 7950
-    },
-    {
-      "rank": 3,
-      "repoFullName": "marvisak/victory",
-      "name": "VIctory",
-      "owner": "Marvisak",
-      "githubUrl": "https://github.com/Marvisak/VIctory",
-      "description": "An attempt at running GTA VI on PC",
-      "descriptionZh": "尝试在PC上运行GTA VI",
-      "category": "后端",
-      "stars": 14480,
-      "starsText": "14.5k",
-      "forks": 2666,
-      "language": "Rust",
-      "topics": [],
-      "createdAt": "2026-11-23",
-      "weeklyStars": null
-    },
-    {
-      "rank": 4,
       "repoFullName": "libracoder/kiri",
       "name": "kiri",
       "owner": "libracoder",
@@ -62,9 +11,9 @@
       "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
       "descriptionZh": "适用于 macOS、Windows 和 Linux 的小型、快速容器运行时，具有免费的 Ngrok 替代方案",
       "category": "后端",
-      "stars": 14436,
-      "starsText": "14.4k",
-      "forks": 704,
+      "stars": 15010,
+      "starsText": "15k",
+      "forks": 734,
       "language": "Rust",
       "topics": [
         "containers",
@@ -76,10 +25,44 @@
         "windows"
       ],
       "createdAt": "2026-11-02",
-      "weeklyStars": null
+      "weeklyStars": 1569
     },
     {
-      "rank": 5,
+      "rank": 2,
+      "repoFullName": "marvisak/victory",
+      "name": "VIctory",
+      "owner": "Marvisak",
+      "githubUrl": "https://github.com/Marvisak/VIctory",
+      "description": "An attempt at running GTA VI on PC",
+      "descriptionZh": "尝试在PC上运行GTA VI",
+      "category": "后端",
+      "stars": 14663,
+      "starsText": "14.7k",
+      "forks": 2710,
+      "language": "Rust",
+      "topics": [],
+      "createdAt": "2026-11-23",
+      "weeklyStars": 2003
+    },
+    {
+      "rank": 3,
+      "repoFullName": "janestreet/agent_skills",
+      "name": "agent_skills",
+      "owner": "janestreet",
+      "githubUrl": "https://github.com/janestreet/agent_skills",
+      "description": "Agent skills",
+      "descriptionZh": "代理技巧",
+      "category": "AI Agent",
+      "stars": 13368,
+      "starsText": "13.4k",
+      "forks": 922,
+      "language": null,
+      "topics": [],
+      "createdAt": "2026-11-03",
+      "weeklyStars": 1532
+    },
+    {
+      "rank": 4,
       "repoFullName": "minireel/hghub",
       "name": "HGhub",
       "owner": "Minireel",
@@ -87,9 +70,9 @@
       "description": "Plug-in media player",
       "descriptionZh": "插件媒体播放器",
       "category": "后端",
-      "stars": 12432,
-      "starsText": "12.4k",
-      "forks": 9345,
+      "stars": 12545,
+      "starsText": "12.5k",
+      "forks": 9393,
       "language": "Rust",
       "topics": [
         "android",
@@ -100,27 +83,10 @@
         "windows"
       ],
       "createdAt": "2026-11-03",
-      "weeklyStars": 3350
+      "weeklyStars": 606
     },
     {
-      "rank": 6,
-      "repoFullName": "janestreet/agent_skills",
-      "name": "agent_skills",
-      "owner": "janestreet",
-      "githubUrl": "https://github.com/janestreet/agent_skills",
-      "description": "Agent skills",
-      "descriptionZh": "代理技巧",
-      "category": "AI Agent",
-      "stars": 12371,
-      "starsText": "12.4k",
-      "forks": 850,
-      "language": null,
-      "topics": [],
-      "createdAt": "2026-11-03",
-      "weeklyStars": null
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "repoFullName": "erkamyaman/rust-anything",
       "name": "rust-anything",
       "owner": "erkamyaman",
@@ -128,9 +94,9 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
       "descriptionZh": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。",
       "category": "AI Agent",
-      "stars": 11737,
-      "starsText": "11.7k",
-      "forks": 975,
+      "stars": 12461,
+      "starsText": "12.5k",
+      "forks": 1032,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -155,27 +121,10 @@
         "typescript"
       ],
       "createdAt": "2026-11-16",
-      "weeklyStars": 4011
+      "weeklyStars": 2810
     },
     {
-      "rank": 8,
-      "repoFullName": "zortos293/lichii",
-      "name": "Lichii",
-      "owner": "zortos293",
-      "githubUrl": "https://github.com/zortos293/Lichii",
-      "description": "VERY experimental Nintendo Switch 2 emulator",
-      "descriptionZh": "非常实验性的 Nintendo Switch 2 模拟器",
-      "category": "其他",
-      "stars": 10441,
-      "starsText": "10.4k",
-      "forks": 1640,
-      "language": "C++",
-      "topics": [],
-      "createdAt": "2026-10-31",
-      "weeklyStars": 6987
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "repoFullName": "trustno1-coder/victory-nvidia",
       "name": "VIctory-NVIDIA",
       "owner": "trustno1-coder",
@@ -183,9 +132,9 @@
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "descriptionZh": "Victory（Xbox 系列兼容层）针对 NVIDIA RTX 卡进行了调整：Series X 分辨率为 2560x1440，具有 DLSS，RTX 5070 上约为 26-30 fps，DLSS 帧生成 2x-6x，F1 设置菜单和 F3 统计面板，无暗块的开放水域。建立在将多个存储库合并为一个的基础上。不包含游戏文件或 NVIDIA 文件。",
       "category": "后端",
-      "stars": 9912,
-      "starsText": "9.9k",
-      "forks": 3022,
+      "stars": 11339,
+      "starsText": "11.3k",
+      "forks": 3337,
       "language": "Rust",
       "topics": [
         "compatibility-layer",
@@ -199,7 +148,7 @@
       "weeklyStars": null
     },
     {
-      "rank": 10,
+      "rank": 7,
       "repoFullName": "huami1314/gestaltx",
       "name": "GestaltX",
       "owner": "huami1314",
@@ -207,16 +156,16 @@
       "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
       "descriptionZh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具有区域代码调整、设备预设、备份功能。",
       "category": "开发工具",
-      "stars": 9152,
+      "stars": 9204,
       "starsText": "9.2k",
-      "forks": 2785,
+      "forks": 2792,
       "language": "Swift",
       "topics": [],
       "createdAt": "2026-11-09",
       "weeklyStars": null
     },
     {
-      "rank": 11,
+      "rank": 8,
       "repoFullName": "xcl-dev/xcl",
       "name": "xcl",
       "owner": "xcl-dev",
@@ -224,9 +173,9 @@
       "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
       "descriptionZh": "适用于 Windows 的 Xbox 系列兼容层 - 本地运行控制台游戏代码，重新实现控制台系统库并将 RDNA2 着色器重新编译为 DXIL",
       "category": "后端",
-      "stars": 8895,
-      "starsText": "8.9k",
-      "forks": 1248,
+      "stars": 8955,
+      "starsText": "9k",
+      "forks": 1246,
       "language": "Rust",
       "topics": [
         "d3d12",
@@ -235,10 +184,10 @@
         "xbox"
       ],
       "createdAt": "2026-11-20",
-      "weeklyStars": null
+      "weeklyStars": 619
     },
     {
-      "rank": 12,
+      "rank": 9,
       "repoFullName": "4lwayz/portwatch-vi",
       "name": "portwatch-vi",
       "owner": "4lwayz",
@@ -246,16 +195,16 @@
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "descriptionZh": "GTA VI 可以在 PC 上运行吗？社区重新编译和模拟工作的实时跟踪器，每天更新。",
       "category": "效率工具",
-      "stars": 7768,
-      "starsText": "7.8k",
-      "forks": 240,
+      "stars": 8034,
+      "starsText": "8k",
+      "forks": 244,
       "language": "JavaScript",
       "topics": [],
       "createdAt": "2026-11-21",
-      "weeklyStars": null
+      "weeklyStars": 3755
     },
     {
-      "rank": 13,
+      "rank": 10,
       "repoFullName": "kkkkhazix/agent-autoloop",
       "name": "agent-autoloop",
       "owner": "KKKKhazix",
@@ -263,9 +212,9 @@
       "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "descriptionZh": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "category": "AI Agent",
-      "stars": 6878,
-      "starsText": "6.9k",
-      "forks": 1273,
+      "stars": 6978,
+      "starsText": "7k",
+      "forks": 1276,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -283,7 +232,7 @@
       "weeklyStars": 1864
     },
     {
-      "rank": 14,
+      "rank": 11,
       "repoFullName": "deepseek-ai/chat-demo",
       "name": "chat-demo",
       "owner": "deepseek-ai",
@@ -291,16 +240,16 @@
       "description": "Chat Demo",
       "descriptionZh": "聊天演示",
       "category": "AI",
-      "stars": 5567,
+      "stars": 5587,
       "starsText": "5.6k",
-      "forks": 1346,
+      "forks": 1350,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-11-12",
       "weeklyStars": 2443
     },
     {
-      "rank": 15,
+      "rank": 12,
       "repoFullName": "el4cteo/fast-anything",
       "name": "fast-anything",
       "owner": "EL4CTEO",
@@ -308,9 +257,9 @@
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "descriptionZh": "不要用 Rust 重写它。重写缓慢的 5%：分析您的应用程序，使用编码代理移植热门功能，证明它们的行为相同。 Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。",
       "category": "AI Agent",
-      "stars": 4995,
-      "starsText": "5k",
-      "forks": 372,
+      "stars": 5264,
+      "starsText": "5.3k",
+      "forks": 397,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -335,10 +284,10 @@
         "typescript"
       ],
       "createdAt": "2026-11-21",
-      "weeklyStars": null
+      "weeklyStars": 1261
     },
     {
-      "rank": 16,
+      "rank": 13,
       "repoFullName": "afk-surf/xnulinux",
       "name": "xnulinux",
       "owner": "AFK-surf",
@@ -346,16 +295,16 @@
       "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
       "descriptionZh": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）",
       "category": "效率工具",
-      "stars": 4788,
-      "starsText": "4.8k",
-      "forks": 255,
+      "stars": 4919,
+      "starsText": "4.9k",
+      "forks": 268,
       "language": "C",
       "topics": [],
       "createdAt": "2026-11-20",
-      "weeklyStars": null
+      "weeklyStars": 945
     },
     {
-      "rank": 17,
+      "rank": 14,
       "repoFullName": "jenkinwoo/sheeridverify",
       "name": "sheeridVerify",
       "owner": "JenkinWoo",
@@ -363,16 +312,44 @@
       "description": "",
       "descriptionZh": "",
       "category": "其他",
-      "stars": 4689,
+      "stars": 4742,
       "starsText": "4.7k",
-      "forks": 1962,
+      "forks": 1968,
       "language": "JavaScript",
       "topics": [],
       "createdAt": "2026-11-06",
       "weeklyStars": 2218
     },
     {
-      "rank": 18,
+      "rank": 15,
+      "repoFullName": "alesha-pro/llm.asm",
+      "name": "llm.asm",
+      "owner": "alesha-pro",
+      "githubUrl": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "descriptionZh": "Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从头开始的 Mini-GPT 训练器，采用 100% 纯 x86-64 NASM 组件。零 C、零 libc、零依赖。",
+      "category": "AI",
+      "stars": 4482,
+      "starsText": "4.5k",
+      "forks": 694,
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "createdAt": "2026-11-25",
+      "weeklyStars": null
+    },
+    {
+      "rank": 16,
       "repoFullName": "nexu-io/opengame",
       "name": "opengame",
       "owner": "nexu-io",
@@ -380,9 +357,9 @@
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "descriptionZh": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
       "category": "AI Agent",
-      "stars": 3858,
-      "starsText": "3.9k",
-      "forks": 587,
+      "stars": 4452,
+      "starsText": "4.5k",
+      "forks": 686,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -410,35 +387,7 @@
       "weeklyStars": null
     },
     {
-      "rank": 19,
-      "repoFullName": "alesha-pro/llm.asm",
-      "name": "llm.asm",
-      "owner": "alesha-pro",
-      "githubUrl": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "descriptionZh": "Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从头开始的 Mini-GPT 训练器，采用 100% 纯 x86-64 NASM 组件。零 C、零 libc、零依赖。",
-      "category": "AI",
-      "stars": 3853,
-      "starsText": "3.9k",
-      "forks": 597,
-      "language": "Python",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "osdev",
-        "qwen",
-        "transformer",
-        "x86-64"
-      ],
-      "createdAt": "2026-11-25",
-      "weeklyStars": null
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "repoFullName": "reukix/reloc",
       "name": "Reloc",
       "owner": "Reukix",
@@ -446,19 +395,85 @@
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "descriptionZh": "iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA)",
       "category": "其他",
-      "stars": 3693,
-      "starsText": "3.7k",
-      "forks": 816,
+      "stars": 4443,
+      "starsText": "4.4k",
+      "forks": 1224,
       "language": "Swift",
       "topics": [],
       "createdAt": "2026-11-25",
       "weeklyStars": null
+    },
+    {
+      "rank": 18,
+      "repoFullName": "projectleonida/mandy",
+      "name": "mandy",
+      "owner": "ProjectLeonida",
+      "githubUrl": "https://github.com/ProjectLeonida/mandy",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "descriptionZh": "Leonida 的延续，GTA VI 的 Xbox > PC 端口界面",
+      "category": "前端",
+      "stars": 4027,
+      "starsText": "4k",
+      "forks": 854,
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-23",
+      "weeklyStars": null
+    },
+    {
+      "rank": 19,
+      "repoFullName": "gary23w/f-ck_data_brokers",
+      "name": "f-ck_data_brokers",
+      "owner": "gary23w",
+      "githubUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "descriptionZh": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。",
+      "category": "AI Agent",
+      "stars": 3480,
+      "starsText": "3.5k",
+      "forks": 350,
+      "language": "Python",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "createdAt": "2026-11-26",
+      "weeklyStars": null
+    },
+    {
+      "rank": 20,
+      "repoFullName": "fxceless/victory-fork",
+      "name": "victory-fork",
+      "owner": "fxceless",
+      "githubUrl": "https://github.com/fxceless/victory-fork",
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "descriptionZh": "正在进行的胜利分支：让 Xbox 系列游戏在 Windows PC 上渲染和运行。没有游戏文件。",
+      "category": "后端",
+      "stars": 3394,
+      "starsText": "3.4k",
+      "forks": 1004,
+      "language": "Rust",
+      "topics": [],
+      "createdAt": "2026-11-24",
+      "weeklyStars": 296
     }
   ],
   "languages": [
     {
       "language": "Python",
-      "totalCount": 35,
+      "totalCount": 36,
       "items": [
         {
           "rank": 1,
@@ -469,9 +484,9 @@
           "description": "A collective list of free APIs",
           "descriptionZh": "免费 API 集合列表",
           "category": "后端",
-          "stars": 502142,
-          "starsText": "502.1k",
-          "forks": 56593,
+          "stars": 502393,
+          "starsText": "502.4k",
+          "forks": 56649,
           "language": "Python",
           "topics": [
             "api",
@@ -489,7 +504,7 @@
             "software"
           ],
           "createdAt": "2016-03-20",
-          "weeklyStars": null
+          "weeklyStars": 915
         },
         {
           "rank": 2,
@@ -500,9 +515,9 @@
           "description": ":books: Freely available programming books",
           "descriptionZh": "：书籍：免费提供的编程书籍",
           "category": "其他",
-          "stars": 402497,
-          "starsText": "402.5k",
-          "forks": 67302,
+          "stars": 402863,
+          "starsText": "402.9k",
+          "forks": 67327,
           "language": "Python",
           "topics": [
             "books",
@@ -512,7 +527,7 @@
             "resource"
           ],
           "createdAt": "2013-10-11",
-          "weeklyStars": null
+          "weeklyStars": 564
         },
         {
           "rank": 3,
@@ -523,9 +538,9 @@
           "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
           "descriptionZh": "回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表。",
           "category": "其他",
-          "stars": 338045,
-          "starsText": "338k",
-          "forks": 29166,
+          "stars": 338343,
+          "starsText": "338.3k",
+          "forks": 29167,
           "language": "Python",
           "topics": [
             "awesome",
@@ -547,9 +562,9 @@
           "description": "Curated list of project-based tutorials",
           "descriptionZh": "基于项目的教程精选列表",
           "category": "后端",
-          "stars": 290712,
-          "starsText": "290.7k",
-          "forks": 36887,
+          "stars": 290808,
+          "starsText": "290.8k",
+          "forks": 36892,
           "language": "Python",
           "topics": [
             "beginner-project",
@@ -562,7 +577,7 @@
             "webdevelopment"
           ],
           "createdAt": "2017-04-12",
-          "weeklyStars": null
+          "weeklyStars": 305
         },
         {
           "rank": 5,
@@ -573,9 +588,9 @@
           "description": "The agent that grows with you",
           "descriptionZh": "与您共同成长的代理商",
           "category": "AI Agent",
-          "stars": 267100,
-          "starsText": "267.1k",
-          "forks": 60718,
+          "stars": 267465,
+          "starsText": "267.5k",
+          "forks": 60853,
           "language": "Python",
           "topics": [
             "ai",
@@ -593,7 +608,7 @@
             "openai"
           ],
           "createdAt": "2025-07-22",
-          "weeklyStars": null
+          "weeklyStars": 1326
         },
         {
           "rank": 6,
@@ -604,9 +619,9 @@
           "description": "A feature-rich command-line audio/video downloader",
           "descriptionZh": "功能丰富的命令行音频/视频下载器",
           "category": "开发工具",
-          "stars": 211733,
-          "starsText": "211.7k",
-          "forks": 18782,
+          "stars": 212087,
+          "starsText": "212.1k",
+          "forks": 18815,
           "language": "Python",
           "topics": [
             "cli",
@@ -618,7 +633,7 @@
             "yt-dlp"
           ],
           "createdAt": "2020-10-26",
-          "weeklyStars": null
+          "weeklyStars": 1326
         },
         {
           "rank": 7,
@@ -629,9 +644,9 @@
           "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
           "descriptionZh": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
           "category": "其他",
-          "stars": 192045,
-          "starsText": "192k",
-          "forks": 13424,
+          "stars": 192356,
+          "starsText": "192.4k",
+          "forks": 13440,
           "language": "Python",
           "topics": [
             "awesome",
@@ -651,9 +666,9 @@
           "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
           "descriptionZh": "AutoGPT 的愿景是为每个人提供易于使用和构建的人工智能。我们的使命是提供工具，以便您可以专注于重要的事情。",
           "category": "AI Agent",
-          "stars": 188230,
+          "stars": 188245,
           "starsText": "188.2k",
-          "forks": 45822,
+          "forks": 45810,
           "language": "Python",
           "topics": [
             "agentic-ai",
@@ -669,7 +684,7 @@
             "python"
           ],
           "createdAt": "2023-03-16",
-          "weeklyStars": null
+          "weeklyStars": 45
         },
         {
           "rank": 9,
@@ -680,9 +695,9 @@
           "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
           "descriptionZh": "🤗 Transformers：文本、视觉、音频和多模态模型中最先进的机器学习模型的模型定义框架，用于推理和训练。",
           "category": "AI",
-          "stars": 169407,
-          "starsText": "169.4k",
-          "forks": 35341,
+          "stars": 169475,
+          "starsText": "169.5k",
+          "forks": 35361,
           "language": "Python",
           "topics": [
             "audio",
@@ -706,7 +721,7 @@
             "vlm"
           ],
           "createdAt": "2018-10-29",
-          "weeklyStars": null
+          "weeklyStars": 138
         },
         {
           "rank": 10,
@@ -717,9 +732,9 @@
           "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
           "descriptionZh": "在一个协作工作空间上构建 Agentic 工作流程、RAG 管道，并提供丰富的 AI 模型和工具支持。在云、VPC 或自托管上部署，因此团队无需重建堆栈即可从原型转向生产。",
           "category": "AI Agent",
-          "stars": 162135,
-          "starsText": "162.1k",
-          "forks": 25596,
+          "stars": 162231,
+          "starsText": "162.2k",
+          "forks": 25619,
           "language": "Python",
           "topics": [
             "agent",
@@ -743,7 +758,7 @@
             "workflow"
           ],
           "createdAt": "2023-04-12",
-          "weeklyStars": null
+          "weeklyStars": 313
         },
         {
           "rank": 11,
@@ -754,9 +769,9 @@
           "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
           "descriptionZh": "Langflow 是一个强大的工具，用于构建和部署人工智能驱动的代理和工作流程。",
           "category": "AI Agent",
-          "stars": 157028,
-          "starsText": "157k",
-          "forks": 10473,
+          "stars": 157055,
+          "starsText": "157.1k",
+          "forks": 10478,
           "language": "Python",
           "topics": [
             "agents",
@@ -767,7 +782,7 @@
             "react-flow"
           ],
           "createdAt": "2023-02-08",
-          "weeklyStars": null
+          "weeklyStars": 102
         },
         {
           "rank": 12,
@@ -778,9 +793,9 @@
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "descriptionZh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
           "category": "AI Agent",
-          "stars": 156080,
-          "starsText": "156.1k",
-          "forks": 16453,
+          "stars": 156827,
+          "starsText": "156.8k",
+          "forks": 16539,
           "language": "Python",
           "topics": [
             "ai-skills",
@@ -804,7 +819,7 @@
             "windsurf-ai"
           ],
           "createdAt": "2025-11-30",
-          "weeklyStars": null
+          "weeklyStars": 2585
         },
         {
           "rank": 13,
@@ -815,9 +830,9 @@
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
           "descriptionZh": "将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，每条边均已解释，无向量存储。",
           "category": "AI Agent",
-          "stars": 155138,
-          "starsText": "155.1k",
-          "forks": 14943,
+          "stars": 155756,
+          "starsText": "155.8k",
+          "forks": 14987,
           "language": "Python",
           "topics": [
             "ai-agents",
@@ -842,7 +857,7 @@
             "tree-sitter"
           ],
           "createdAt": "2026-04-03",
-          "weeklyStars": null
+          "weeklyStars": 2336
         },
         {
           "rank": 14,
@@ -853,9 +868,9 @@
           "description": "💫 Toolkit to help you get started with SDD or any other process!",
           "descriptionZh": "💫 帮助您开始使用 SDD 或任何其他流程的工具包！",
           "category": "AI",
-          "stars": 153004,
-          "starsText": "153k",
-          "forks": 13742,
+          "stars": 153286,
+          "starsText": "153.3k",
+          "forks": 13769,
           "language": "Python",
           "topics": [
             "ai",
@@ -867,7 +882,7 @@
             "spec-driven"
           ],
           "createdAt": "2025-08-21",
-          "weeklyStars": null
+          "weeklyStars": 1889
         },
         {
           "rank": 15,
@@ -878,9 +893,9 @@
           "description": "The agent engineering platform.",
           "descriptionZh": "代理工程平台。",
           "category": "AI Agent",
-          "stars": 150170,
+          "stars": 150241,
           "starsText": "150.2k",
-          "forks": 25212,
+          "forks": 25218,
           "language": "Python",
           "topics": [
             "agents",
@@ -905,13 +920,399 @@
             "typescript"
           ],
           "createdAt": "2022-10-17",
+          "weeklyStars": 238
+        }
+      ]
+    },
+    {
+      "language": "Rust",
+      "totalCount": 31,
+      "items": [
+        {
+          "rank": 1,
+          "repoFullName": "ultraworkers/claw-code",
+          "name": "claw-code",
+          "owner": "ultraworkers",
+          "githubUrl": "https://github.com/ultraworkers/claw-code",
+          "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+          "descriptionZh": "一个由代理管理的博物馆展览，使用 Rust 和 Gajae-Code / LazyCodex 构建 - 无需人工干预即可开发和维护。",
+          "category": "AI Agent",
+          "stars": 194684,
+          "starsText": "194.7k",
+          "forks": 106970,
+          "language": "Rust",
+          "topics": [],
+          "createdAt": "2026-03-31",
           "weeklyStars": null
+        },
+        {
+          "rank": 2,
+          "repoFullName": "farion1231/cc-switch",
+          "name": "cc-switch",
+          "owner": "farion1231",
+          "githubUrl": "https://github.com/farion1231/cc-switch",
+          "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+          "descriptionZh": "一款跨平台桌面一体式助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io",
+          "category": "AI Agent",
+          "stars": 158481,
+          "starsText": "158.5k",
+          "forks": 10353,
+          "language": "Rust",
+          "topics": [
+            "ai-tools",
+            "claude-code",
+            "codex",
+            "deepseek-harness",
+            "desktop-app",
+            "grok",
+            "grokbuild",
+            "hermes",
+            "kimi-code",
+            "mcp",
+            "open-source",
+            "opencode",
+            "pi",
+            "provider-management",
+            "rust",
+            "skills",
+            "skills-management",
+            "tauri",
+            "wsl-support"
+          ],
+          "createdAt": "2025-08-04",
+          "weeklyStars": 1278
+        },
+        {
+          "rank": 3,
+          "repoFullName": "storytold/photocraft",
+          "name": "photocraft",
+          "owner": "storytold",
+          "githubUrl": "https://github.com/storytold/photocraft",
+          "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+          "descriptionZh": "PhotoCraft：一个用纯 Rust 从头开始​​编写的开源照片编辑器",
+          "category": "后端",
+          "stars": 82454,
+          "starsText": "82.5k",
+          "forks": 14465,
+          "language": "Rust",
+          "topics": [
+            "art",
+            "image-editing",
+            "image-editing-software",
+            "image-editor",
+            "images",
+            "photo-editing",
+            "rust"
+          ],
+          "createdAt": "2026-09-30",
+          "weeklyStars": 936
+        },
+        {
+          "rank": 4,
+          "repoFullName": "storytold/craft-anything",
+          "name": "craft-anything",
+          "owner": "storytold",
+          "githubUrl": "https://github.com/storytold/craft-anything",
+          "description": "Craft Anything: understand how any software works, and craft your own.",
+          "descriptionZh": "制作任何东西：了解任何软件的工作原理，并制作自己的软件。",
+          "category": "后端",
+          "stars": 46797,
+          "starsText": "46.8k",
+          "forks": 9232,
+          "language": "Rust",
+          "topics": [],
+          "createdAt": "2026-10-31",
+          "weeklyStars": 3230
+        },
+        {
+          "rank": 5,
+          "repoFullName": "storytold/pdfcraft",
+          "name": "pdfcraft",
+          "owner": "storytold",
+          "githubUrl": "https://github.com/storytold/pdfcraft",
+          "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+          "descriptionZh": "PdfCraft：用纯 Rust 从头开始​​编写的开源 PDF 阅读器和编辑器",
+          "category": "后端",
+          "stars": 22277,
+          "starsText": "22.3k",
+          "forks": 7902,
+          "language": "Rust",
+          "topics": [
+            "document-processing",
+            "documents",
+            "pdf",
+            "pdf-generation",
+            "pdf-processing",
+            "pdf-tools",
+            "pdf-viewer",
+            "rust"
+          ],
+          "createdAt": "2026-09-30",
+          "weeklyStars": 483
+        },
+        {
+          "rank": 6,
+          "repoFullName": "anefzaoui/misterdownloadmanager",
+          "name": "misterdownloadmanager",
+          "owner": "anefzaoui",
+          "githubUrl": "https://github.com/anefzaoui/misterdownloadmanager",
+          "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+          "descriptionZh": "isterdownloadmanager：终极开源、无尘室下载管理器，使用纯 Rust 从头编写，适用于 Windows、Mac 和 Linux",
+          "category": "前端",
+          "stars": 20274,
+          "starsText": "20.3k",
+          "forks": 1740,
+          "language": "Rust",
+          "topics": [
+            "bittorrent-client",
+            "debrid",
+            "download-accelerator",
+            "download-manager",
+            "downloadmanager",
+            "egui",
+            "file-downloader",
+            "gallery-dl",
+            "idm",
+            "idm-alternative",
+            "internet-download-manager",
+            "m3u8-downloader",
+            "magnet",
+            "playlist-downloader",
+            "real-debrid",
+            "rust",
+            "torrent-client",
+            "video-downloader",
+            "youtube-downloader",
+            "yt-dlp"
+          ],
+          "createdAt": "2026-10-29",
+          "weeklyStars": 2070
+        },
+        {
+          "rank": 7,
+          "repoFullName": "tangency-labs/solidcraft",
+          "name": "solidcraft",
+          "owner": "tangency-labs",
+          "githubUrl": "https://github.com/tangency-labs/solidcraft",
+          "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+          "descriptionZh": "SolidCraft：一个用纯 Rust 构建的开源参数化 3D CAD 应用程序。通过 MCP 实现桌面、Web 和自动化。",
+          "category": "AI Agent",
+          "stars": 19444,
+          "starsText": "19.4k",
+          "forks": 2768,
+          "language": "Rust",
+          "topics": [
+            "3d-modeling",
+            "brep",
+            "cad",
+            "egui",
+            "mcp",
+            "parametric-cad",
+            "rust",
+            "step",
+            "wasm"
+          ],
+          "createdAt": "2026-10-07",
+          "weeklyStars": 1166
+        },
+        {
+          "rank": 8,
+          "repoFullName": "storytold/filmcraft",
+          "name": "filmcraft",
+          "owner": "storytold",
+          "githubUrl": "https://github.com/storytold/filmcraft",
+          "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+          "descriptionZh": "FilmCraft：一款用纯 Rust 从头开始​​编写的开源非线性视频编辑器",
+          "category": "后端",
+          "stars": 19330,
+          "starsText": "19.3k",
+          "forks": 7709,
+          "language": "Rust",
+          "topics": [
+            "art",
+            "rust",
+            "video",
+            "video-editing",
+            "video-editor",
+            "video-processing"
+          ],
+          "createdAt": "2026-09-30",
+          "weeklyStars": 287
+        },
+        {
+          "rank": 9,
+          "repoFullName": "storytold/wordcraft",
+          "name": "wordcraft",
+          "owner": "storytold",
+          "githubUrl": "https://github.com/storytold/wordcraft",
+          "description": "WordCraft: an open-source, clean-room word processor in pure Rust",
+          "descriptionZh": "WordCraft：纯 Rust 语言的开源洁净室文字处理器",
+          "category": "后端",
+          "stars": 18836,
+          "starsText": "18.8k",
+          "forks": 5217,
+          "language": "Rust",
+          "topics": [],
+          "createdAt": "2026-10-07",
+          "weeklyStars": 255
+        },
+        {
+          "rank": 10,
+          "repoFullName": "storytold/lightcraft",
+          "name": "lightcraft",
+          "owner": "storytold",
+          "githubUrl": "https://github.com/storytold/lightcraft",
+          "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+          "descriptionZh": "LightCraft：一款用纯 Rust 从头开始​​编写的开源非破坏性照片编辑器",
+          "category": "后端",
+          "stars": 16616,
+          "starsText": "16.6k",
+          "forks": 6253,
+          "language": "Rust",
+          "topics": [
+            "art",
+            "photography",
+            "raw",
+            "raw-editor",
+            "raw-processing",
+            "rust"
+          ],
+          "createdAt": "2026-09-30",
+          "weeklyStars": 195
+        },
+        {
+          "rank": 11,
+          "repoFullName": "libracoder/kiri",
+          "name": "kiri",
+          "owner": "libracoder",
+          "githubUrl": "https://github.com/libracoder/kiri",
+          "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+          "descriptionZh": "适用于 macOS、Windows 和 Linux 的小型、快速容器运行时，具有免费的 Ngrok 替代方案",
+          "category": "后端",
+          "stars": 15010,
+          "starsText": "15k",
+          "forks": 734,
+          "language": "Rust",
+          "topics": [
+            "containers",
+            "docker",
+            "kubernetes",
+            "linux",
+            "macos",
+            "oci",
+            "windows"
+          ],
+          "createdAt": "2026-11-02",
+          "weeklyStars": 1569
+        },
+        {
+          "rank": 12,
+          "repoFullName": "marvisak/victory",
+          "name": "VIctory",
+          "owner": "Marvisak",
+          "githubUrl": "https://github.com/Marvisak/VIctory",
+          "description": "An attempt at running GTA VI on PC",
+          "descriptionZh": "尝试在PC上运行GTA VI",
+          "category": "后端",
+          "stars": 14663,
+          "starsText": "14.7k",
+          "forks": 2710,
+          "language": "Rust",
+          "topics": [],
+          "createdAt": "2026-11-23",
+          "weeklyStars": 2003
+        },
+        {
+          "rank": 13,
+          "repoFullName": "minireel/hghub",
+          "name": "HGhub",
+          "owner": "Minireel",
+          "githubUrl": "https://github.com/Minireel/HGhub",
+          "description": "Plug-in media player",
+          "descriptionZh": "插件媒体播放器",
+          "category": "后端",
+          "stars": 12545,
+          "starsText": "12.5k",
+          "forks": 9393,
+          "language": "Rust",
+          "topics": [
+            "android",
+            "drama",
+            "free",
+            "movie-web-app",
+            "reels",
+            "windows"
+          ],
+          "createdAt": "2026-11-03",
+          "weeklyStars": 606
+        },
+        {
+          "rank": 14,
+          "repoFullName": "erkamyaman/rust-anything",
+          "name": "rust-anything",
+          "owner": "erkamyaman",
+          "githubUrl": "https://github.com/erkamyaman/rust-anything",
+          "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+          "descriptionZh": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。",
+          "category": "AI Agent",
+          "stars": 12461,
+          "starsText": "12.5k",
+          "forks": 1032,
+          "language": "Rust",
+          "topics": [
+            "agent-skills",
+            "claude-code",
+            "cli",
+            "code-migration",
+            "codex",
+            "ffi",
+            "golang",
+            "java",
+            "javascript",
+            "mcp",
+            "migration",
+            "napi",
+            "performance",
+            "porting",
+            "pyo3",
+            "python",
+            "rewrite",
+            "ruby",
+            "rust",
+            "typescript"
+          ],
+          "createdAt": "2026-11-16",
+          "weeklyStars": 2810
+        },
+        {
+          "rank": 15,
+          "repoFullName": "storytold/vectorcraft",
+          "name": "vectorcraft",
+          "owner": "storytold",
+          "githubUrl": "https://github.com/storytold/vectorcraft",
+          "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
+          "descriptionZh": "VectorCraft：一个用纯 Rust 从头开始​​编写的开源矢量艺术工具",
+          "category": "前端",
+          "stars": 12238,
+          "starsText": "12.2k",
+          "forks": 5770,
+          "language": "Rust",
+          "topics": [
+            "art",
+            "rust",
+            "rust-lang",
+            "svg",
+            "svg-editor",
+            "vector-graphics"
+          ],
+          "createdAt": "2026-09-30",
+          "weeklyStars": 129
         }
       ]
     },
     {
       "language": "TypeScript",
-      "totalCount": 29,
+      "totalCount": 28,
       "items": [
         {
           "rank": 1,
@@ -922,9 +1323,9 @@
           "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
           "descriptionZh": "使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。",
           "category": "AI Agent",
-          "stars": 483846,
-          "starsText": "483.8k",
-          "forks": 117354,
+          "stars": 485731,
+          "starsText": "485.7k",
+          "forks": 117703,
           "language": "TypeScript",
           "topics": [
             "agent-skills",
@@ -949,7 +1350,7 @@
             "typescript"
           ],
           "createdAt": "2026-04-14",
-          "weeklyStars": null
+          "weeklyStars": 7152
         },
         {
           "rank": 2,
@@ -960,9 +1361,9 @@
           "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
           "descriptionZh": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
           "category": "前端",
-          "stars": 459751,
+          "stars": 459809,
           "starsText": "459.8k",
-          "forks": 47355,
+          "forks": 47353,
           "language": "TypeScript",
           "topics": [
             "careers",
@@ -982,7 +1383,7 @@
             "teachers"
           ],
           "createdAt": "2014-12-24",
-          "weeklyStars": null
+          "weeklyStars": 165
         },
         {
           "rank": 3,
@@ -993,9 +1394,9 @@
           "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
           "descriptionZh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
           "category": "AI",
-          "stars": 395448,
-          "starsText": "395.4k",
-          "forks": 83028,
+          "stars": 395502,
+          "starsText": "395.5k",
+          "forks": 83048,
           "language": "TypeScript",
           "topics": [
             "ai",
@@ -1007,7 +1408,7 @@
             "personal"
           ],
           "createdAt": "2025-11-24",
-          "weeklyStars": null
+          "weeklyStars": 266
         },
         {
           "rank": 4,
@@ -1018,9 +1419,9 @@
           "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
           "descriptionZh": "交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。",
           "category": "前端",
-          "stars": 373053,
+          "stars": 373143,
           "starsText": "373.1k",
-          "forks": 45522,
+          "forks": 45533,
           "language": "TypeScript",
           "topics": [
             "angular-roadmap",
@@ -1043,7 +1444,7 @@
             "vue-roadmap"
           ],
           "createdAt": "2017-03-15",
-          "weeklyStars": null
+          "weeklyStars": 352
         },
         {
           "rank": 5,
@@ -1054,9 +1455,9 @@
           "description": "DeepSeek Harness: Everything is a Plugin.",
           "descriptionZh": "DeepSeek Harness：一切都是插件。",
           "category": "AI Agent",
-          "stars": 288991,
-          "starsText": "289k",
-          "forks": 36150,
+          "stars": 289628,
+          "starsText": "289.6k",
+          "forks": 36266,
           "language": "TypeScript",
           "topics": [
             "ai-agents",
@@ -1065,7 +1466,7 @@
             "dsh-plugin"
           ],
           "createdAt": "2026-08-13",
-          "weeklyStars": null
+          "weeklyStars": 2504
         },
         {
           "rank": 6,
@@ -1076,13 +1477,13 @@
           "description": "The open source coding agent.",
           "descriptionZh": "开源编码代理。",
           "category": "AI Agent",
-          "stars": 230081,
-          "starsText": "230.1k",
-          "forks": 31373,
+          "stars": 230422,
+          "starsText": "230.4k",
+          "forks": 31440,
           "language": "TypeScript",
           "topics": [],
           "createdAt": "2025-04-30",
-          "weeklyStars": null
+          "weeklyStars": 1206
         },
         {
           "rank": 7,
@@ -1090,12 +1491,12 @@
           "name": "firecrawl",
           "owner": "firecrawl",
           "githubUrl": "https://github.com/firecrawl/firecrawl",
-          "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-          "descriptionZh": "知识基础设施让您的座席变得更加聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "descriptionZh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
           "category": "AI Agent",
-          "stars": 213228,
-          "starsText": "213.2k",
-          "forks": 11332,
+          "stars": 214257,
+          "starsText": "214.3k",
+          "forks": 11407,
           "language": "TypeScript",
           "topics": [
             "ai",
@@ -1119,7 +1520,7 @@
             "webscraping"
           ],
           "createdAt": "2024-04-15",
-          "weeklyStars": null
+          "weeklyStars": 4130
         },
         {
           "rank": 8,
@@ -1130,9 +1531,9 @@
           "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
           "descriptionZh": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
           "category": "AI Agent",
-          "stars": 212528,
-          "starsText": "212.5k",
-          "forks": 61703,
+          "stars": 212737,
+          "starsText": "212.7k",
+          "forks": 61720,
           "language": "TypeScript",
           "topics": [
             "ai",
@@ -1157,7 +1558,7 @@
             "workflow-automation"
           ],
           "createdAt": "2019-06-22",
-          "weeklyStars": null
+          "weeklyStars": 579
         },
         {
           "rank": 9,
@@ -1168,9 +1569,9 @@
           "description": "Visual Studio Code",
           "descriptionZh": "视觉工作室代码",
           "category": "开发工具",
-          "stars": 195868,
-          "starsText": "195.9k",
-          "forks": 44008,
+          "stars": 195955,
+          "starsText": "196k",
+          "forks": 44685,
           "language": "TypeScript",
           "topics": [
             "editor",
@@ -1180,7 +1581,7 @@
             "visual-studio-code"
           ],
           "createdAt": "2015-09-03",
-          "weeklyStars": null
+          "weeklyStars": 146
         },
         {
           "rank": 10,
@@ -1191,9 +1592,9 @@
           "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
           "descriptionZh": "基于 Tauri 的现代 GUI 客户端，设计用于在 Windows、macOS 和 Linux 中运行，以提供定制的代理体验",
           "category": "后端",
-          "stars": 161570,
-          "starsText": "161.6k",
-          "forks": 11624,
+          "stars": 161881,
+          "starsText": "161.9k",
+          "forks": 11651,
           "language": "TypeScript",
           "topics": [
             "clash",
@@ -1206,7 +1607,7 @@
             "windows"
           ],
           "createdAt": "2023-11-21",
-          "weeklyStars": null
+          "weeklyStars": 1150
         },
         {
           "rank": 11,
@@ -1217,13 +1618,13 @@
           "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
           "descriptionZh": "Claude Code 是一种代理编码工具，它位于您的终端中，了解您的代码库，并通过执行例行任务、解释复杂代码和处理 git 工作流程来帮助您更快地编码 - 所有这些都通过自然语言命令进行。",
           "category": "AI Agent",
-          "stars": 157558,
-          "starsText": "157.6k",
-          "forks": 25110,
+          "stars": 157749,
+          "starsText": "157.7k",
+          "forks": 25132,
           "language": "TypeScript",
           "topics": [],
           "createdAt": "2025-02-22",
-          "weeklyStars": null
+          "weeklyStars": 649
         },
         {
           "rank": 12,
@@ -1234,9 +1635,9 @@
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "descriptionZh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
           "category": "AI Agent",
-          "stars": 146048,
-          "starsText": "146k",
-          "forks": 9368,
+          "stars": 148978,
+          "starsText": "149k",
+          "forks": 9544,
           "language": "TypeScript",
           "topics": [
             "agent-ide",
@@ -1265,6 +1666,29 @@
         },
         {
           "rank": 13,
+          "repoFullName": "iptv-org/iptv",
+          "name": "iptv",
+          "owner": "iptv-org",
+          "githubUrl": "https://github.com/iptv-org/iptv",
+          "description": "Collection of publicly available IPTV channels from all over the world",
+          "descriptionZh": "来自世界各地的公开 IPTV 频道集合",
+          "category": "效率工具",
+          "stars": 145022,
+          "starsText": "145k",
+          "forks": 8666,
+          "language": "TypeScript",
+          "topics": [
+            "iptv",
+            "m3u",
+            "playlist",
+            "streams",
+            "tv"
+          ],
+          "createdAt": "2018-11-14",
+          "weeklyStars": 295
+        },
+        {
+          "rank": 14,
           "repoFullName": "meta/astryx",
           "name": "astryx",
           "owner": "meta",
@@ -1272,16 +1696,16 @@
           "description": "An open source design system that's fully customizable and agent ready",
           "descriptionZh": "完全可定制且可供代理使用的开源设计系统",
           "category": "AI Agent",
-          "stars": 33973,
-          "starsText": "34k",
-          "forks": 2651,
+          "stars": 34270,
+          "starsText": "34.3k",
+          "forks": 2667,
           "language": "TypeScript",
           "topics": [],
           "createdAt": "2026-01-09",
           "weeklyStars": null
         },
         {
-          "rank": 14,
+          "rank": 15,
           "repoFullName": "dream-num/univer",
           "name": "univer",
           "owner": "dream-num",
@@ -1289,9 +1713,9 @@
           "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
           "descriptionZh": "使用 Univer Office SDK 构建您自己的 AI 办公室。将编辑、计算、协作和文件处理引入您的产品中，供人员和 AI 代理使用。基于可扩展的开源核心构建。",
           "category": "AI Agent",
-          "stars": 32186,
-          "starsText": "32.2k",
-          "forks": 2856,
+          "stars": 32304,
+          "starsText": "32.3k",
+          "forks": 2852,
           "language": "TypeScript",
           "topics": [
             "excel",
@@ -1306,427 +1730,13 @@
             "docx"
           ],
           "createdAt": "2022-09-29",
-          "weeklyStars": 8254
-        },
-        {
-          "rank": 15,
-          "repoFullName": "hypit-ai/hypit",
-          "name": "hypit",
-          "owner": "hypit-ai",
-          "githubUrl": "https://github.com/hypit-ai/hypit",
-          "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-          "descriptionZh": "使用人工智能代理克隆任何病毒视频。不仅仅是一个脚本，而是整个工作流程：交换面孔、文字、幕后花絮，在一个命令中发送 100 个变体，并获得 1 亿次观看。",
-          "category": "AI Agent",
-          "stars": 31913,
-          "starsText": "31.9k",
-          "forks": 3779,
-          "language": "TypeScript",
-          "topics": [
-            "agentic-ai",
-            "ai",
-            "ai-agents",
-            "ai-video",
-            "compiler",
-            "dsl",
-            "ffmpeg",
-            "generative-ai",
-            "llm",
-            "programming-language"
-          ],
-          "createdAt": "2026-07-29",
-          "weeklyStars": 3602
-        }
-      ]
-    },
-    {
-      "language": "Rust",
-      "totalCount": 29,
-      "items": [
-        {
-          "rank": 1,
-          "repoFullName": "ultraworkers/claw-code",
-          "name": "claw-code",
-          "owner": "ultraworkers",
-          "githubUrl": "https://github.com/ultraworkers/claw-code",
-          "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-          "descriptionZh": "一个由代理管理的博物馆展览，使用 Rust 和 Gajae-Code / LazyCodex 构建 - 无需人工干预即可开发和维护。",
-          "category": "AI Agent",
-          "stars": 194696,
-          "starsText": "194.7k",
-          "forks": 107004,
-          "language": "Rust",
-          "topics": [],
-          "createdAt": "2026-03-31",
-          "weeklyStars": null
-        },
-        {
-          "rank": 2,
-          "repoFullName": "farion1231/cc-switch",
-          "name": "cc-switch",
-          "owner": "farion1231",
-          "githubUrl": "https://github.com/farion1231/cc-switch",
-          "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-          "descriptionZh": "一款跨平台桌面一体式助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io",
-          "category": "AI Agent",
-          "stars": 158114,
-          "starsText": "158.1k",
-          "forks": 10332,
-          "language": "Rust",
-          "topics": [
-            "ai-tools",
-            "claude-code",
-            "codex",
-            "deepseek-harness",
-            "desktop-app",
-            "grok",
-            "grokbuild",
-            "hermes",
-            "kimi-code",
-            "mcp",
-            "open-source",
-            "opencode",
-            "pi",
-            "provider-management",
-            "rust",
-            "skills",
-            "skills-management",
-            "tauri",
-            "wsl-support"
-          ],
-          "createdAt": "2025-08-04",
-          "weeklyStars": null
-        },
-        {
-          "rank": 3,
-          "repoFullName": "storytold/photocraft",
-          "name": "photocraft",
-          "owner": "storytold",
-          "githubUrl": "https://github.com/storytold/photocraft",
-          "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-          "descriptionZh": "PhotoCraft：一个用纯 Rust 从头开始​​编写的开源照片编辑器",
-          "category": "后端",
-          "stars": 82220,
-          "starsText": "82.2k",
-          "forks": 14431,
-          "language": "Rust",
-          "topics": [
-            "art",
-            "image-editing",
-            "image-editing-software",
-            "image-editor",
-            "images",
-            "photo-editing",
-            "rust"
-          ],
-          "createdAt": "2026-09-30",
-          "weeklyStars": null
-        },
-        {
-          "rank": 4,
-          "repoFullName": "storytold/craft-anything",
-          "name": "craft-anything",
-          "owner": "storytold",
-          "githubUrl": "https://github.com/storytold/craft-anything",
-          "description": "Craft Anything: understand how any software works, and craft your own.",
-          "descriptionZh": "制作任何东西：了解任何软件的工作原理，并制作自己的软件。",
-          "category": "后端",
-          "stars": 45937,
-          "starsText": "45.9k",
-          "forks": 9049,
-          "language": "Rust",
-          "topics": [],
-          "createdAt": "2026-10-31",
-          "weeklyStars": 28744
-        },
-        {
-          "rank": 5,
-          "repoFullName": "storytold/pdfcraft",
-          "name": "pdfcraft",
-          "owner": "storytold",
-          "githubUrl": "https://github.com/storytold/pdfcraft",
-          "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
-          "descriptionZh": "PdfCraft：用纯 Rust 从头开始​​编写的开源 PDF 阅读器和编辑器",
-          "category": "后端",
-          "stars": 22124,
-          "starsText": "22.1k",
-          "forks": 7881,
-          "language": "Rust",
-          "topics": [
-            "document-processing",
-            "documents",
-            "pdf",
-            "pdf-generation",
-            "pdf-processing",
-            "pdf-tools",
-            "pdf-viewer",
-            "rust"
-          ],
-          "createdAt": "2026-09-30",
-          "weeklyStars": null
-        },
-        {
-          "rank": 6,
-          "repoFullName": "anefzaoui/misterdownloadmanager",
-          "name": "misterdownloadmanager",
-          "owner": "anefzaoui",
-          "githubUrl": "https://github.com/anefzaoui/misterdownloadmanager",
-          "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-          "descriptionZh": "isterdownloadmanager：终极开源、无尘室下载管理器，使用纯 Rust 从头编写，适用于 Windows、Mac 和 Linux",
-          "category": "前端",
-          "stars": 19626,
-          "starsText": "19.6k",
-          "forks": 1686,
-          "language": "Rust",
-          "topics": [
-            "bittorrent-client",
-            "debrid",
-            "download-accelerator",
-            "download-manager",
-            "downloadmanager",
-            "egui",
-            "file-downloader",
-            "gallery-dl",
-            "idm",
-            "idm-alternative",
-            "internet-download-manager",
-            "m3u8-downloader",
-            "magnet",
-            "playlist-downloader",
-            "real-debrid",
-            "rust",
-            "torrent-client",
-            "video-downloader",
-            "youtube-downloader",
-            "yt-dlp"
-          ],
-          "createdAt": "2026-10-29",
-          "weeklyStars": null
-        },
-        {
-          "rank": 7,
-          "repoFullName": "storytold/filmcraft",
-          "name": "filmcraft",
-          "owner": "storytold",
-          "githubUrl": "https://github.com/storytold/filmcraft",
-          "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
-          "descriptionZh": "FilmCraft：一款用纯 Rust 从头开始​​编写的开源非线性视频编辑器",
-          "category": "后端",
-          "stars": 19265,
-          "starsText": "19.3k",
-          "forks": 7699,
-          "language": "Rust",
-          "topics": [
-            "art",
-            "rust",
-            "video",
-            "video-editing",
-            "video-editor",
-            "video-processing"
-          ],
-          "createdAt": "2026-09-30",
-          "weeklyStars": null
-        },
-        {
-          "rank": 8,
-          "repoFullName": "tangency-labs/solidcraft",
-          "name": "solidcraft",
-          "owner": "tangency-labs",
-          "githubUrl": "https://github.com/tangency-labs/solidcraft",
-          "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-          "descriptionZh": "SolidCraft：一个用纯 Rust 构建的开源参数化 3D CAD 应用程序。通过 MCP 实现桌面、Web 和自动化。",
-          "category": "AI Agent",
-          "stars": 19196,
-          "starsText": "19.2k",
-          "forks": 2717,
-          "language": "Rust",
-          "topics": [
-            "3d-modeling",
-            "brep",
-            "cad",
-            "egui",
-            "mcp",
-            "parametric-cad",
-            "rust",
-            "step",
-            "wasm"
-          ],
-          "createdAt": "2026-10-07",
-          "weeklyStars": null
-        },
-        {
-          "rank": 9,
-          "repoFullName": "storytold/wordcraft",
-          "name": "wordcraft",
-          "owner": "storytold",
-          "githubUrl": "https://github.com/storytold/wordcraft",
-          "description": "WordCraft: an open-source, clean-room word processor in pure Rust",
-          "descriptionZh": "WordCraft：纯 Rust 语言的开源洁净室文字处理器",
-          "category": "后端",
-          "stars": 18787,
-          "starsText": "18.8k",
-          "forks": 5198,
-          "language": "Rust",
-          "topics": [],
-          "createdAt": "2026-10-07",
-          "weeklyStars": null
-        },
-        {
-          "rank": 10,
-          "repoFullName": "storytold/lightcraft",
-          "name": "lightcraft",
-          "owner": "storytold",
-          "githubUrl": "https://github.com/storytold/lightcraft",
-          "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
-          "descriptionZh": "LightCraft：一款用纯 Rust 从头开始​​编写的开源非破坏性照片编辑器",
-          "category": "后端",
-          "stars": 16577,
-          "starsText": "16.6k",
-          "forks": 6265,
-          "language": "Rust",
-          "topics": [
-            "art",
-            "photography",
-            "raw",
-            "raw-editor",
-            "raw-processing",
-            "rust"
-          ],
-          "createdAt": "2026-09-30",
-          "weeklyStars": null
-        },
-        {
-          "rank": 11,
-          "repoFullName": "marvisak/victory",
-          "name": "VIctory",
-          "owner": "Marvisak",
-          "githubUrl": "https://github.com/Marvisak/VIctory",
-          "description": "An attempt at running GTA VI on PC",
-          "descriptionZh": "尝试在PC上运行GTA VI",
-          "category": "后端",
-          "stars": 14480,
-          "starsText": "14.5k",
-          "forks": 2666,
-          "language": "Rust",
-          "topics": [],
-          "createdAt": "2026-11-23",
-          "weeklyStars": null
-        },
-        {
-          "rank": 12,
-          "repoFullName": "libracoder/kiri",
-          "name": "kiri",
-          "owner": "libracoder",
-          "githubUrl": "https://github.com/libracoder/kiri",
-          "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-          "descriptionZh": "适用于 macOS、Windows 和 Linux 的小型、快速容器运行时，具有免费的 Ngrok 替代方案",
-          "category": "后端",
-          "stars": 14436,
-          "starsText": "14.4k",
-          "forks": 704,
-          "language": "Rust",
-          "topics": [
-            "containers",
-            "docker",
-            "kubernetes",
-            "linux",
-            "macos",
-            "oci",
-            "windows"
-          ],
-          "createdAt": "2026-11-02",
-          "weeklyStars": null
-        },
-        {
-          "rank": 13,
-          "repoFullName": "minireel/hghub",
-          "name": "HGhub",
-          "owner": "Minireel",
-          "githubUrl": "https://github.com/Minireel/HGhub",
-          "description": "Plug-in media player",
-          "descriptionZh": "插件媒体播放器",
-          "category": "后端",
-          "stars": 12432,
-          "starsText": "12.4k",
-          "forks": 9345,
-          "language": "Rust",
-          "topics": [
-            "android",
-            "drama",
-            "free",
-            "movie-web-app",
-            "reels",
-            "windows"
-          ],
-          "createdAt": "2026-11-03",
-          "weeklyStars": 3350
-        },
-        {
-          "rank": 14,
-          "repoFullName": "storytold/vectorcraft",
-          "name": "vectorcraft",
-          "owner": "storytold",
-          "githubUrl": "https://github.com/storytold/vectorcraft",
-          "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
-          "descriptionZh": "VectorCraft：一个用纯 Rust 从头开始​​编写的开源矢量艺术工具",
-          "category": "前端",
-          "stars": 12206,
-          "starsText": "12.2k",
-          "forks": 5763,
-          "language": "Rust",
-          "topics": [
-            "art",
-            "rust",
-            "rust-lang",
-            "svg",
-            "svg-editor",
-            "vector-graphics"
-          ],
-          "createdAt": "2026-09-30",
-          "weeklyStars": null
-        },
-        {
-          "rank": 15,
-          "repoFullName": "erkamyaman/rust-anything",
-          "name": "rust-anything",
-          "owner": "erkamyaman",
-          "githubUrl": "https://github.com/erkamyaman/rust-anything",
-          "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-          "descriptionZh": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。",
-          "category": "AI Agent",
-          "stars": 11737,
-          "starsText": "11.7k",
-          "forks": 975,
-          "language": "Rust",
-          "topics": [
-            "agent-skills",
-            "claude-code",
-            "cli",
-            "code-migration",
-            "codex",
-            "ffi",
-            "golang",
-            "java",
-            "javascript",
-            "mcp",
-            "migration",
-            "napi",
-            "performance",
-            "porting",
-            "pyo3",
-            "python",
-            "rewrite",
-            "ruby",
-            "rust",
-            "typescript"
-          ],
-          "createdAt": "2026-11-16",
-          "weeklyStars": 4011
+          "weeklyStars": 1532
         }
       ]
     },
     {
       "language": "JavaScript",
-      "totalCount": 19,
+      "totalCount": 18,
       "items": [
         {
           "rank": 1,
@@ -1737,9 +1747,9 @@
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "descriptionZh": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。",
           "category": "AI Agent",
-          "stars": 313191,
-          "starsText": "313.2k",
-          "forks": 45983,
+          "stars": 314255,
+          "starsText": "314.3k",
+          "forks": 46109,
           "language": "JavaScript",
           "topics": [
             "ai-agents",
@@ -1752,7 +1762,7 @@
             "productivity"
           ],
           "createdAt": "2026-01-18",
-          "weeklyStars": null
+          "weeklyStars": 3483
         },
         {
           "rank": 2,
@@ -1763,9 +1773,9 @@
           "description": "The library for web and native user interfaces.",
           "descriptionZh": "Web 和本机用户界面的库。",
           "category": "前端",
-          "stars": 252957,
+          "stars": 253010,
           "starsText": "253k",
-          "forks": 51899,
+          "forks": 51900,
           "language": "JavaScript",
           "topics": [
             "declarative",
@@ -1776,7 +1786,7 @@
             "ui"
           ],
           "createdAt": "2013-05-24",
-          "weeklyStars": null
+          "weeklyStars": 37
         },
         {
           "rank": 3,
@@ -1787,9 +1797,9 @@
           "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
           "descriptionZh": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
           "category": "效率工具",
-          "stars": 186617,
+          "stars": 186631,
           "starsText": "186.6k",
-          "forks": 50580,
+          "forks": 50574,
           "language": "JavaScript",
           "topics": [
             "algorithm",
@@ -1802,7 +1812,7 @@
             "system-design"
           ],
           "createdAt": "2018-02-13",
-          "weeklyStars": null
+          "weeklyStars": 38
         },
         {
           "rank": 4,
@@ -1813,9 +1823,9 @@
           "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
           "descriptionZh": "最流行的 HTML、CSS 和 JavaScript 框架，用于在 Web 上开发响应式、移动优先的项目。",
           "category": "前端",
-          "stars": 175121,
+          "stars": 175126,
           "starsText": "175.1k",
-          "forks": 78914,
+          "forks": 78905,
           "language": "JavaScript",
           "topics": [
             "bootstrap",
@@ -1838,9 +1848,9 @@
           "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
           "descriptionZh": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
           "category": "AI Agent",
-          "stars": 159716,
+          "stars": 159746,
           "starsText": "159.7k",
-          "forks": 46084,
+          "forks": 46082,
           "language": "JavaScript",
           "topics": [
             "agent",
@@ -1869,9 +1879,9 @@
           "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
           "descriptionZh": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
           "category": "AI Agent",
-          "stars": 90994,
-          "starsText": "91k",
-          "forks": 2584,
+          "stars": 92084,
+          "starsText": "92.1k",
+          "forks": 2615,
           "language": "JavaScript",
           "topics": [
             "ai-agents",
@@ -1886,10 +1896,38 @@
             "openai-compatible"
           ],
           "createdAt": "2026-09-24",
-          "weeklyStars": null
+          "weeklyStars": 4853
         },
         {
           "rank": 7,
+          "repoFullName": "anil-matcha/open-generative-ai",
+          "name": "Open-Generative-AI",
+          "owner": "Anil-matcha",
+          "githubUrl": "https://github.com/Anil-matcha/Open-Generative-AI",
+          "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+          "descriptionZh": "未经审查的 AI 图像和视频生成器 — 免费的 AI 图像和视频生成工作室，拥有 800 多个模型（Flux、Midjourney、Kling、Sora、Veo）。没有内容过滤器。自托管，麻省理工学院许可。",
+          "category": "AI",
+          "stars": 37228,
+          "starsText": "37.2k",
+          "forks": 7133,
+          "language": "JavaScript",
+          "topics": [
+            "ai-image-generation",
+            "ai-video-generation",
+            "generative-ai",
+            "muapi",
+            "text-to-video",
+            "image-to-video",
+            "kling-ai",
+            "open-source",
+            "sora-alternative",
+            "wan-video"
+          ],
+          "createdAt": "2023-05-09",
+          "weeklyStars": 1019
+        },
+        {
+          "rank": 8,
           "repoFullName": "wheresryan22/anatomy",
           "name": "anatomy",
           "owner": "wheresryan22",
@@ -1897,9 +1935,9 @@
           "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
           "descriptionZh": "一种代理技能，用于创建真实世界机器和复杂系统的详细、交互式等距插图。使用可选的 WebGL 着色器和 3D 效果生成精美的 SVG。",
           "category": "AI Agent",
-          "stars": 29823,
-          "starsText": "29.8k",
-          "forks": 2534,
+          "stars": 29999,
+          "starsText": "30k",
+          "forks": 2550,
           "language": "JavaScript",
           "topics": [
             "agent-skill",
@@ -1908,10 +1946,10 @@
             "vizualization"
           ],
           "createdAt": "2026-10-08",
-          "weeklyStars": 2167
+          "weeklyStars": 769
         },
         {
-          "rank": 8,
+          "rank": 9,
           "repoFullName": "duartesantos8/opengym",
           "name": "openGym",
           "owner": "DuarteSantos8",
@@ -1919,9 +1957,9 @@
           "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
           "descriptionZh": "开源健身房和体重追踪器，现已在 App Store（iPhone + Apple Watch）中以 Android APK 形式提供。计划日常活动、记录锻炼、查看哪些肌肉得到了训练、从 Strong/Hevy/FitNotes 导入。自行托管或单独在手机上使用。",
           "category": "后端",
-          "stars": 24743,
-          "starsText": "24.7k",
-          "forks": 3342,
+          "stars": 25073,
+          "starsText": "25.1k",
+          "forks": 3382,
           "language": "JavaScript",
           "topics": [
             "bodyweight",
@@ -1936,10 +1974,10 @@
             "pwa"
           ],
           "createdAt": "2026-07-18",
-          "weeklyStars": 2691
+          "weeklyStars": 1318
         },
         {
-          "rank": 9,
+          "rank": 10,
           "repoFullName": "heydamir/unslop",
           "name": "unslop",
           "owner": "heydamir",
@@ -1947,16 +1985,16 @@
           "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
           "descriptionZh": "克劳德 (Claude) 的一项技能，可将 Vivicoded、AI 外观的 UI 转变为设计好的界面",
           "category": "AI Agent",
-          "stars": 23715,
-          "starsText": "23.7k",
-          "forks": 1499,
+          "stars": 24701,
+          "starsText": "24.7k",
+          "forks": 1574,
           "language": "JavaScript",
           "topics": [],
           "createdAt": "2026-10-29",
-          "weeklyStars": 13713
+          "weeklyStars": 2932
         },
         {
-          "rank": 10,
+          "rank": 11,
           "repoFullName": "lemomo-ai/lemo-opuscar",
           "name": "lemo-opuscar",
           "owner": "lemomo-ai",
@@ -1964,9 +2002,9 @@
           "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
           "descriptionZh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
           "category": "AI Agent",
-          "stars": 22969,
-          "starsText": "23k",
-          "forks": 3030,
+          "stars": 23567,
+          "starsText": "23.6k",
+          "forks": 3110,
           "language": "JavaScript",
           "topics": [
             "agent-skills",
@@ -1991,10 +2029,10 @@
             "webgl"
           ],
           "createdAt": "2026-09-26",
-          "weeklyStars": null
+          "weeklyStars": 2398
         },
         {
-          "rank": 11,
+          "rank": 12,
           "repoFullName": "kingcharleslzy-ai/dsh-purge",
           "name": "dsh-purge",
           "owner": "kingcharleslzy-ai",
@@ -2002,9 +2040,9 @@
           "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
           "descriptionZh": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
           "category": "AI Agent",
-          "stars": 13876,
-          "starsText": "13.9k",
-          "forks": 5031,
+          "stars": 14295,
+          "starsText": "14.3k",
+          "forks": 5097,
           "language": "JavaScript",
           "topics": [
             "agent-tools",
@@ -2020,10 +2058,10 @@
             "rollback"
           ],
           "createdAt": "2026-10-16",
-          "weeklyStars": null
+          "weeklyStars": 1632
         },
         {
-          "rank": 12,
+          "rank": 13,
           "repoFullName": "routinemiku/apkstart",
           "name": "apkstart",
           "owner": "RoutineMiku",
@@ -2031,9 +2069,9 @@
           "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
           "descriptionZh": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
           "category": "效率工具",
-          "stars": 10550,
-          "starsText": "10.6k",
-          "forks": 1022,
+          "stars": 10842,
+          "starsText": "10.8k",
+          "forks": 1046,
           "language": "JavaScript",
           "topics": [
             "android",
@@ -2050,7 +2088,7 @@
           "weeklyStars": null
         },
         {
-          "rank": 13,
+          "rank": 14,
           "repoFullName": "patch-gg/pixelfx",
           "name": "pixelfx",
           "owner": "patch-gg",
@@ -2058,9 +2096,9 @@
           "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
           "descriptionZh": "244 个像素艺术效果，每一个都是一小段代码。加上克劳德代码技能来创造你自己的。",
           "category": "AI Agent",
-          "stars": 10061,
-          "starsText": "10.1k",
-          "forks": 1283,
+          "stars": 10351,
+          "starsText": "10.4k",
+          "forks": 1309,
           "language": "JavaScript",
           "topics": [
             "agent-skills",
@@ -2073,10 +2111,10 @@
             "vfx"
           ],
           "createdAt": "2026-10-30",
-          "weeklyStars": 1920
+          "weeklyStars": 1110
         },
         {
-          "rank": 14,
+          "rank": 15,
           "repoFullName": "4lwayz/portwatch-vi",
           "name": "portwatch-vi",
           "owner": "4lwayz",
@@ -2084,36 +2122,19 @@
           "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
           "descriptionZh": "GTA VI 可以在 PC 上运行吗？社区重新编译和模拟工作的实时跟踪器，每天更新。",
           "category": "效率工具",
-          "stars": 7768,
-          "starsText": "7.8k",
-          "forks": 240,
+          "stars": 8034,
+          "starsText": "8k",
+          "forks": 244,
           "language": "JavaScript",
           "topics": [],
           "createdAt": "2026-11-21",
-          "weeklyStars": null
-        },
-        {
-          "rank": 15,
-          "repoFullName": "jenkinwoo/sheeridverify",
-          "name": "sheeridVerify",
-          "owner": "JenkinWoo",
-          "githubUrl": "https://github.com/JenkinWoo/sheeridVerify",
-          "description": "",
-          "descriptionZh": "",
-          "category": "其他",
-          "stars": 4689,
-          "starsText": "4.7k",
-          "forks": 1962,
-          "language": "JavaScript",
-          "topics": [],
-          "createdAt": "2026-11-06",
-          "weeklyStars": 2218
+          "weeklyStars": 3755
         }
       ]
     },
     {
       "language": "C++",
-      "totalCount": 12,
+      "totalCount": 10,
       "items": [
         {
           "rank": 1,
@@ -2124,9 +2145,9 @@
           "description": "An Open Source Machine Learning Framework for Everyone",
           "descriptionZh": "适合所有人的开源机器学习框架",
           "category": "AI",
-          "stars": 201858,
+          "stars": 201915,
           "starsText": "201.9k",
-          "forks": 77300,
+          "forks": 77311,
           "language": "C++",
           "topics": [
             "deep-learning",
@@ -2139,7 +2160,7 @@
             "tensorflow"
           ],
           "createdAt": "2015-11-07",
-          "weeklyStars": null
+          "weeklyStars": 78
         },
         {
           "rank": 2,
@@ -2150,37 +2171,16 @@
           "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
           "descriptionZh": "Qwen3.8-Flash-Next 适用于任何消费类硬件：适用于 Windows / Linux 的一键安装。 Strata 推理引擎、本地主机上的 OpenAI/Anthropic API、可选图像输入。",
           "category": "AI",
-          "stars": 49286,
-          "starsText": "49.3k",
-          "forks": 5596,
+          "stars": 49755,
+          "starsText": "49.8k",
+          "forks": 5651,
           "language": "C++",
           "topics": [],
           "createdAt": "2026-09-24",
-          "weeklyStars": null
+          "weeklyStars": 1554
         },
         {
           "rank": 3,
-          "repoFullName": "edge0-ai/edge0",
-          "name": "Edge0",
-          "owner": "Edge0-AI",
-          "githubUrl": "https://github.com/Edge0-AI/Edge0",
-          "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
-          "descriptionZh": "设备原生基础模型：笔记本电脑上 145B，手机上 35B。潜在 MoE、SSD 流权重、提前预测负载的路由器。 Mac、iPhone、Android、Windows。",
-          "category": "AI",
-          "stars": 11034,
-          "starsText": "11k",
-          "forks": 1680,
-          "language": "C++",
-          "topics": [
-            "edge-ai",
-            "foundation-model",
-            "on-device-ai"
-          ],
-          "createdAt": "2026-09-08",
-          "weeklyStars": null
-        },
-        {
-          "rank": 4,
           "repoFullName": "zortos293/lichii",
           "name": "Lichii",
           "owner": "zortos293",
@@ -2188,16 +2188,16 @@
           "description": "VERY experimental Nintendo Switch 2 emulator",
           "descriptionZh": "非常实验性的 Nintendo Switch 2 模拟器",
           "category": "其他",
-          "stars": 10441,
-          "starsText": "10.4k",
-          "forks": 1640,
+          "stars": 10514,
+          "starsText": "10.5k",
+          "forks": 1653,
           "language": "C++",
           "topics": [],
           "createdAt": "2026-10-31",
-          "weeklyStars": 6987
+          "weeklyStars": 231
         },
         {
-          "rank": 5,
+          "rank": 4,
           "repoFullName": "kunkundi/crossdesk",
           "name": "crossdesk",
           "owner": "kunkundi",
@@ -2205,9 +2205,9 @@
           "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
           "descriptionZh": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
           "category": "效率工具",
-          "stars": 9508,
-          "starsText": "9.5k",
-          "forks": 1017,
+          "stars": 10299,
+          "starsText": "10.3k",
+          "forks": 1120,
           "language": "C++",
           "topics": [
             "rtc",
@@ -2222,10 +2222,10 @@
             "web-client"
           ],
           "createdAt": "2023-11-20",
-          "weeklyStars": 1896
+          "weeklyStars": 3366
         },
         {
-          "rank": 6,
+          "rank": 5,
           "repoFullName": "quill400/windows-image-viewer",
           "name": "windows-image-viewer",
           "owner": "Quill400",
@@ -2233,9 +2233,9 @@
           "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
           "descriptionZh": "快速、免费的 Windows 图像查看器，具有照片浏览、编辑、文件夹管理和可选视频播放功能。",
           "category": "前端",
-          "stars": 1718,
-          "starsText": "1.7k",
-          "forks": 1,
+          "stars": 2014,
+          "starsText": "2k",
+          "forks": 2,
           "language": "C++",
           "topics": [
             "c-plus-plus",
@@ -2261,43 +2261,7 @@
           "weeklyStars": null
         },
         {
-          "rank": 7,
-          "repoFullName": "riveran0226/windows-explorer-blur-mica",
-          "name": "windows-explorer-blur-mica",
-          "owner": "riveran0226",
-          "githubUrl": "https://github.com/riveran0226/windows-explorer-blur-mica",
-          "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-          "descriptionZh": "免费的 Windows 10 和 11 资源管理器自定义工具，用于亚克力、云母、透明度和背景模糊效果。",
-          "category": "前端",
-          "stars": 1657,
-          "starsText": "1.7k",
-          "forks": 2,
-          "language": "C++",
-          "topics": [
-            "acrylic",
-            "blur",
-            "cpp",
-            "customization",
-            "dark-mode",
-            "desktop",
-            "desktop-customization",
-            "explorer",
-            "mica",
-            "personalization",
-            "shell",
-            "themes",
-            "transparency",
-            "user-interface",
-            "windows",
-            "windows-explorer",
-            "windows10",
-            "windows11"
-          ],
-          "createdAt": "2026-11-27",
-          "weeklyStars": null
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "repoFullName": "mist-8659/windows-mouse-keyboard-sharing-kvm",
           "name": "windows-mouse-keyboard-sharing-kvm",
           "owner": "mist-8659",
@@ -2305,8 +2269,8 @@
           "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
           "descriptionZh": "免费的开源 KVM 软件，可在多台 Windows、macOS 和 Linux 计算机上共享一个键盘和鼠标。",
           "category": "效率工具",
-          "stars": 1646,
-          "starsText": "1.6k",
+          "stars": 1982,
+          "starsText": "2k",
           "forks": 2,
           "language": "C++",
           "topics": [
@@ -2335,7 +2299,43 @@
           "weeklyStars": null
         },
         {
-          "rank": 9,
+          "rank": 7,
+          "repoFullName": "riveran0226/windows-explorer-blur-mica",
+          "name": "windows-explorer-blur-mica",
+          "owner": "riveran0226",
+          "githubUrl": "https://github.com/riveran0226/windows-explorer-blur-mica",
+          "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+          "descriptionZh": "免费的 Windows 10 和 11 资源管理器自定义工具，用于亚克力、云母、透明度和背景模糊效果。",
+          "category": "前端",
+          "stars": 1948,
+          "starsText": "1.9k",
+          "forks": 2,
+          "language": "C++",
+          "topics": [
+            "acrylic",
+            "blur",
+            "cpp",
+            "customization",
+            "dark-mode",
+            "desktop",
+            "desktop-customization",
+            "explorer",
+            "mica",
+            "personalization",
+            "shell",
+            "themes",
+            "transparency",
+            "user-interface",
+            "windows",
+            "windows-explorer",
+            "windows10",
+            "windows11"
+          ],
+          "createdAt": "2026-11-27",
+          "weeklyStars": null
+        },
+        {
+          "rank": 8,
           "repoFullName": "nocta1554/windows-video-downloader-gui",
           "name": "windows-video-downloader-gui",
           "owner": "nocta1554",
@@ -2343,8 +2343,8 @@
           "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
           "descriptionZh": "适用于 YouTube 和 1,000 多个网站的免费开源 Windows 视频下载器 GUI，由 yt-dlp 提供支持。",
           "category": "前端",
-          "stars": 1424,
-          "starsText": "1.4k",
+          "stars": 1786,
+          "starsText": "1.8k",
           "forks": 2,
           "language": "C++",
           "topics": [
@@ -2370,44 +2370,7 @@
           "weeklyStars": null
         },
         {
-          "rank": 10,
-          "repoFullName": "riven-639/windows-dwm-blur-glass-customizer",
-          "name": "windows-dwm-blur-glass-customizer",
-          "owner": "Riven-639",
-          "githubUrl": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
-          "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
-          "descriptionZh": "免费的 Windows 10 和 11 DWM 自定义工具，适用于 Aero、Acrylic、Mica、模糊和透明标题栏效果。",
-          "category": "效率工具",
-          "stars": 1369,
-          "starsText": "1.4k",
-          "forks": 1,
-          "language": "C++",
-          "topics": [
-            "acrylic",
-            "aero",
-            "aeroglass",
-            "blur",
-            "c",
-            "desktop",
-            "desktop-customization",
-            "dwm",
-            "glass",
-            "mica",
-            "personalization",
-            "transparency",
-            "visual-effects",
-            "win10",
-            "win11",
-            "windows",
-            "windows-10",
-            "windows-11",
-            "windows-customization"
-          ],
-          "createdAt": "2026-11-27",
-          "weeklyStars": null
-        },
-        {
-          "rank": 11,
+          "rank": 9,
           "repoFullName": "red2076-arch/waifu2x-image-upscaler-windows",
           "name": "waifu2x-image-upscaler-windows",
           "owner": "Red2076-arch",
@@ -2415,9 +2378,9 @@
           "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
           "descriptionZh": "适用于 Windows 的免费 AI 图像放大器和照片降噪器，由 Vulkan GPU 加速和 ncnn 神经网络提供支持。",
           "category": "AI",
-          "stars": 1271,
-          "starsText": "1.3k",
-          "forks": 1,
+          "stars": 1685,
+          "starsText": "1.7k",
+          "forks": 2,
           "language": "C++",
           "topics": [
             "amd",
@@ -2444,7 +2407,7 @@
           "weeklyStars": null
         },
         {
-          "rank": 12,
+          "rank": 10,
           "repoFullName": "kai415-debug/ffmpeg-video-audio-converter",
           "name": "ffmpeg-video-audio-converter",
           "owner": "kai415-debug",
@@ -2452,9 +2415,9 @@
           "description": "Free Windows FFmpeg GUI for video and audio conversion, batch transcoding, and multimedia format encoding.",
           "descriptionZh": "免费的 Windows FFmpeg GUI，用于视频和音频转换、批量转码和多媒体格式编码。",
           "category": "开发工具",
-          "stars": 1266,
-          "starsText": "1.3k",
-          "forks": 0,
+          "stars": 1659,
+          "starsText": "1.7k",
+          "forks": 1,
           "language": "C++",
           "topics": [
             "audio",
@@ -2479,7 +2442,7 @@
             "windows"
           ],
           "createdAt": "2026-11-23",
-          "weeklyStars": null
+          "weeklyStars": 639
         }
       ]
     },
@@ -2496,9 +2459,9 @@
           "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
           "descriptionZh": "免费的开源文件转换器。通过拖放功能离线转换 263 格式 — 图像、PDF、Word、Excel、PowerPoint、HWP/HWPX、视频、音频、电子书和档案。无需上传，无需 Office。",
           "category": "效率工具",
-          "stars": 32657,
-          "starsText": "32.7k",
-          "forks": 1875,
+          "stars": 33090,
+          "starsText": "33.1k",
+          "forks": 1901,
           "language": "C#",
           "topics": [
             "audio-converter",
@@ -2523,7 +2486,7 @@
             "windows"
           ],
           "createdAt": "2026-09-29",
-          "weeklyStars": null
+          "weeklyStars": 1825
         },
         {
           "rank": 2,
@@ -2534,8 +2497,8 @@
           "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
           "descriptionZh": "免费的 Windows 11 桌面应用程序，用于为 Win32 应用程序自定义云母、亚克力和系统背景效果。",
           "category": "效率工具",
-          "stars": 1890,
-          "starsText": "1.9k",
+          "stars": 2134,
+          "starsText": "2.1k",
           "forks": 1,
           "language": "C#",
           "topics": [
@@ -2560,42 +2523,6 @@
         },
         {
           "rank": 3,
-          "repoFullName": "codelab781/windows-clipboard-sync-manager",
-          "name": "windows-clipboard-sync-manager",
-          "owner": "Codelab781",
-          "githubUrl": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-          "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-          "descriptionZh": "适用于 Windows 的免费开源剪贴板管理器，具有跨设备同步、剪贴板历史记录以及文本、图像和文件共享功能。",
-          "category": "效率工具",
-          "stars": 1821,
-          "starsText": "1.8k",
-          "forks": 0,
-          "language": "C#",
-          "topics": [
-            "avalonia",
-            "clipboard",
-            "clipboard-history",
-            "clipboard-manager",
-            "clipboard-sharing",
-            "clipboard-sync",
-            "cross-platform",
-            "csharp",
-            "desktop",
-            "desktop-app",
-            "dotnet",
-            "file-sharing",
-            "image-processing",
-            "open-source",
-            "productivity",
-            "synchronization",
-            "windows",
-            "windows-app"
-          ],
-          "createdAt": "2026-11-27",
-          "weeklyStars": null
-        },
-        {
-          "rank": 4,
           "repoFullName": "peak85-sketch/stardew-valley-mod-manager",
           "name": "stardew-valley-mod-manager",
           "owner": "peak85-sketch",
@@ -2603,8 +2530,8 @@
           "description": "Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod updates and custom profiles.",
           "descriptionZh": "适用于 Windows 的免费开源 Stardew Valley Mod 管理器，具有 SMAPI 支持、Mod 更新和自定义配置文件。",
           "category": "效率工具",
-          "stars": 1529,
-          "starsText": "1.5k",
+          "stars": 1849,
+          "starsText": "1.8k",
           "forks": 0,
           "language": "C#",
           "topics": [
@@ -2629,44 +2556,7 @@
           "weeklyStars": null
         },
         {
-          "rank": 5,
-          "repoFullName": "flint63-code/gitdesk-windows",
-          "name": "gitdesk-windows",
-          "owner": "flint63-code",
-          "githubUrl": "https://github.com/flint63-code/gitdesk-windows",
-          "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
-          "descriptionZh": "适用于 Windows 的免费开源 Git GUI 客户端，具有可视化提交历史记录、分支管理、SSH、Git LFS 等。",
-          "category": "开发工具",
-          "stars": 1524,
-          "starsText": "1.5k",
-          "forks": 1,
-          "language": "C#",
-          "topics": [
-            "bitbucket",
-            "cross-platform",
-            "desktop",
-            "developer-tools",
-            "dotnet",
-            "git",
-            "git-client",
-            "git-gui",
-            "git-lfs",
-            "git-workflow",
-            "gitea",
-            "github",
-            "gitlab",
-            "gui",
-            "open-source",
-            "productivity",
-            "ssh",
-            "version-control",
-            "windows"
-          ],
-          "createdAt": "2026-11-27",
-          "weeklyStars": null
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "repoFullName": "umbra9179/clipboard-history-manager-windows",
           "name": "clipboard-history-manager-windows",
           "owner": "Umbra9179",
@@ -2674,8 +2564,8 @@
           "description": "Free open-source Windows clipboard manager with searchable history, image previews, tags, editing and backup.",
           "descriptionZh": "免费的开源 Windows 剪贴板管理器，具有可搜索历史记录、图像预览、标签、编辑和备份。",
           "category": "开发工具",
-          "stars": 1400,
-          "starsText": "1.4k",
+          "stars": 1790,
+          "starsText": "1.8k",
           "forks": 1,
           "language": "C#",
           "topics": [
@@ -2697,10 +2587,10 @@
             "winui"
           ],
           "createdAt": "2026-11-23",
-          "weeklyStars": null
+          "weeklyStars": 528
         },
         {
-          "rank": 7,
+          "rank": 5,
           "repoFullName": "loris-593/notebook-fan-control-windows",
           "name": "notebook-fan-control-windows",
           "owner": "Loris-593",
@@ -2708,9 +2598,9 @@
           "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
           "descriptionZh": "免费开源 Windows 笔记本电脑风扇控制软件，具有自定义冷却配置文件和笔记本电脑温度管理功能。",
           "category": "效率工具",
-          "stars": 1400,
-          "starsText": "1.4k",
-          "forks": 0,
+          "stars": 1779,
+          "starsText": "1.8k",
+          "forks": 1,
           "language": "C#",
           "topics": [
             "c-sharp",
@@ -2734,7 +2624,43 @@
           "weeklyStars": null
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "repoFullName": "olive527/steam-library-manager-windows",
+          "name": "steam-library-manager-windows",
+          "owner": "olive527",
+          "githubUrl": "https://github.com/olive527/steam-library-manager-windows",
+          "description": "Free Windows game library manager and backup tool for Steam, Origin and Ubisoft Connect with multi-library support.",
+          "descriptionZh": "适用于 Steam、Origin 和 Ubisoft Connect 的免费 Windows 游戏库管理器和备份工具，具有多库支持。",
+          "category": "效率工具",
+          "stars": 1695,
+          "starsText": "1.7k",
+          "forks": 0,
+          "language": "C#",
+          "topics": [
+            "backup",
+            "backup-tool",
+            "csharp",
+            "desktop",
+            "dotnet",
+            "game-backup",
+            "game-library",
+            "game-manager",
+            "gaming",
+            "open-source",
+            "origin",
+            "origin-games",
+            "steam",
+            "steam-games",
+            "uplay",
+            "uplay-games",
+            "windows",
+            "wpf"
+          ],
+          "createdAt": "2026-11-23",
+          "weeklyStars": null
+        },
+        {
+          "rank": 7,
           "repoFullName": "leaf7684/windows-modern-media-player",
           "name": "windows-modern-media-player",
           "owner": "leaf7684",
@@ -2742,8 +2668,8 @@
           "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
           "descriptionZh": "免费开源 Windows 媒体播放器，具有 VLC 播放、视频流、字幕和画中画功能。",
           "category": "效率工具",
-          "stars": 1291,
-          "starsText": "1.3k",
+          "stars": 1693,
+          "starsText": "1.7k",
           "forks": 0,
           "language": "C#",
           "topics": [
@@ -2772,7 +2698,7 @@
           "weeklyStars": null
         },
         {
-          "rank": 9,
+          "rank": 8,
           "repoFullName": "ash793318/windows-hardware-monitor",
           "name": "windows-hardware-monitor",
           "owner": "Ash793318",
@@ -2780,9 +2706,9 @@
           "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
           "descriptionZh": "免费的开源 Windows 硬件监控应用程序，用于监控 CPU、GPU、RAM、SSD 温度、风扇速度和系统性能。",
           "category": "效率工具",
-          "stars": 1290,
-          "starsText": "1.3k",
-          "forks": 0,
+          "stars": 1679,
+          "starsText": "1.7k",
+          "forks": 1,
           "language": "C#",
           "topics": [
             "cpu",
@@ -2808,6 +2734,43 @@
           ],
           "createdAt": "2026-11-27",
           "weeklyStars": null
+        },
+        {
+          "rank": 9,
+          "repoFullName": "nebula4207/av1-video-encoder-gui",
+          "name": "av1-video-encoder-gui",
+          "owner": "Nebula4207",
+          "githubUrl": "https://github.com/Nebula4207/av1-video-encoder-gui",
+          "description": "Free Windows AV1 video encoder GUI for aomenc, rav1e, SVT-AV1, NVENC, Quick Sync and VP9 with parallel encoding.",
+          "descriptionZh": "免费的 Windows AV1 视频编码器 GUI，适用于 aomenc、rav1e、SVT-AV1、NVENC、Quick Sync 和 VP9，具有并行编码功能。",
+          "category": "其他",
+          "stars": 1646,
+          "starsText": "1.6k",
+          "forks": 3,
+          "language": "C#",
+          "topics": [
+            "aom",
+            "aomenc",
+            "av1",
+            "av1-encoders",
+            "chunks",
+            "encoder",
+            "encoding",
+            "ffmpeg",
+            "gui",
+            "gui-handler",
+            "hardware-acceleration",
+            "libaom",
+            "rav1e",
+            "svt-av1",
+            "video",
+            "video-converter",
+            "video-encoding",
+            "vp9",
+            "windows"
+          ],
+          "createdAt": "2026-11-23",
+          "weeklyStars": null
         }
       ]
     },
@@ -2824,13 +2787,13 @@
           "description": "Linux kernel source tree",
           "descriptionZh": "Linux 内核源码树",
           "category": "其他",
-          "stars": 257226,
-          "starsText": "257.2k",
-          "forks": 66794,
+          "stars": 257410,
+          "starsText": "257.4k",
+          "forks": 66849,
           "language": "C",
           "topics": [],
           "createdAt": "2011-09-04",
-          "weeklyStars": null
+          "weeklyStars": 627
         },
         {
           "rank": 2,
@@ -2841,23 +2804,24 @@
           "description": "Display and control your Android device",
           "descriptionZh": "显示和控制您的 Android 设备",
           "category": "效率工具",
-          "stars": 156138,
-          "starsText": "156.1k",
-          "forks": 14298,
+          "stars": 156267,
+          "starsText": "156.3k",
+          "forks": 14317,
           "language": "C",
           "topics": [
             "android",
             "c",
+            "camera",
             "ffmpeg",
-            "genyteam-system",
             "libav",
             "mirroring",
             "recording",
             "screen",
-            "sdl2"
+            "sdl3",
+            "virtualdisplay"
           ],
           "createdAt": "2017-11-21",
-          "weeklyStars": null
+          "weeklyStars": 525
         },
         {
           "rank": 3,
@@ -2868,13 +2832,13 @@
           "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
           "descriptionZh": "您的 GeForce 以一半的速度运行 AI。这修复了 20/30/40 系列卡的问题。高达 2× FP16 / BF16 / TF32 张量吞吐量",
           "category": "AI",
-          "stars": 21589,
-          "starsText": "21.6k",
-          "forks": 2277,
+          "stars": 21705,
+          "starsText": "21.7k",
+          "forks": 2293,
           "language": "C",
           "topics": [],
           "createdAt": "2026-10-18",
-          "weeklyStars": null
+          "weeklyStars": 638
         },
         {
           "rank": 4,
@@ -2885,8 +2849,8 @@
           "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
           "descriptionZh": "使用 Vulkan 渲染器将《塞尔达传说：王国之泪》静态重新编译到本机 Windows 和 Linux x86-64。不包括游戏文件。",
           "category": "开发工具",
-          "stars": 8542,
-          "starsText": "8.5k",
+          "stars": 8616,
+          "starsText": "8.6k",
           "forks": 687,
           "language": "C",
           "topics": [
@@ -2908,119 +2872,173 @@
           "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
           "descriptionZh": "XNU 作为 Linux 内的可加载内核模块（arm64 Linux 的 macOS 个性）",
           "category": "效率工具",
-          "stars": 4788,
-          "starsText": "4.8k",
-          "forks": 255,
+          "stars": 4919,
+          "starsText": "4.9k",
+          "forks": 268,
           "language": "C",
           "topics": [],
           "createdAt": "2026-11-20",
-          "weeklyStars": null
+          "weeklyStars": 945
         }
       ]
     },
     {
-      "language": "Swift",
+      "language": "Go",
       "totalCount": 5,
       "items": [
         {
           "rank": 1,
-          "repoFullName": "vorssaint/vorssaint-utils",
-          "name": "vorssaint-utils",
-          "owner": "vorssaint",
-          "githubUrl": "https://github.com/vorssaint/vorssaint-utils",
-          "description": "Free and open-source macOS menu bar toolkit.",
-          "descriptionZh": "免费开源 macOS 菜单栏工具包。",
-          "category": "效率工具",
-          "stars": 37032,
-          "starsText": "37k",
-          "forks": 1962,
-          "language": "Swift",
+          "repoFullName": "avelino/awesome-go",
+          "name": "awesome-go",
+          "owner": "avelino",
+          "githubUrl": "https://github.com/avelino/awesome-go",
+          "description": "A curated list of awesome Go frameworks, libraries and software",
+          "descriptionZh": "精选的精彩 Go 框架、库和软件列表",
+          "category": "后端",
+          "stars": 197023,
+          "starsText": "197k",
+          "forks": 13790,
+          "language": "Go",
           "topics": [
-            "alt-tab",
-            "app-uninstaller",
-            "appkit",
-            "finder",
-            "free",
-            "keep-awake",
-            "mac-os",
-            "menu-bar",
-            "menubar",
-            "open-source"
+            "awesome",
+            "awesome-list",
+            "go",
+            "golang",
+            "golang-library",
+            "hacktoberfest"
           ],
-          "createdAt": "2026-06-12",
-          "weeklyStars": 4291
+          "createdAt": "2014-07-06",
+          "weeklyStars": 1027
         },
         {
           "rank": 2,
-          "repoFullName": "robbietilton/compositor",
-          "name": "Compositor",
-          "owner": "robbietilton",
-          "githubUrl": "https://github.com/robbietilton/Compositor",
-          "description": "The Photoshop alternative for Mac",
-          "descriptionZh": "适用于 Mac 的 Photoshop 替代品",
-          "category": "其他",
-          "stars": 18942,
-          "starsText": "18.9k",
-          "forks": 1883,
-          "language": "Swift",
-          "topics": [],
-          "createdAt": "2026-09-16",
-          "weeklyStars": null
+          "repoFullName": "ollama/ollama",
+          "name": "ollama",
+          "owner": "ollama",
+          "githubUrl": "https://github.com/ollama/ollama",
+          "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+          "descriptionZh": "启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。",
+          "category": "AI",
+          "stars": 188732,
+          "starsText": "188.7k",
+          "forks": 19314,
+          "language": "Go",
+          "topics": [
+            "deepseek",
+            "gemma",
+            "glm",
+            "go",
+            "golang",
+            "gpt-oss",
+            "llama",
+            "llm",
+            "llms",
+            "minimax",
+            "mistral",
+            "muse",
+            "ollama",
+            "qwen"
+          ],
+          "createdAt": "2023-06-26",
+          "weeklyStars": 589
         },
         {
           "rank": 3,
-          "repoFullName": "huami1314/gestaltx",
-          "name": "GestaltX",
-          "owner": "huami1314",
-          "githubUrl": "https://github.com/huami1314/GestaltX",
-          "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-          "descriptionZh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具有区域代码调整、设备预设、备份功能。",
-          "category": "开发工具",
-          "stars": 9152,
-          "starsText": "9.2k",
-          "forks": 2785,
-          "language": "Swift",
-          "topics": [],
-          "createdAt": "2026-11-09",
-          "weeklyStars": null
+          "repoFullName": "yetone/magpie",
+          "name": "magpie",
+          "owner": "yetone",
+          "githubUrl": "https://github.com/yetone/magpie",
+          "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+          "descriptionZh": "汇集您支付的每个计划 - Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等 - 并在任何代理中使用它们：Claude Code、Codex、Claude Desktop……当一个计划用完时，下一个将接管。",
+          "category": "AI Agent",
+          "stars": 44241,
+          "starsText": "44.2k",
+          "forks": 4071,
+          "language": "Go",
+          "topics": [
+            "ai-agents",
+            "chatgpt",
+            "claude",
+            "claude-code",
+            "codex",
+            "deepseek",
+            "gemini-cli",
+            "github-copilot",
+            "glm",
+            "kimi",
+            "linux",
+            "llm",
+            "llm-gateway",
+            "macos",
+            "windows"
+          ],
+          "createdAt": "2026-09-23",
+          "weeklyStars": 2693
         },
         {
           "rank": 4,
-          "repoFullName": "reukix/reloc",
-          "name": "Reloc",
-          "owner": "Reukix",
-          "githubUrl": "https://github.com/Reukix/Reloc",
-          "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-          "descriptionZh": "iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA)",
-          "category": "其他",
-          "stars": 3693,
-          "starsText": "3.7k",
-          "forks": 816,
-          "language": "Swift",
-          "topics": [],
-          "createdAt": "2026-11-25",
-          "weeklyStars": null
+          "repoFullName": "baarai/artex",
+          "name": "ARTEX",
+          "owner": "BaaRai",
+          "githubUrl": "https://github.com/BaaRai/ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "descriptionZh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
+          "category": "AI Agent",
+          "stars": 27983,
+          "starsText": "28k",
+          "forks": 10087,
+          "language": "Go",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "artex",
+            "autonomous-agents",
+            "bug-bounty",
+            "docker",
+            "golang",
+            "linux",
+            "llm",
+            "mcp",
+            "nextjs",
+            "penetration-testing",
+            "pentest",
+            "postgresql",
+            "rea",
+            "red-team",
+            "security",
+            "security-automation",
+            "sqlite",
+            "typescript"
+          ],
+          "createdAt": "2026-10-08",
+          "weeklyStars": 7070
         },
         {
           "rank": 5,
-          "repoFullName": "os6/nospeaker",
-          "name": "nospeaker",
-          "owner": "os6",
-          "githubUrl": "https://github.com/os6/nospeaker",
-          "description": "make your macbook's trackpad talk using its haptic motor",
-          "descriptionZh": "使用触觉电机让 MacBook 的触控板说话",
-          "category": "效率工具",
-          "stars": 2061,
-          "starsText": "2.1k",
-          "forks": 117,
-          "language": "Swift",
+          "repoFullName": "nwflower/reims-go",
+          "name": "Reims-Go",
+          "owner": "Nwflower",
+          "githubUrl": "https://github.com/Nwflower/Reims-Go",
+          "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+          "descriptionZh": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+          "category": "后端",
+          "stars": 1376,
+          "starsText": "1.4k",
+          "forks": 130,
+          "language": "Go",
           "topics": [
-            "haptics",
+            "golang",
+            "gpu-acceleration",
             "macos",
-            "swift",
-            "trackpad"
+            "qemu",
+            "reims-vgpu",
+            "virtual-machine",
+            "vulkan",
+            "wails",
+            "whpx",
+            "windows"
           ],
-          "createdAt": "2026-11-22",
+          "createdAt": "2026-11-28",
           "weeklyStars": null
         }
       ]
@@ -3036,9 +3054,9 @@
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "descriptionZh": "使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。",
       "category": "AI Agent",
-      "stars": 483846,
-      "starsText": "483.8k",
-      "forks": 117354,
+      "stars": 485731,
+      "starsText": "485.7k",
+      "forks": 117703,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -3063,7 +3081,7 @@
         "typescript"
       ],
       "createdAt": "2026-04-14",
-      "weeklyStars": null
+      "weeklyStars": 7152
     },
     {
       "rank": 2,
@@ -3074,9 +3092,9 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "descriptionZh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
       "category": "AI",
-      "stars": 395448,
-      "starsText": "395.4k",
-      "forks": 83028,
+      "stars": 395502,
+      "starsText": "395.5k",
+      "forks": 83048,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3088,7 +3106,7 @@
         "personal"
       ],
       "createdAt": "2025-11-24",
-      "weeklyStars": null
+      "weeklyStars": 266
     },
     {
       "rank": 3,
@@ -3099,13 +3117,13 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "descriptionZh": "真正工程师的技能。直接来自我的 .agents 目录。",
       "category": "AI Agent",
-      "stars": 335853,
-      "starsText": "335.9k",
-      "forks": 28285,
+      "stars": 336954,
+      "starsText": "337k",
+      "forks": 28396,
       "language": "Shell",
       "topics": [],
       "createdAt": "2026-02-03",
-      "weeklyStars": null
+      "weeklyStars": 3990
     },
     {
       "rank": 4,
@@ -3116,9 +3134,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "descriptionZh": "有效的代理技能框架和软件开发方法。",
       "category": "AI Agent",
-      "stars": 330165,
-      "starsText": "330.2k",
-      "forks": 29424,
+      "stars": 331464,
+      "starsText": "331.5k",
+      "forks": 29562,
       "language": "Shell",
       "topics": [
         "ai",
@@ -3131,7 +3149,7 @@
         "superpowers"
       ],
       "createdAt": "2025-10-09",
-      "weeklyStars": null
+      "weeklyStars": 4776
     },
     {
       "rank": 5,
@@ -3142,9 +3160,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "descriptionZh": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。",
       "category": "AI Agent",
-      "stars": 313191,
-      "starsText": "313.2k",
-      "forks": 45983,
+      "stars": 314255,
+      "starsText": "314.3k",
+      "forks": 46109,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -3157,7 +3175,7 @@
         "productivity"
       ],
       "createdAt": "2026-01-18",
-      "weeklyStars": null
+      "weeklyStars": 3483
     },
     {
       "rank": 6,
@@ -3168,9 +3186,9 @@
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "descriptionZh": "DeepSeek Harness：一切都是插件。",
       "category": "AI Agent",
-      "stars": 288991,
-      "starsText": "289k",
-      "forks": 36150,
+      "stars": 289628,
+      "starsText": "289.6k",
+      "forks": 36266,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -3179,7 +3197,7 @@
         "dsh-plugin"
       ],
       "createdAt": "2026-08-13",
-      "weeklyStars": null
+      "weeklyStars": 2504
     },
     {
       "rank": 7,
@@ -3190,9 +3208,9 @@
       "description": "The agent that grows with you",
       "descriptionZh": "与您共同成长的代理商",
       "category": "AI Agent",
-      "stars": 267100,
-      "starsText": "267.1k",
-      "forks": 60718,
+      "stars": 267465,
+      "starsText": "267.5k",
+      "forks": 60853,
       "language": "Python",
       "topics": [
         "ai",
@@ -3210,7 +3228,7 @@
         "openai"
       ],
       "createdAt": "2025-07-22",
-      "weeklyStars": null
+      "weeklyStars": 1326
     },
     {
       "rank": 8,
@@ -3221,13 +3239,13 @@
       "description": "The open source coding agent.",
       "descriptionZh": "开源编码代理。",
       "category": "AI Agent",
-      "stars": 230081,
-      "starsText": "230.1k",
-      "forks": 31373,
+      "stars": 230422,
+      "starsText": "230.4k",
+      "forks": 31440,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2025-04-30",
-      "weeklyStars": null
+      "weeklyStars": 1206
     },
     {
       "rank": 9,
@@ -3235,12 +3253,12 @@
       "name": "firecrawl",
       "owner": "firecrawl",
       "githubUrl": "https://github.com/firecrawl/firecrawl",
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "descriptionZh": "知识基础设施让您的座席变得更加聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "descriptionZh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
       "category": "AI Agent",
-      "stars": 213228,
-      "starsText": "213.2k",
-      "forks": 11332,
+      "stars": 214257,
+      "starsText": "214.3k",
+      "forks": 11407,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3264,7 +3282,7 @@
         "webscraping"
       ],
       "createdAt": "2024-04-15",
-      "weeklyStars": null
+      "weeklyStars": 4130
     },
     {
       "rank": 10,
@@ -3275,9 +3293,9 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "descriptionZh": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
       "category": "AI Agent",
-      "stars": 212528,
-      "starsText": "212.5k",
-      "forks": 61703,
+      "stars": 212737,
+      "starsText": "212.7k",
+      "forks": 61720,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3302,7 +3320,7 @@
         "workflow-automation"
       ],
       "createdAt": "2019-06-22",
-      "weeklyStars": null
+      "weeklyStars": 579
     },
     {
       "rank": 11,
@@ -3313,9 +3331,9 @@
       "description": "An Open Source Machine Learning Framework for Everyone",
       "descriptionZh": "适合所有人的开源机器学习框架",
       "category": "AI",
-      "stars": 201858,
+      "stars": 201915,
       "starsText": "201.9k",
-      "forks": 77300,
+      "forks": 77311,
       "language": "C++",
       "topics": [
         "deep-learning",
@@ -3328,7 +3346,7 @@
         "tensorflow"
       ],
       "createdAt": "2015-11-07",
-      "weeklyStars": null
+      "weeklyStars": 78
     },
     {
       "rank": 12,
@@ -3339,9 +3357,9 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "descriptionZh": "一个由代理管理的博物馆展览，使用 Rust 和 Gajae-Code / LazyCodex 构建 - 无需人工干预即可开发和维护。",
       "category": "AI Agent",
-      "stars": 194696,
+      "stars": 194684,
       "starsText": "194.7k",
-      "forks": 107004,
+      "forks": 106970,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-03-31",
@@ -3356,9 +3374,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "descriptionZh": "启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。",
       "category": "AI",
-      "stars": 188566,
-      "starsText": "188.6k",
-      "forks": 19293,
+      "stars": 188732,
+      "starsText": "188.7k",
+      "forks": 19314,
       "language": "Go",
       "topics": [
         "deepseek",
@@ -3377,7 +3395,7 @@
         "qwen"
       ],
       "createdAt": "2023-06-26",
-      "weeklyStars": null
+      "weeklyStars": 589
     },
     {
       "rank": 14,
@@ -3388,9 +3406,9 @@
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
       "descriptionZh": "AutoGPT 的愿景是为每个人提供易于使用和构建的人工智能。我们的使命是提供工具，以便您可以专注于重要的事情。",
       "category": "AI Agent",
-      "stars": 188230,
+      "stars": 188245,
       "starsText": "188.2k",
-      "forks": 45822,
+      "forks": 45810,
       "language": "Python",
       "topics": [
         "agentic-ai",
@@ -3406,7 +3424,7 @@
         "python"
       ],
       "createdAt": "2023-03-16",
-      "weeklyStars": null
+      "weeklyStars": 45
     },
     {
       "rank": 15,
@@ -3417,9 +3435,9 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "descriptionZh": "F.K.A.很棒的 ChatGPT 提示。分享、发现并收集社区中的提示。免费和开源——为您的组织自行托管，并具有完全的隐私。",
       "category": "AI",
-      "stars": 178906,
-      "starsText": "178.9k",
-      "forks": 22778,
+      "stars": 179024,
+      "starsText": "179k",
+      "forks": 22791,
       "language": "MDX",
       "topics": [
         "ai",
@@ -3442,7 +3460,7 @@
         "typescript"
       ],
       "createdAt": "2022-12-05",
-      "weeklyStars": null
+      "weeklyStars": 486
     },
     {
       "rank": 16,
@@ -3453,9 +3471,9 @@
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
       "descriptionZh": "🤗 Transformers：文本、视觉、音频和多模态模型中最先进的机器学习模型的模型定义框架，用于推理和训练。",
       "category": "AI",
-      "stars": 169407,
-      "starsText": "169.4k",
-      "forks": 35341,
+      "stars": 169475,
+      "starsText": "169.5k",
+      "forks": 35361,
       "language": "Python",
       "topics": [
         "audio",
@@ -3479,7 +3497,7 @@
         "vlm"
       ],
       "createdAt": "2018-10-29",
-      "weeklyStars": null
+      "weeklyStars": 138
     },
     {
       "rank": 17,
@@ -3490,9 +3508,9 @@
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "descriptionZh": "在一个协作工作空间上构建 Agentic 工作流程、RAG 管道，并提供丰富的 AI 模型和工具支持。在云、VPC 或自托管上部署，因此团队无需重建堆栈即可从原型转向生产。",
       "category": "AI Agent",
-      "stars": 162135,
-      "starsText": "162.1k",
-      "forks": 25596,
+      "stars": 162231,
+      "starsText": "162.2k",
+      "forks": 25619,
       "language": "Python",
       "topics": [
         "agent",
@@ -3516,7 +3534,7 @@
         "workflow"
       ],
       "createdAt": "2023-04-12",
-      "weeklyStars": null
+      "weeklyStars": 313
     },
     {
       "rank": 18,
@@ -3527,9 +3545,9 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "descriptionZh": "用户友好的 AI 界面（支持 Ollama、OpenAI API...）",
       "category": "AI Agent",
-      "stars": 159849,
-      "starsText": "159.8k",
-      "forks": 23199,
+      "stars": 159972,
+      "starsText": "160k",
+      "forks": 23207,
       "language": "Svelte",
       "topics": [
         "ai",
@@ -3549,7 +3567,7 @@
         "webui"
       ],
       "createdAt": "2023-10-06",
-      "weeklyStars": null
+      "weeklyStars": 392
     },
     {
       "rank": 19,
@@ -3560,9 +3578,9 @@
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
       "descriptionZh": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
       "category": "AI Agent",
-      "stars": 159716,
+      "stars": 159746,
       "starsText": "159.7k",
-      "forks": 46084,
+      "forks": 46082,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -3591,9 +3609,9 @@
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "descriptionZh": "一款跨平台桌面一体式助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io",
       "category": "AI Agent",
-      "stars": 158114,
-      "starsText": "158.1k",
-      "forks": 10332,
+      "stars": 158481,
+      "starsText": "158.5k",
+      "forks": 10353,
       "language": "Rust",
       "topics": [
         "ai-tools",
@@ -3617,7 +3635,7 @@
         "wsl-support"
       ],
       "createdAt": "2025-08-04",
-      "weeklyStars": null
+      "weeklyStars": 1278
     },
     {
       "rank": 21,
@@ -3628,13 +3646,13 @@
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "descriptionZh": "Claude Code 是一种代理编码工具，它位于您的终端中，了解您的代码库，并通过执行例行任务、解释复杂代码和处理 git 工作流程来帮助您更快地编码 - 所有这些都通过自然语言命令进行。",
       "category": "AI Agent",
-      "stars": 157558,
-      "starsText": "157.6k",
-      "forks": 25110,
+      "stars": 157749,
+      "starsText": "157.7k",
+      "forks": 25132,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2025-02-22",
-      "weeklyStars": null
+      "weeklyStars": 649
     },
     {
       "rank": 22,
@@ -3645,9 +3663,9 @@
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
       "descriptionZh": "Langflow 是一个强大的工具，用于构建和部署人工智能驱动的代理和工作流程。",
       "category": "AI Agent",
-      "stars": 157028,
-      "starsText": "157k",
-      "forks": 10473,
+      "stars": 157055,
+      "starsText": "157.1k",
+      "forks": 10478,
       "language": "Python",
       "topics": [
         "agents",
@@ -3658,7 +3676,7 @@
         "react-flow"
       ],
       "createdAt": "2023-02-08",
-      "weeklyStars": null
+      "weeklyStars": 102
     },
     {
       "rank": 23,
@@ -3669,9 +3687,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "descriptionZh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
       "category": "AI Agent",
-      "stars": 156080,
-      "starsText": "156.1k",
-      "forks": 16453,
+      "stars": 156827,
+      "starsText": "156.8k",
+      "forks": 16539,
       "language": "Python",
       "topics": [
         "ai-skills",
@@ -3695,7 +3713,7 @@
         "windsurf-ai"
       ],
       "createdAt": "2025-11-30",
-      "weeklyStars": null
+      "weeklyStars": 2585
     },
     {
       "rank": 24,
@@ -3706,9 +3724,9 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "descriptionZh": "将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，每条边均已解释，无向量存储。",
       "category": "AI Agent",
-      "stars": 155138,
-      "starsText": "155.1k",
-      "forks": 14943,
+      "stars": 155756,
+      "starsText": "155.8k",
+      "forks": 14987,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -3733,7 +3751,7 @@
         "tree-sitter"
       ],
       "createdAt": "2026-04-03",
-      "weeklyStars": null
+      "weeklyStars": 2336
     }
   ]
 }
