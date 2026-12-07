@@ -536,5 +536,185 @@
     "weeklyStars": 1005,
     "summarySnapshot": "A privacy-first app that strips AI watermarks from content you own.",
     "summarySnapshotZh": "一款隐私优先的应用程序，可从您拥有的内容中去除人工智能水印。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "stablyai/orca",
+    "rank": 1,
+    "starsText": "161.5k",
+    "weeklyStars": 15437,
+    "summarySnapshot": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "summarySnapshotZh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "wrong-nebula/forma",
+    "rank": 2,
+    "starsText": "11.8k",
+    "weeklyStars": 11776,
+    "summarySnapshot": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "summarySnapshotZh": "为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 MCP 服务器"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "morluto/rea",
+    "rank": 3,
+    "starsText": "491.8k",
+    "weeklyStars": 7936,
+    "summarySnapshot": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "summarySnapshotZh": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "baarai/artex",
+    "rank": 4,
+    "starsText": "33.6k",
+    "weeklyStars": 7523,
+    "summarySnapshot": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "summarySnapshotZh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "larpcity/larp",
+    "rank": 5,
+    "starsText": "6.9k",
+    "weeklyStars": 6929,
+    "summarySnapshot": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "summarySnapshotZh": "larp (CNF Build) - GPL-3.0 或更高版本的 Xbox 系列到 Windows D3D12 兼容层源（提交 1c2a608）。没有游戏文件、代码或资产。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "niko1221/strata",
+    "rank": 6,
+    "starsText": "55k",
+    "weeklyStars": 5673,
+    "summarySnapshot": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "summarySnapshotZh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "mattpocock/skills",
+    "rank": 7,
+    "starsText": "341.5k",
+    "weeklyStars": 5655,
+    "summarySnapshot": "Skills for Real Engineers. Straight from my .agents directory.",
+    "summarySnapshotZh": "真正工程师的技能。直接来自我的 .agents 目录。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "ccch1mneyyy/dsh-go",
+    "rank": 8,
+    "starsText": "39.8k",
+    "weeklyStars": 5014,
+    "summarySnapshot": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "summarySnapshotZh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "janestreet/agent_skills",
+    "rank": 9,
+    "starsText": "17.4k",
+    "weeklyStars": 5013,
+    "summarySnapshot": "Agent skills",
+    "summarySnapshotZh": "代理技巧"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "affaan-m/ecc",
+    "rank": 10,
+    "starsText": "317.9k",
+    "weeklyStars": 4690,
+    "summarySnapshot": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "summarySnapshotZh": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "mxhm11cr/wsm",
+    "rank": 11,
+    "starsText": "4.7k",
+    "weeklyStars": 4658,
+    "summarySnapshot": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "summarySnapshotZh": "在 Windows 桌面上运行 macOS 应用程序，并具有后台运行时和集成的应用程序窗口。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "firecrawl/firecrawl",
+    "rank": 12,
+    "starsText": "217.7k",
+    "weeklyStars": 4491,
+    "summarySnapshot": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "summarySnapshotZh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "ebony-vinyl/dsh-our-free-model",
+    "rank": 13,
+    "starsText": "95.4k",
+    "weeklyStars": 4453,
+    "summarySnapshot": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "summarySnapshotZh": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap."
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rank": 14,
+    "starsText": "160.1k",
+    "weeklyStars": 4008,
+    "summarySnapshot": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "summarySnapshotZh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "zhouxiaoka/autoclip",
+    "rank": 15,
+    "starsText": "22.8k",
+    "weeklyStars": 3844,
+    "summarySnapshot": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "summarySnapshotZh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "storytold/craft-anything",
+    "rank": 16,
+    "starsText": "49.7k",
+    "weeklyStars": 3805,
+    "summarySnapshot": "Craft Anything: understand how any software works, and craft your own.",
+    "summarySnapshotZh": "制作任何东西：了解任何软件的工作原理，并制作自己的软件。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "lemomo-ai/lemo-opuscar",
+    "rank": 17,
+    "starsText": "26.5k",
+    "weeklyStars": 3533,
+    "summarySnapshot": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+    "summarySnapshotZh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "heydamir/unslop",
+    "rank": 18,
+    "starsText": "27.1k",
+    "weeklyStars": 3374,
+    "summarySnapshot": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "summarySnapshotZh": "克劳德 (Claude) 的一项技能，可将 Vivicoded、AI 外观的 UI 转变为设计好的界面"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "erkamyaman/rust-anything",
+    "rank": 19,
+    "starsText": "14.8k",
+    "weeklyStars": 3044,
+    "summarySnapshot": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "summarySnapshotZh": "用 Rust 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+  },
+  {
+    "issueKey": "2026-12-07",
+    "repoFullName": "yetone/magpie",
+    "rank": 20,
+    "starsText": "46.4k",
+    "weeklyStars": 2951,
+    "summarySnapshot": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "summarySnapshotZh": "汇集您支付的每个计划 - Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等 - 并在任何代理中使用它们：Claude Code、Codex、Claude Desktop……当一个计划用完时，下一个将接管。"
   }
 ]
