@@ -153,16 +153,19 @@ export function ProjectExplorer({
     page,
   ]);
 
-  const { growthList, starsList } = useMemo(() => {
+  const { growthList, starsList } = useMemo<{
+    growthList: ExplorerItem[];
+    starsList: ExplorerItem[];
+  }>(() => {
     if (!boardMode || !projects) {
-      return { growthList: [] as ExplorerItem[], starsList: [] as ExplorerItem[] };
+      return { growthList: [], starsList: [] };
     }
     const positiveGrowth = projects.filter(
       (item) => item.weeklyStars != null && item.weeklyStars > 0
     );
     const growthSource = positiveGrowth.length > 0 ? positiveGrowth : projects;
 
-    const sortedGrowth = [...growthSource]
+    const sortedGrowth: ExplorerItem[] = [...growthSource]
       .sort(
         (a, b) =>
           (b.weeklyStars ?? 0) - (a.weeklyStars ?? 0) ||
@@ -170,7 +173,7 @@ export function ProjectExplorer({
       )
       .map((project) => ({ project }));
 
-    const sortedStars = [...projects]
+    const sortedStars: ExplorerItem[] = [...projects]
       .sort(
         (a, b) =>
           (b.stars ?? 0) - (a.stars ?? 0) || (b.forks ?? 0) - (a.forks ?? 0)
@@ -180,7 +183,7 @@ export function ProjectExplorer({
     return { growthList: sortedGrowth, starsList: sortedStars };
   }, [boardMode, projects]);
 
-  const activeSourceItems = useMemo(() => {
+  const activeSourceItems = useMemo<ExplorerItem[]>(() => {
     if (boardMode) {
       return board === 'growth' ? growthList : starsList;
     }
