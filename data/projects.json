@@ -1,5 +1,27 @@
 [
   {
+    "repoId": 1495950119,
+    "repoFullName": "ascrm/spring-ai-ecommerce-agent",
+    "name": "spring-ai-ecommerce-agent",
+    "owner": "ascrm",
+    "githubUrl": "https://github.com/ascrm/spring-ai-ecommerce-agent",
+    "description": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+    "descriptionZh": "测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试",
+    "category": "AI Agent",
+    "subCategory": null,
+    "projectType": "project",
+    "latestIssueKey": "community-launch",
+    "latestIssueTitle": "开发者自荐",
+    "firstCollectedAt": "2026-12-14",
+    "lastCollectedAt": "2026-12-14",
+    "stars": 0,
+    "starsText": "0",
+    "forks": 0,
+    "weeklyStars": null,
+    "repoCreatedAt": "2026-12-14",
+    "language": "Java"
+  },
+  {
     "repoFullName": "stablyai/orca",
     "name": "orca",
     "owner": "stablyai",

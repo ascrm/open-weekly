@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "sub-1797242581393",
+    "repoId": 1495950119,
+    "repoFullName": "ascrm/spring-ai-ecommerce-agent",
+    "name": "spring-ai-ecommerce-agent",
+    "owner": "ascrm",
+    "githubUrl": "https://github.com/ascrm/spring-ai-ecommerce-agent",
+    "tagline": "testtesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttesttest",
+    "taglineZh": "测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试测试",
+    "highlights": [
+      "testtesttesttesttesttesttesttesttest",
+      "testtesttesttesttesttesttest"
+    ],
+    "category": "AI Agent",
+    "authorGithub": "@ascrm",
+    "starsText": "0",
+    "language": "Java",
+    "license": "MIT",
+    "submittedAt": "2026-12-14",
+    "issueNumber": 5,
+    "issueUrl": "https://github.com/ascrm/open-weekly/issues/5"
+  }
+]
