@@ -173,7 +173,7 @@ async function main(): Promise<void> {
     repoFullName: repoInfo.full_name.toLowerCase(),
     description: `${rawTagline} ${repoInfo.description ?? ''}`,
     language: repoInfo.language,
-    topics: repoInfo.topics ?? [],
+    rawTags: repoInfo.topics ?? [],
   });
   const category = parseCategory(rawCategory, {
     repoFullName: repoInfo.full_name.toLowerCase(),
