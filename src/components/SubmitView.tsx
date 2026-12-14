@@ -1,12 +1,13 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowUpRight,
   Calendar,
   Check,
   CheckCircle2,
   Copy,
+  ExternalLink,
   Rocket,
   Send,
   Star,
@@ -14,12 +15,18 @@ import {
 } from 'lucide-react';
 import { SITE_CONFIG } from '@/config/site';
 import { CATEGORY_LABELS, MESSAGES } from '@/lib/i18n';
+import { normalizeGitHubRepo } from '@/lib/parser';
 import { CATEGORIES, type Category, type Submission } from '@/lib/types';
 import { usePreferences } from './AppPreferencesProvider';
-import { CategoryBadge } from './CategoryBadge';
+import { CATEGORY_DOT_COLORS, CategoryBadge } from './CategoryBadge';
+import { SelectDropdown, type SelectOption } from './SelectDropdown';
 
-const GITHUB_REPO_URL_REGEX =
-  /^https?:\/\/github\.com\/([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+?)(?:\.git)?\/?$/i;
+function parseHighlightLines(text: string): string[] {
+  return text
+    .split(/\r?\n/)
+    .map((line) => line.replace(/^[-*•\d.\s]+/, '').trim())
+    .filter(Boolean);
+}
 
 export function SubmitView({ submissions }: { submissions: Submission[] }) {
   const { locale } = usePreferences();
@@ -34,41 +41,77 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
   const [errorMsg, setErrorMsg] = useState('');
   const [copied, setCopied] = useState(false);
 
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const repoInputRef = useRef<HTMLInputElement>(null);
+  const taglineInputRef = useRef<HTMLInputElement>(null);
+  const highlightsInputRef = useRef<HTMLTextAreaElement>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current) {
+        clearTimeout(copyTimerRef.current);
+      }
+    };
+  }, []);
+
+  const parsedHighlights = useMemo(
+    () => parseHighlightLines(highlightsText),
+    [highlightsText]
+  );
+  const categoryOptions = useMemo<SelectOption[]>(
+    () =>
+      CATEGORIES.map((cat) => ({
+        value: cat,
+        label: CATEGORY_LABELS[locale][cat],
+        dotClassName: CATEGORY_DOT_COLORS[cat],
+      })),
+    [locale]
+  );
+  const highlightsCharCount = parsedHighlights.join('').length;
+  const targetRepo = SITE_CONFIG.githubRepo.trim();
+
   function validateForm(): {
     owner: string;
     name: string;
     cleanRepoUrl: string;
     highlights: string[];
   } | null {
-    const trimmedUrl = repoUrl.trim();
-    const match = trimmedUrl.match(GITHUB_REPO_URL_REGEX);
-    if (!match) {
+    const normalized = normalizeGitHubRepo(repoUrl);
+    if (!normalized) {
       setErrorMsg(t.errInvalidRepo);
+      repoInputRef.current?.focus();
+      return null;
+    }
+
+    if (
+      submissions.some(
+        (item) => item.repoFullName === normalized.repoFullName
+      )
+    ) {
+      setErrorMsg(t.errDuplicateRepo);
+      repoInputRef.current?.focus();
       return null;
     }
 
     const trimmedTagline = tagline.trim();
     if (trimmedTagline.length < 6) {
       setErrorMsg(t.errTaglineShort);
+      taglineInputRef.current?.focus();
       return null;
     }
 
-    const highlights = highlightsText
-      .split(/\r?\n/)
-      .map((line) => line.replace(/^[-*•\d.\s]+/, '').trim())
-      .filter(Boolean);
-    const totalHighlightsLength = highlights.join('').length;
-    if (highlights.length < 2 || totalHighlightsLength < 20) {
+    if (parsedHighlights.length < 2 || highlightsCharCount < 20) {
       setErrorMsg(t.errHighlightsMin);
+      highlightsInputRef.current?.focus();
       return null;
     }
 
     setErrorMsg('');
     return {
-      owner: match[1],
-      name: match[2],
-      cleanRepoUrl: `https://github.com/${match[1]}/${match[2]}`,
-      highlights,
+      owner: normalized.owner,
+      name: normalized.name,
+      cleanRepoUrl: normalized.githubUrl,
+      highlights: parsedHighlights,
     };
   }
 
@@ -98,13 +141,7 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
   function handleSubmitIssue(e: React.FormEvent) {
     e.preventDefault();
     const validated = validateForm();
-    if (!validated) {
-      return;
-    }
-
-    const targetRepo = SITE_CONFIG.githubRepo.trim();
-    if (!targetRepo) {
-      setErrorMsg(t.repoUnconfiguredHint);
+    if (!validated || !targetRepo) {
       return;
     }
 
@@ -125,7 +162,10 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
     try {
       await navigator.clipboard.writeText(markdown);
       setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
+      if (copyTimerRef.current) {
+        clearTimeout(copyTimerRef.current);
+      }
+      copyTimerRef.current = setTimeout(() => setCopied(false), 2500);
     } catch {
       // Ignore clipboard permission error
     }
@@ -134,24 +174,27 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
   return (
     <div className="space-y-8">
       <section className="space-y-2">
-        <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+        <h1 className="text-2xl sm:text-3xl font-semibold tracking-[-0.025em] text-balance text-slate-900 dark:text-zinc-50">
           {t.title}
         </h1>
-        <p className="text-sm text-zinc-600 dark:text-zinc-400 max-w-3xl leading-relaxed">
+        <p className="text-sm text-pretty text-slate-600 dark:text-zinc-400 max-w-[65ch] leading-relaxed">
           {t.subtitle}
         </p>
       </section>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div className="lg:col-span-5 space-y-5">
-          <div className="rounded-xl border border-zinc-200 dark:border-white/[0.10] bg-white dark:bg-[#1B1F27] p-5 space-y-3">
-            <h2 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
+          <div className="rounded-xl border border-zinc-200/90 dark:border-white/[0.09] bg-white dark:bg-[#151B23] p-5 space-y-3">
+            <h2 className="text-sm font-semibold text-slate-900 dark:text-zinc-100">
               {t.rulesTitle}
             </h2>
-            <ul className="space-y-2 text-xs text-zinc-600 dark:text-zinc-300">
+            <ul className="space-y-2 text-xs text-slate-600 dark:text-zinc-300">
               {[t.rule1, t.rule2, t.rule3].map((rule) => (
                 <li key={rule} className="flex items-start gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                  <CheckCircle2
+                    className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  />
                   <span className="leading-relaxed">{rule}</span>
                 </li>
               ))}
@@ -160,113 +203,170 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
 
           <form
             onSubmit={handleSubmitIssue}
-            className="rounded-xl border border-zinc-200 dark:border-white/[0.10] bg-white dark:bg-[#1B1F27] p-5 space-y-4"
+            noValidate
+            className="rounded-xl border border-zinc-200/90 dark:border-white/[0.09] bg-white dark:bg-[#151B23] p-5 space-y-4"
           >
-            <h2 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
+            <h2 className="text-sm font-semibold text-slate-900 dark:text-zinc-100">
               {t.formTitle}
             </h2>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-medium text-zinc-700 dark:text-zinc-300">
+              <label
+                htmlFor="submit-repo-url"
+                className="block text-xs font-medium text-slate-700 dark:text-zinc-300"
+              >
                 {t.repoLabel}
               </label>
               <input
+                ref={repoInputRef}
+                id="submit-repo-url"
+                name="repoUrl"
                 type="url"
+                inputMode="url"
+                autoComplete="off"
+                spellCheck={false}
                 value={repoUrl}
                 onChange={(e) => setRepoUrl(e.target.value)}
                 placeholder={t.repoPlaceholder}
-                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-zinc-50 dark:bg-[#13161C] px-3 py-2 text-sm text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:outline-none focus:border-zinc-400 dark:focus:border-white/25"
+                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-[#0D1117] px-3 py-2 text-sm text-slate-900 dark:text-zinc-100 placeholder:text-slate-400 dark:placeholder:text-zinc-500 focus:border-slate-400 dark:focus:border-white/25"
               />
             </div>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-medium text-zinc-700 dark:text-zinc-300">
+              <label
+                htmlFor="submit-category"
+                className="block text-xs font-medium text-slate-700 dark:text-zinc-300"
+              >
                 {t.categoryLabel}
               </label>
-              <select
+              <SelectDropdown
+                id="submit-category"
+                ariaLabel={t.categoryLabel}
                 value={category}
-                onChange={(e) => setCategory(e.target.value as Category)}
-                className="cursor-pointer w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-zinc-50 dark:bg-[#13161C] px-3 py-2 text-sm text-zinc-900 dark:text-zinc-100 focus:outline-none focus:border-zinc-400 dark:focus:border-white/25"
-              >
-                {CATEGORIES.map((cat) => (
-                  <option key={cat} value={cat}>
-                    {CATEGORY_LABELS[locale][cat]}
-                  </option>
-                ))}
-              </select>
+                options={categoryOptions}
+                onChange={(val) => setCategory(val as Category)}
+                fullWidth={true}
+                triggerClassName="py-2 text-sm font-normal bg-[#F4F6F9] dark:bg-[#0D1117]"
+              />
             </div>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-medium text-zinc-700 dark:text-zinc-300">
+              <label
+                htmlFor="submit-tagline"
+                className="block text-xs font-medium text-slate-700 dark:text-zinc-300"
+              >
                 {t.taglineLabel}
               </label>
               <input
+                ref={taglineInputRef}
+                id="submit-tagline"
+                name="tagline"
                 type="text"
+                autoComplete="off"
                 value={tagline}
                 onChange={(e) => setTagline(e.target.value)}
                 placeholder={t.taglinePlaceholder}
-                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-zinc-50 dark:bg-[#13161C] px-3 py-2 text-sm text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:outline-none focus:border-zinc-400 dark:focus:border-white/25"
+                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-[#0D1117] px-3 py-2 text-sm text-slate-900 dark:text-zinc-100 placeholder:text-slate-400 dark:placeholder:text-zinc-500 focus:border-slate-400 dark:focus:border-white/25"
               />
             </div>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-medium text-zinc-700 dark:text-zinc-300">
-                {t.highlightsLabel}
-              </label>
+              <div className="flex items-center justify-between gap-2">
+                <label
+                  htmlFor="submit-highlights"
+                  className="block text-xs font-medium text-slate-700 dark:text-zinc-300"
+                >
+                  {t.highlightsLabel}
+                </label>
+                <span className="font-mono tabular-nums text-[11px] text-slate-400 dark:text-zinc-500">
+                  {t.highlightsProgressPrefix} {parsedHighlights.length}{' '}
+                  {t.highlightsLinesUnit} / {highlightsCharCount}{' '}
+                  {t.highlightsCharsUnit}
+                </span>
+              </div>
               <textarea
+                ref={highlightsInputRef}
+                id="submit-highlights"
+                name="highlights"
                 rows={4}
+                autoComplete="off"
                 value={highlightsText}
                 onChange={(e) => setHighlightsText(e.target.value)}
                 placeholder={t.highlightsPlaceholder}
-                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-zinc-50 dark:bg-[#13161C] px-3 py-2 text-sm text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:outline-none focus:border-zinc-400 dark:focus:border-white/25"
+                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-[#0D1117] px-3 py-2 text-sm text-slate-900 dark:text-zinc-100 placeholder:text-slate-400 dark:placeholder:text-zinc-500 focus:border-slate-400 dark:focus:border-white/25"
               />
             </div>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-medium text-zinc-700 dark:text-zinc-300">
+              <label
+                htmlFor="submit-author"
+                className="block text-xs font-medium text-slate-700 dark:text-zinc-300"
+              >
                 {t.authorLabel}
               </label>
               <input
+                id="submit-author"
+                name="authorGithub"
                 type="text"
+                autoComplete="off"
+                spellCheck={false}
                 value={authorGithub}
                 onChange={(e) => setAuthorGithub(e.target.value)}
                 placeholder={t.authorPlaceholder}
-                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-zinc-50 dark:bg-[#13161C] px-3 py-2 text-sm text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:outline-none focus:border-zinc-400 dark:focus:border-white/25"
+                className="w-full rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-[#0D1117] px-3 py-2 text-sm text-slate-900 dark:text-zinc-100 placeholder:text-slate-400 dark:placeholder:text-zinc-500 focus:border-slate-400 dark:focus:border-white/25"
               />
             </div>
 
             {errorMsg && (
-              <p className="rounded-lg border border-rose-500/25 bg-rose-500/10 px-3 py-2 text-xs text-rose-600 dark:text-rose-300">
+              <p
+                role="alert"
+                aria-live="polite"
+                className="rounded-lg border border-rose-500/25 bg-rose-500/10 px-3 py-2 text-xs text-rose-600 dark:text-rose-300"
+              >
                 {errorMsg}
               </p>
             )}
 
-            <div className="pt-1 flex flex-wrap items-center gap-2.5">
-              <button
-                type="submit"
-                className="cursor-pointer inline-flex items-center gap-1.5 rounded-lg bg-zinc-900 dark:bg-zinc-100 px-4 py-2 text-xs font-medium text-white dark:text-zinc-950 hover:bg-zinc-800 dark:hover:bg-white transition-colors"
-              >
-                <Send className="h-3.5 w-3.5" />
-                {t.submitIssueBtn}
-              </button>
-
-              <button
-                type="button"
-                onClick={handleCopyPayload}
-                className="cursor-pointer inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-zinc-50 dark:bg-[#13161C] px-3.5 py-2 text-xs font-medium text-zinc-700 dark:text-zinc-200 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
-              >
-                {copied ? (
-                  <>
-                    <Check className="h-3.5 w-3.5 text-emerald-500" />
-                    {t.copiedPayloadBtn}
-                  </>
-                ) : (
-                  <>
-                    <Copy className="h-3.5 w-3.5" />
-                    {t.copyPayloadBtn}
-                  </>
+            <div className="pt-1 space-y-2">
+              <div className="flex flex-wrap items-center gap-2.5">
+                {targetRepo && (
+                  <button
+                    type="submit"
+                    className="cursor-pointer inline-flex items-center gap-1.5 rounded-lg bg-slate-900 dark:bg-zinc-100 px-4 py-2 text-xs font-medium text-white dark:text-zinc-950 hover:bg-slate-800 dark:hover:bg-white transition-colors"
+                  >
+                    <Send className="h-3.5 w-3.5" aria-hidden="true" />
+                    {t.submitIssueBtn}
+                  </button>
                 )}
-              </button>
+
+                <button
+                  type="button"
+                  onClick={handleCopyPayload}
+                  className={
+                    targetRepo
+                      ? 'cursor-pointer inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-[#0D1117] px-3.5 py-2 text-xs font-medium text-slate-700 dark:text-zinc-200 hover:border-zinc-300 dark:hover:border-white/20 transition-colors'
+                      : 'cursor-pointer inline-flex items-center gap-1.5 rounded-lg bg-slate-900 dark:bg-zinc-100 px-4 py-2 text-xs font-medium text-white dark:text-zinc-950 hover:bg-slate-800 dark:hover:bg-white transition-colors'
+                  }
+                >
+                  {copied ? (
+                    <>
+                      <Check className="h-3.5 w-3.5 text-emerald-500" aria-hidden="true" />
+                      {t.copiedPayloadBtn}
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                      {t.copyPayloadBtn}
+                    </>
+                  )}
+                </button>
+              </div>
+
+              {targetRepo && (
+                <p className="text-[11px] leading-relaxed text-slate-500 dark:text-zinc-400">
+                  {t.submitHint}
+                </p>
+              )}
             </div>
           </form>
         </div>
@@ -274,23 +374,23 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
         <div className="lg:col-span-7 space-y-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <Rocket className="h-4 w-4 text-zinc-500 dark:text-zinc-400" />
-              <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100">
+              <Rocket className="h-4 w-4 text-slate-500 dark:text-zinc-400" aria-hidden="true" />
+              <h2 className="text-base font-semibold text-slate-900 dark:text-zinc-100">
                 {t.showcaseTitle}
               </h2>
             </div>
-            <span className="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+            <span className="font-mono tabular-nums text-xs text-slate-500 dark:text-zinc-400">
               {submissions.length}
             </span>
           </div>
 
           {submissions.length === 0 ? (
-            <div className="rounded-xl border border-dashed border-zinc-300 dark:border-white/[0.12] bg-white/60 dark:bg-[#1B1F27]/70 py-16 px-6 text-center space-y-2">
-              <Rocket className="h-8 w-8 mx-auto text-zinc-400 dark:text-zinc-500" />
-              <p className="text-sm font-medium text-zinc-800 dark:text-zinc-200">
+            <div className="rounded-xl border border-dashed border-zinc-300 dark:border-white/[0.12] bg-white/60 dark:bg-[#151B23]/70 py-16 px-6 text-center space-y-2">
+              <Rocket className="h-8 w-8 mx-auto text-slate-400 dark:text-zinc-500" aria-hidden="true" />
+              <p className="text-sm font-medium text-slate-800 dark:text-zinc-200">
                 {t.emptyTitle}
               </p>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400 max-w-md mx-auto leading-relaxed">
+              <p className="text-xs text-slate-500 dark:text-zinc-400 max-w-md mx-auto leading-relaxed">
                 {t.emptyDesc}
               </p>
             </div>
@@ -305,25 +405,29 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
                 return (
                   <article
                     key={item.id}
-                    className="rounded-xl border border-zinc-200 dark:border-white/[0.10] bg-white dark:bg-[#1B1F27] p-5 space-y-3 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
+                    className="rounded-xl border border-zinc-200/90 dark:border-white/[0.09] bg-white dark:bg-[#151B23] p-5 space-y-3 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="inline-flex items-center gap-1 rounded-full bg-violet-500/10 border border-violet-500/20 px-2.5 py-0.5 text-[11px] font-medium text-violet-700 dark:text-violet-300">
-                            <Rocket className="h-3 w-3" />
+                            <Rocket className="h-3 w-3" aria-hidden="true" />
                             {t.launchBadge}
                           </span>
                           <a
                             href={item.githubUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-base font-semibold tracking-tight text-zinc-900 dark:text-zinc-100 hover:text-black dark:hover:text-white transition-colors"
+                            translate="no"
+                            className="text-base font-semibold tracking-tight text-slate-900 dark:text-zinc-100 hover:text-black dark:hover:text-white transition-colors"
                           >
                             {item.name}
                           </a>
-                          <span className="inline-flex items-center gap-1 font-mono text-xs text-zinc-500 dark:text-zinc-400">
-                            <User className="h-3 w-3 shrink-0" />
+                          <span
+                            translate="no"
+                            className="inline-flex items-center gap-1 font-mono text-xs text-slate-500 dark:text-zinc-400"
+                          >
+                            <User className="h-3 w-3 shrink-0" aria-hidden="true" />
                             {item.owner}
                           </span>
                         </div>
@@ -334,32 +438,38 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${cardText.visitRepoPrefix} ${item.repoFullName} ${cardText.visitRepoSuffix}`}
-                        className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-zinc-50 dark:bg-white/[0.04] text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
+                        className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-white/[0.04] text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-100 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
                       >
-                        <ArrowUpRight className="h-4 w-4" />
+                        <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                       </a>
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2">
                       <CategoryBadge category={item.category} />
                       {item.language && (
-                        <span className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-zinc-500 dark:text-zinc-400">
+                        <span
+                          translate="no"
+                          className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-slate-500 dark:text-zinc-400"
+                        >
                           {item.language}
                         </span>
                       )}
                       {item.license && (
-                        <span className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-zinc-500 dark:text-zinc-400">
+                        <span
+                          translate="no"
+                          className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-slate-500 dark:text-zinc-400"
+                        >
                           {item.license}
                         </span>
                       )}
                     </div>
 
-                    <p className="text-sm text-zinc-700 dark:text-zinc-200 leading-relaxed">
+                    <p className="text-sm text-slate-700 dark:text-zinc-200 leading-relaxed">
                       {displayTagline}
                     </p>
 
                     {item.highlights.length > 0 && (
-                      <ul className="space-y-1 pl-4 list-disc text-xs text-zinc-600 dark:text-zinc-300">
+                      <ul className="space-y-1 pl-4 list-disc text-xs text-slate-600 dark:text-zinc-300">
                         {item.highlights.map((hl, idx) => (
                           <li key={idx} className="leading-relaxed">
                             {hl}
@@ -368,24 +478,41 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
                       </ul>
                     )}
 
-                    <div className="pt-3 border-t border-zinc-100 dark:border-white/[0.08] flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-500 dark:text-zinc-400">
-                      <div className="flex items-center gap-3 font-mono">
+                    <div className="pt-3 border-t border-zinc-100 dark:border-white/[0.07] flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-zinc-400">
+                      <div className="flex items-center gap-3 font-mono tabular-nums">
                         {item.starsText && (
-                          <span className="inline-flex items-center gap-1 text-zinc-700 dark:text-zinc-300">
-                            <Star className="h-3.5 w-3.5 text-amber-500 dark:text-amber-400/90" />
+                          <span className="inline-flex items-center gap-1 text-slate-700 dark:text-zinc-300">
+                            <Star
+                              className="h-3.5 w-3.5 text-amber-500 dark:text-amber-400/90"
+                              aria-hidden="true"
+                            />
                             {item.starsText}
                           </span>
                         )}
                         <span className="inline-flex items-center gap-1">
-                          <User className="h-3 w-3" />
-                          {t.byAuthor} {item.authorGithub}
+                          <User className="h-3 w-3" aria-hidden="true" />
+                          {t.byAuthor}{' '}
+                          <span translate="no">{item.authorGithub}</span>
                         </span>
                       </div>
 
-                      <span className="inline-flex items-center gap-1 font-mono text-[11px] text-zinc-400 dark:text-zinc-500">
-                        <Calendar className="h-3 w-3" />
-                        {item.submittedAt}
-                      </span>
+                      <div className="flex items-center gap-3">
+                        {item.issueUrl && (
+                          <a
+                            href={item.issueUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 text-[11px] text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200 transition-colors"
+                          >
+                            {t.viewIssue}
+                            <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                          </a>
+                        )}
+                        <span className="inline-flex items-center gap-1 font-mono tabular-nums text-[11px] text-slate-400 dark:text-zinc-500">
+                          <Calendar className="h-3 w-3" aria-hidden="true" />
+                          {item.submittedAt}
+                        </span>
+                      </div>
                     </div>
                   </article>
                 );

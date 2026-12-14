@@ -17,6 +17,7 @@ const SNAPSHOTS_DIR = path.join(DATA_DIR, 'snapshots');
 const SNAPSHOT_INDEX_FILE = path.join(SNAPSHOTS_DIR, 'index.json');
 const RANKINGS_FILE = path.join(DATA_DIR, 'rankings.json');
 const SUBMISSIONS_FILE = path.join(DATA_DIR, 'submissions.json');
+const MAX_IMPORT_LOGS = 100;
 
 const FILES = {
   projects: path.join(DATA_DIR, 'projects.json'),
@@ -57,12 +58,12 @@ export function saveStore(store: DataStore): void {
   writeJsonAtomic(FILES.projects, store.projects);
   writeJsonAtomic(FILES.issues, store.issues);
   writeJsonAtomic(FILES.issueProjects, store.issueProjects);
-  writeJsonAtomic(FILES.importLogs, store.importLogs);
+  writeJsonAtomic(FILES.importLogs, store.importLogs.slice(0, MAX_IMPORT_LOGS));
 }
 
 export function appendImportLog(log: ImportLog): void {
   const logs = readJsonArray<ImportLog>(FILES.importLogs);
-  writeJsonAtomic(FILES.importLogs, [log, ...logs]);
+  writeJsonAtomic(FILES.importLogs, [log, ...logs].slice(0, MAX_IMPORT_LOGS));
 }
 
 export function getAllProjects(): Project[] {
@@ -163,7 +164,7 @@ export function saveDailySnapshot(
   writeJsonAtomic(SNAPSHOT_INDEX_FILE, retained);
 }
 
-export function getRankings(): RankingsData | null {
+export function getRawRankings(): unknown {
   if (!fs.existsSync(RANKINGS_FILE)) {
     return null;
   }
@@ -171,7 +172,15 @@ export function getRankings(): RankingsData | null {
   if (!content) {
     return null;
   }
-  return JSON.parse(content) as RankingsData;
+  return JSON.parse(content) as unknown;
+}
+
+export function getRankings(): RankingsData | null {
+  const parsed = getRawRankings() as Partial<RankingsData> | null;
+  if (!parsed || !Array.isArray(parsed.items)) {
+    return null;
+  }
+  return parsed as RankingsData;
 }
 
 export function saveRankings(data: RankingsData): void {

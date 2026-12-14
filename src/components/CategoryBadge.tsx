@@ -1,10 +1,11 @@
 'use client';
 
-import { CATEGORY_LABELS } from '@/lib/i18n';
+import { memo } from 'react';
+import { CATEGORY_LABELS, SUB_CATEGORY_LABELS } from '@/lib/i18n';
 import type { Category } from '@/lib/types';
 import { usePreferences } from './AppPreferencesProvider';
 
-const DOT_COLORS: Record<Category, string> = {
+export const CATEGORY_DOT_COLORS: Record<Category, string> = {
   'AI Agent': 'bg-violet-500 dark:bg-violet-400',
   AI: 'bg-sky-500 dark:bg-sky-400',
   开发工具: 'bg-emerald-500 dark:bg-emerald-400',
@@ -15,13 +16,31 @@ const DOT_COLORS: Record<Category, string> = {
   其他: 'bg-zinc-400',
 };
 
-export function CategoryBadge({ category }: { category: Category }) {
+export const CategoryBadge = memo(function CategoryBadge({
+  category,
+  subCategory,
+}: {
+  category: Category;
+  subCategory?: string | null;
+}) {
   const { locale } = usePreferences();
+  const primaryLabel = CATEGORY_LABELS[locale][category];
+  const subLabel = subCategory
+    ? SUB_CATEGORY_LABELS[locale][subCategory] ?? subCategory
+    : null;
 
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 dark:border-white/[0.08] bg-zinc-100/80 dark:bg-white/[0.03] px-2.5 py-0.5 text-xs font-medium text-zinc-700 dark:text-zinc-300 shrink-0">
-      <span className={`h-1.5 w-1.5 rounded-full ${DOT_COLORS[category]}`} />
-      {CATEGORY_LABELS[locale][category]}
+    <span className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 dark:border-white/[0.08] bg-zinc-100/80 dark:bg-white/[0.04] px-2.5 py-0.5 text-xs font-medium text-slate-700 dark:text-zinc-300 shrink-0">
+      <span
+        className={`h-1.5 w-1.5 rounded-full ${CATEGORY_DOT_COLORS[category]}`}
+        aria-hidden="true"
+      />
+      <span>{primaryLabel}</span>
+      {subLabel && (
+        <span className="text-slate-400 dark:text-zinc-500 font-normal">
+          · {subLabel}
+        </span>
+      )}
     </span>
   );
-}
+});

@@ -1,9 +1,13 @@
-import { classifyProject } from './classifier';
+import { classifyProjectDetail } from './classifier';
 import { discoverIssues, fetchIssueMarkdown } from './github';
 import { parseWeeklyMarkdown } from './parser';
-import { buildSelfWeeklyIssue } from './snapshot-collector';
+import { buildSelfWeeklyIssue, parseStarsText } from './snapshot-collector';
 import { appendImportLog, readStore, saveStore } from './storage';
-import { hasEnoughChinese, translateToChinese } from './translator';
+import {
+  cleanChineseTranslation,
+  hasEnoughChinese,
+  translateToChinese,
+} from './translator';
 import type {
   DiscoveredIssue,
   ImportLog,
@@ -112,36 +116,89 @@ async function importParsedIssue(params: {
   let updated = 0;
   const newSnapshots: IssueProject[] = [];
 
+  const repoIdToKey = new Map<number, string>();
+  for (const [key, proj] of projectMap.entries()) {
+    if (proj.repoId != null) {
+      repoIdToKey.set(proj.repoId, key);
+    }
+  }
+
   for (const parsedProject of parsed.projects) {
-    const category = classifyProject({
+    const classified = classifyProjectDetail({
       repoFullName: parsedProject.repoFullName,
       description: parsedProject.description,
       language: parsedProject.language,
       rawTags: parsedProject.rawTags,
     });
 
-    const descriptionZh = await translateToChinese(parsedProject.description);
+    // Migrate renamed repo key if repoId matches an existing project under an older full name
+    const oldKeyById =
+      parsedProject.repoId != null
+        ? repoIdToKey.get(parsedProject.repoId)
+        : undefined;
+    if (oldKeyById && oldKeyById !== parsedProject.repoFullName) {
+      const oldProject = projectMap.get(oldKeyById);
+      if (oldProject && !projectMap.has(parsedProject.repoFullName)) {
+        projectMap.delete(oldKeyById);
+        projectMap.set(parsedProject.repoFullName, {
+          ...oldProject,
+          repoFullName: parsedProject.repoFullName,
+          name: parsedProject.name,
+          owner: parsedProject.owner,
+          githubUrl: parsedProject.githubUrl,
+        });
+        for (const snap of issueProjectList) {
+          if (snap.repoFullName === oldKeyById) {
+            snap.repoFullName = parsedProject.repoFullName;
+          }
+        }
+      }
+      if (parsedProject.repoId != null) {
+        repoIdToKey.set(parsedProject.repoId, parsedProject.repoFullName);
+      }
+    }
+
     const existing = projectMap.get(parsedProject.repoFullName);
+    const trimmedDesc = parsedProject.description.trim();
+    const canReuseZh =
+      existing &&
+      existing.description.trim() === trimmedDesc &&
+      existing.descriptionZh &&
+      hasEnoughChinese(existing.descriptionZh);
+    const descriptionZh = canReuseZh
+      ? cleanChineseTranslation(existing.descriptionZh!)
+      : await translateToChinese(parsedProject.description);
+
+    const parsedStars =
+      parsedProject.stars ?? parseStarsText(parsedProject.starsText);
 
     if (!existing) {
       added += 1;
       projectMap.set(parsedProject.repoFullName, {
+        repoId: parsedProject.repoId ?? null,
         repoFullName: parsedProject.repoFullName,
         name: parsedProject.name,
         owner: parsedProject.owner,
         githubUrl: parsedProject.githubUrl,
         description: parsedProject.description,
         descriptionZh,
-        category,
+        category: classified.category,
+        subCategory: classified.subCategory,
+        projectType: classified.projectType,
         latestIssueKey: target.issueKey,
         latestIssueTitle: target.title,
         firstCollectedAt: target.publishedDate,
         lastCollectedAt: target.publishedDate,
+        stars: parsedStars,
         starsText: parsedProject.starsText,
+        forks: parsedProject.forks ?? null,
         weeklyStars: parsedProject.weeklyStars,
         repoCreatedAt: parsedProject.repoCreatedAt,
         language: parsedProject.language,
       });
+      if (parsedProject.repoId != null) {
+        repoIdToKey.set(parsedProject.repoId, parsedProject.repoFullName);
+      }
     } else {
       updated += 1;
       const isNewerIssue = target.publishedDate >= existing.lastCollectedAt;
@@ -156,27 +213,44 @@ async function importParsedIssue(params: {
       const nextDescriptionZh =
         isNewerIssue && descriptionZh
           ? descriptionZh
-          : existing.descriptionZh || descriptionZh;
+          : existing.descriptionZh
+            ? cleanChineseTranslation(existing.descriptionZh)
+            : descriptionZh;
+
+      const nextCategory =
+        existing.category === '其他' && classified.category !== '其他'
+          ? classified.category
+          : isNewerIssue && classified.category !== '其他'
+            ? classified.category
+            : existing.category;
+      const nextSubCategory =
+        nextCategory === classified.category
+          ? classified.subCategory
+          : existing.subCategory ?? null;
 
       projectMap.set(parsedProject.repoFullName, {
         ...existing,
+        repoId: parsedProject.repoId ?? existing.repoId ?? null,
         name: isNewerIssue ? parsedProject.name : existing.name,
         owner: isNewerIssue ? parsedProject.owner : existing.owner,
         description: nextDescription,
         descriptionZh: nextDescriptionZh,
-        category:
-          existing.category === '其他' && category !== '其他'
-            ? category
-            : isNewerIssue && category !== '其他'
-              ? category
-              : existing.category,
+        category: nextCategory,
+        subCategory: nextSubCategory,
+        projectType: classified.projectType,
         latestIssueKey: isNewerIssue ? target.issueKey : existing.latestIssueKey,
         latestIssueTitle: isNewerIssue ? target.title : existing.latestIssueTitle,
         firstCollectedAt,
         lastCollectedAt: isNewerIssue ? target.publishedDate : existing.lastCollectedAt,
+        stars: isNewerIssue
+          ? parsedStars ?? existing.stars ?? null
+          : existing.stars ?? parsedStars ?? null,
         starsText: isNewerIssue
           ? parsedProject.starsText ?? existing.starsText
           : existing.starsText,
+        forks: isNewerIssue
+          ? parsedProject.forks ?? existing.forks ?? null
+          : existing.forks ?? parsedProject.forks ?? null,
         weeklyStars: isNewerIssue ? parsedProject.weeklyStars : existing.weeklyStars,
         repoCreatedAt: parsedProject.repoCreatedAt ?? existing.repoCreatedAt,
         language: parsedProject.language ?? existing.language,
@@ -427,6 +501,11 @@ export async function backfillChineseDescriptions(): Promise<{
       continue;
     }
     if (project.descriptionZh && hasEnoughChinese(project.descriptionZh)) {
+      const cleaned = cleanChineseTranslation(project.descriptionZh);
+      if (cleaned !== project.descriptionZh) {
+        project.descriptionZh = cleaned;
+        projectsTranslated += 1;
+      }
       continue;
     }
     const translated = await translateToChinese(project.description);
@@ -444,6 +523,11 @@ export async function backfillChineseDescriptions(): Promise<{
       snapshot.summarySnapshotZh &&
       hasEnoughChinese(snapshot.summarySnapshotZh)
     ) {
+      const cleaned = cleanChineseTranslation(snapshot.summarySnapshotZh);
+      if (cleaned !== snapshot.summarySnapshotZh) {
+        snapshot.summarySnapshotZh = cleaned;
+        snapshotsTranslated += 1;
+      }
       continue;
     }
     const translated = await translateToChinese(snapshot.summarySnapshot);

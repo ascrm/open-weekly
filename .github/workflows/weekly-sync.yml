@@ -22,6 +22,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: weekly-sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -37,6 +41,12 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Ensure fresh daily snapshot before latest sync
+        if: github.event_name != 'workflow_dispatch' || inputs.mode == 'latest'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run snapshot
 
       - name: Run weekly sync
         env:
@@ -59,7 +69,11 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/
             git commit -m "chore(sync): update weekly open-source projects"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main && git push && break
+              if [ "$i" -eq 3 ]; then exit 1; fi
+              sleep 3
+            done
           else
             echo "No changes in data/ directory."
           fi

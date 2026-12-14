@@ -1,8 +1,5 @@
-import { RankingsView } from '@/components/RankingsView';
-import { getRankings } from '@/lib/storage';
+import { redirect } from 'next/navigation';
 
-export default function RankingsPage() {
-  const rankings = getRankings();
-
-  return <RankingsView rankings={rankings} />;
+export default function RankingsRedirectPage() {
+  redirect('/');
 }

@@ -26,7 +26,10 @@ async function fetchGitHub(url: string, accept?: string): Promise<Response> {
   if (token) {
     headers.Authorization = `Bearer ${token}`;
   }
-  return fetch(url, { headers });
+  return fetch(url, {
+    headers,
+    signal: AbortSignal.timeout(15000),
+  });
 }
 
 function buildRawUrl(repo: string, filePath: string): string {

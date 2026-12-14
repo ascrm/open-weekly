@@ -1,6 +1,9 @@
-import { classifyProject } from '../src/lib/classifier';
+import { classifyProjectDetail } from '../src/lib/classifier';
 import { normalizeGitHubRepo } from '../src/lib/parser';
-import { formatStarsText } from '../src/lib/snapshot-collector';
+import {
+  formatStarsText,
+  getTodayDateCST,
+} from '../src/lib/snapshot-collector';
 import {
   getSubmissions,
   readStore,
@@ -11,12 +14,14 @@ import { translateToChinese } from '../src/lib/translator';
 import { CATEGORIES, type Category, type Submission } from '../src/lib/types';
 
 interface GitHubRepoInfo {
+  id: number;
   name: string;
   full_name: string;
   owner: { login: string };
   html_url: string;
   description: string | null;
   stargazers_count: number;
+  forks_count?: number;
   language: string | null;
   topics?: string[];
   created_at: string;
@@ -60,12 +65,12 @@ function parseCategory(raw: string, fallbackInput: {
   if ((CATEGORIES as readonly string[]).includes(trimmed)) {
     return trimmed as Category;
   }
-  return classifyProject({
+  return classifyProjectDetail({
     repoFullName: fallbackInput.repoFullName,
     description: fallbackInput.description,
     language: fallbackInput.language,
     rawTags: fallbackInput.topics,
-  });
+  }).category;
 }
 
 async function loadIssuePayload(): Promise<{
@@ -137,15 +142,15 @@ async function main(): Promise<void> {
   if (repoInfo.private || repoInfo.archived) {
     throw new Error(`仓库 ${repoInfo.full_name} 非公开活跃仓库，无法收录`);
   }
-  if (!repoInfo.license?.spdx_id) {
+  if (!repoInfo.license?.spdx_id || repoInfo.license.spdx_id === 'NOASSERTION') {
     throw new Error(`仓库 ${repoInfo.full_name} 缺少明确的开源协议 (License)`);
   }
 
   const rawTagline =
     extractSection(payload.body, '一句话定位') ||
     (repoInfo.description ?? '').trim();
-  if (!rawTagline) {
-    throw new Error(`仓库 ${repoInfo.full_name} 缺少项目定位或描述`);
+  if (!rawTagline || rawTagline.length < 6) {
+    throw new Error(`仓库 ${repoInfo.full_name} 一句话定位至少需要 6 个字符`);
   }
 
   const highlightsRaw = extractSection(payload.body, '核心亮点');
@@ -153,6 +158,9 @@ async function main(): Promise<void> {
     .split(/\r?\n/)
     .map((line) => line.replace(/^[-*•\d.\s]+/, '').trim())
     .filter(Boolean);
+  if (highlights.length < 2 || highlights.join('').length < 20) {
+    throw new Error(`仓库 ${repoInfo.full_name} 请至少填写 2 条核心亮点，且总长度不少于 20 个字符`);
+  }
 
   const rawAuthor = extractSection(payload.body, '开发者 GitHub');
   const authorGithub =
@@ -161,29 +169,35 @@ async function main(): Promise<void> {
       : `@${payload.author.replace(/^@/, '')}`;
 
   const rawCategory = extractSection(payload.body, '所属分类');
+  const classified = classifyProjectDetail({
+    repoFullName: repoInfo.full_name.toLowerCase(),
+    description: `${rawTagline} ${repoInfo.description ?? ''}`,
+    language: repoInfo.language,
+    topics: repoInfo.topics ?? [],
+  });
   const category = parseCategory(rawCategory, {
     repoFullName: repoInfo.full_name.toLowerCase(),
     description: `${rawTagline} ${repoInfo.description ?? ''}`,
     language: repoInfo.language,
     topics: repoInfo.topics ?? [],
   });
+  const subCategory =
+    category === classified.category ? classified.subCategory : null;
 
   const taglineZh = await translateToChinese(rawTagline);
-  const today = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Asia/Shanghai',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(new Date());
+  const today = getTodayDateCST();
   const starsText = formatStarsText(repoInfo.stargazers_count);
   const repoFullName = repoInfo.full_name.toLowerCase();
 
   // 1. Upsert into data/submissions.json
   const submissions = getSubmissions().filter(
-    (item) => item.repoFullName !== repoFullName
+    (item) =>
+      item.repoFullName !== repoFullName &&
+      !(item.repoId != null && item.repoId === repoInfo.id)
   );
   const newSubmission: Submission = {
     id: `sub-${Date.now()}`,
+    repoId: repoInfo.id,
     repoFullName,
     name: repoInfo.name,
     owner: repoInfo.owner.login,
@@ -204,13 +218,24 @@ async function main(): Promise<void> {
 
   // 2. Also upsert into data/projects.json so it appears on the main discovery feed
   const store = readStore();
-  const existing = store.projects.find((p) => p.repoFullName === repoFullName);
-  const restProjects = store.projects.filter(
-    (p) => p.repoFullName !== repoFullName
+  const existing = store.projects.find(
+    (p) =>
+      p.repoFullName === repoFullName ||
+      (p.repoId != null && p.repoId === repoInfo.id)
   );
+  const restProjects = store.projects.filter(
+    (p) =>
+      p.repoFullName !== repoFullName &&
+      !(p.repoId != null && p.repoId === repoInfo.id)
+  );
+
+  const hasWeeklyOrigin =
+    Boolean(existing?.latestIssueKey) &&
+    existing?.latestIssueKey !== 'community-launch';
 
   store.projects = [
     {
+      repoId: repoInfo.id,
       repoFullName,
       name: repoInfo.name,
       owner: repoInfo.owner.login,
@@ -218,11 +243,19 @@ async function main(): Promise<void> {
       description: rawTagline,
       descriptionZh: taglineZh,
       category,
-      latestIssueKey: 'community-launch',
-      latestIssueTitle: '开发者首发',
+      subCategory,
+      projectType: classified.projectType,
+      latestIssueKey: hasWeeklyOrigin
+        ? existing!.latestIssueKey
+        : 'community-launch',
+      latestIssueTitle: hasWeeklyOrigin
+        ? existing!.latestIssueTitle
+        : '开发者自荐',
       firstCollectedAt: existing?.firstCollectedAt ?? today,
       lastCollectedAt: today,
+      stars: repoInfo.stargazers_count,
       starsText,
+      forks: repoInfo.forks_count ?? existing?.forks ?? null,
       weeklyStars: existing?.weeklyStars ?? null,
       repoCreatedAt: repoInfo.created_at ? repoInfo.created_at.slice(0, 10) : null,
       language: repoInfo.language,
@@ -232,7 +265,7 @@ async function main(): Promise<void> {
   saveStore(store);
 
   console.log(
-    `[SUCCESS] 已审核收录开发者首发项目 ${repoInfo.full_name}（分类: ${category}，协议: ${repoInfo.license.spdx_id}）`
+    `[SUCCESS] 已审核收录开发者自荐项目 ${repoInfo.full_name}（分类: ${category}，协议: ${repoInfo.license.spdx_id}）`
   );
 }
 

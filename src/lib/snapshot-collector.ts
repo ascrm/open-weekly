@@ -1,3 +1,4 @@
+import { classifyProjectDetail } from './classifier';
 import { buildAndSaveRankings } from './rankings-builder';
 import { readStore, saveStore, getSnapshotIndex, readDailySnapshot, saveDailySnapshot } from './storage';
 import type {
@@ -13,6 +14,7 @@ const GITHUB_SEARCH_API = 'https://api.github.com/search/repositories';
 const GITHUB_GRAPHQL_API = 'https://api.github.com/graphql';
 
 interface SearchApiRepo {
+  id: number;
   full_name: string;
   name: string;
   owner: { login: string };
@@ -70,6 +72,24 @@ export function formatStarsText(stars: number): string {
   return String(stars);
 }
 
+export function parseStarsText(raw: string | null | undefined): number | null {
+  if (!raw) {
+    return null;
+  }
+  const cleaned = raw.replace(/,/g, '').trim().toLowerCase();
+  const kMatch = cleaned.match(/^([\d.]+)\s*k$/);
+  if (kMatch) {
+    const num = Number(kMatch[1]);
+    return Number.isFinite(num) ? Math.round(num * 1000) : null;
+  }
+  const numMatch = cleaned.match(/^(\d+)$/);
+  if (numMatch) {
+    const num = Number(numMatch[1]);
+    return Number.isFinite(num) ? num : null;
+  }
+  return null;
+}
+
 async function fetchSearchRepos(query: string, perPage = 50): Promise<RepoSnapshotEntry[]> {
   const url = `${GITHUB_SEARCH_API}?q=${encodeURIComponent(query)}&sort=stars&order=desc&per_page=${perPage}`;
   const res = await fetch(url, {
@@ -81,6 +101,7 @@ async function fetchSearchRepos(query: string, perPage = 50): Promise<RepoSnapsh
   }
   const data = (await res.json()) as SearchApiResponse;
   return (data.items ?? []).map((item) => ({
+    repoId: item.id,
     repoFullName: item.full_name.toLowerCase(),
     name: item.name,
     owner: item.owner.login,
@@ -110,7 +131,7 @@ async function fetchTrackedReposViaGraphQL(
     const fields = batch
       .map(
         (repo, idx) =>
-          `r${idx}: repository(owner: ${JSON.stringify(repo.owner)}, name: ${JSON.stringify(repo.name)}) { nameWithOwner name owner { login } url description stargazerCount forkCount primaryLanguage { name } createdAt repositoryTopics(first: 10) { nodes { topic { name } } } }`
+          `r${idx}: repository(owner: ${JSON.stringify(repo.owner)}, name: ${JSON.stringify(repo.name)}) { databaseId nameWithOwner name owner { login } url description stargazerCount forkCount primaryLanguage { name } createdAt repositoryTopics(first: 10) { nodes { topic { name } } } }`
       )
       .join('\n');
 
@@ -125,13 +146,18 @@ async function fetchTrackedReposViaGraphQL(
     });
 
     if (!res.ok) {
+      console.warn(
+        `[snapshot-collector] GraphQL batch failed: HTTP ${res.status}`
+      );
       continue;
     }
 
     const json = (await res.json()) as {
+      errors?: Array<{ message?: string }>;
       data?: Record<
         string,
         {
+          databaseId: number | null;
           nameWithOwner: string;
           name: string;
           owner: { login: string };
@@ -146,11 +172,20 @@ async function fetchTrackedReposViaGraphQL(
       >;
     };
 
+    if (Array.isArray(json.errors) && json.errors.length > 0) {
+      console.warn(
+        `[snapshot-collector] GraphQL partial errors: ${json.errors
+          .map((e) => e.message ?? 'unknown')
+          .join('; ')}`
+      );
+    }
+
     for (const repo of Object.values(json.data ?? {})) {
       if (!repo) {
         continue;
       }
       results.push({
+        repoId: repo.databaseId,
         repoFullName: repo.nameWithOwner.toLowerCase(),
         name: repo.name,
         owner: repo.owner.login,
@@ -181,27 +216,44 @@ export async function collectDailySnapshot(): Promise<{
   ];
 
   const repoMap = new Map<string, RepoSnapshotEntry>();
+  const repoIdToKey = new Map<number, string>();
+
+  function upsertSnapshotEntry(entry: RepoSnapshotEntry): void {
+    const existingKeyById =
+      entry.repoId != null ? repoIdToKey.get(entry.repoId) : undefined;
+    if (existingKeyById) {
+      return;
+    }
+    if (!repoMap.has(entry.repoFullName)) {
+      repoMap.set(entry.repoFullName, entry);
+      if (entry.repoId != null) {
+        repoIdToKey.set(entry.repoId, entry.repoFullName);
+      }
+    }
+  }
+
   for (const q of queries) {
     const entries = await fetchSearchRepos(q, 50);
     for (const entry of entries) {
-      if (!repoMap.has(entry.repoFullName)) {
-        repoMap.set(entry.repoFullName, entry);
-      }
+      upsertSnapshotEntry(entry);
     }
   }
 
   // Enrich with existing tracked projects when GITHUB_TOKEN is available
   const store = readStore();
   const missingTracked = store.projects
-    .filter((p) => !repoMap.has(p.repoFullName))
+    .filter((p) => {
+      if (p.repoId != null && repoIdToKey.has(p.repoId)) {
+        return false;
+      }
+      return !repoMap.has(p.repoFullName);
+    })
     .map((p) => ({ owner: p.owner, name: p.name }));
 
   if (missingTracked.length > 0 && process.env.GITHUB_TOKEN?.trim()) {
     const trackedEntries = await fetchTrackedReposViaGraphQL(missingTracked);
     for (const entry of trackedEntries) {
-      if (!repoMap.has(entry.repoFullName)) {
-        repoMap.set(entry.repoFullName, entry);
-      }
+      upsertSnapshotEntry(entry);
     }
   }
 
@@ -215,17 +267,87 @@ export async function collectDailySnapshot(): Promise<{
 
   saveDailySnapshot(snapshot);
 
-  // Opportunistically backfill missing language field on existing projects
+  // Sync repoId, stars, forks, language, classification and handle renames on tracked projects
+  const snapshotById = new Map<number, RepoSnapshotEntry>();
+  for (const entry of repos) {
+    if (entry.repoId != null) {
+      snapshotById.set(entry.repoId, entry);
+    }
+  }
+
   let enrichedProjects = 0;
+  const renameMap = new Map<string, string>();
   for (const project of store.projects) {
-    if (!project.language) {
-      const match = repoMap.get(project.repoFullName);
-      if (match?.language) {
-        project.language = match.language;
-        enrichedProjects += 1;
+    const match =
+      (project.repoId != null ? snapshotById.get(project.repoId) : undefined) ??
+      repoMap.get(project.repoFullName);
+    if (!match) {
+      continue;
+    }
+
+    let changed = false;
+    if (match.repoId != null && project.repoId !== match.repoId) {
+      project.repoId = match.repoId;
+      changed = true;
+    }
+    if (match.repoFullName !== project.repoFullName) {
+      renameMap.set(project.repoFullName, match.repoFullName);
+      project.repoFullName = match.repoFullName;
+      project.name = match.name;
+      project.owner = match.owner;
+      project.githubUrl = match.githubUrl;
+      changed = true;
+    }
+    if (!project.language && match.language) {
+      project.language = match.language;
+      changed = true;
+    }
+    if (project.stars !== match.stars || project.forks !== match.forks) {
+      project.stars = match.stars;
+      project.starsText = formatStarsText(match.stars);
+      project.forks = match.forks;
+      changed = true;
+    }
+    const classified = classifyProjectDetail({
+      repoFullName: match.repoFullName,
+      description: match.description || project.description,
+      language: match.language ?? project.language,
+      rawTags: match.topics,
+    });
+    if (
+      project.category !== classified.category ||
+      project.subCategory !== classified.subCategory ||
+      project.projectType !== classified.projectType
+    ) {
+      project.category = classified.category;
+      project.subCategory = classified.subCategory;
+      project.projectType = classified.projectType;
+      changed = true;
+    }
+    if (changed) {
+      enrichedProjects += 1;
+    }
+  }
+
+  if (renameMap.size > 0) {
+    // Deduplicate projects if renamed repo collided with an existing record
+    const deduped = new Map<string, (typeof store.projects)[number]>();
+    for (const p of store.projects) {
+      const existing = deduped.get(p.repoFullName);
+      if (!existing || p.lastCollectedAt > existing.lastCollectedAt) {
+        deduped.set(p.repoFullName, p);
+      }
+    }
+    store.projects = Array.from(deduped.values());
+
+    for (const ip of store.issueProjects) {
+      const nextKey = renameMap.get(ip.repoFullName);
+      if (nextKey) {
+        ip.repoFullName = nextKey;
       }
     }
   }
+
   if (enrichedProjects > 0) {
     saveStore(store);
   }
@@ -270,13 +392,20 @@ export function buildSelfWeeklyIssue(topN = 20): {
     return null;
   }
 
-  const baselineMap = new Map(
-    baseline.repos.map((repo) => [repo.repoFullName, repo])
-  );
+  const baselineById = new Map<number, RepoSnapshotEntry>();
+  const baselineByName = new Map<string, RepoSnapshotEntry>();
+  for (const repo of baseline.repos) {
+    baselineByName.set(repo.repoFullName, repo);
+    if (repo.repoId != null) {
+      baselineById.set(repo.repoId, repo);
+    }
+  }
 
   const candidates: Array<{ entry: RepoSnapshotEntry; weeklyStars: number }> = [];
   for (const entry of latest.repos) {
-    const prev = baselineMap.get(entry.repoFullName);
+    const prev =
+      (entry.repoId != null ? baselineById.get(entry.repoId) : undefined) ??
+      baselineByName.get(entry.repoFullName);
     let weeklyStars: number | null = null;
     if (prev) {
       weeklyStars = entry.stars - prev.stars;
@@ -312,13 +441,16 @@ export function buildSelfWeeklyIssue(topN = 20): {
   };
 
   const projects: ParsedProject[] = top.map(({ entry, weeklyStars }, idx) => ({
+    repoId: entry.repoId ?? null,
     repoFullName: entry.repoFullName,
     name: entry.name,
     owner: entry.owner,
     githubUrl: entry.githubUrl,
     description: entry.description,
     rank: idx + 1,
+    stars: entry.stars,
     starsText: formatStarsText(entry.stars),
+    forks: entry.forks,
     weeklyStars,
     repoCreatedAt: entry.createdAt,
     language: entry.language,

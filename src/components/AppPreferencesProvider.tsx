@@ -1,10 +1,17 @@
 'use client';
 
-import { createContext, useContext, useEffect, useState } from 'react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+} from 'react';
 import type { Locale } from '@/lib/i18n';
 
 export type Theme = 'dark' | 'light';
-export type ModalKind = 'community' | 'sponsor' | null;
+export type ModalKind = 'community' | 'sponsor' | 'rss' | null;
 
 interface AppPreferencesContextValue {
   theme: Theme;
@@ -54,44 +61,47 @@ export function AppPreferencesProvider({
     }
   }, []);
 
-  function toggleTheme() {
+  const toggleTheme = useCallback(() => {
     setTheme((prev) => {
       const next: Theme = prev === 'dark' ? 'light' : 'dark';
       window.localStorage.setItem(THEME_STORAGE_KEY, next);
       document.documentElement.classList.toggle('dark', next === 'dark');
       return next;
     });
-  }
+  }, []);
 
-  function toggleLocale() {
+  const toggleLocale = useCallback(() => {
     setLocale((prev) => {
       const next: Locale = prev === 'zh' ? 'en' : 'zh';
       window.localStorage.setItem(LOCALE_STORAGE_KEY, next);
       document.documentElement.lang = next === 'en' ? 'en' : 'zh-CN';
       return next;
     });
-  }
+  }, []);
 
-  function openModal(modal: Exclude<ModalKind, null>) {
+  const openModal = useCallback((modal: Exclude<ModalKind, null>) => {
     setActiveModal(modal);
-  }
+  }, []);
 
-  function closeModal() {
+  const closeModal = useCallback(() => {
     setActiveModal(null);
-  }
+  }, []);
+
+  const value = useMemo(
+    () => ({
+      theme,
+      toggleTheme,
+      locale,
+      toggleLocale,
+      activeModal,
+      openModal,
+      closeModal,
+    }),
+    [theme, toggleTheme, locale, toggleLocale, activeModal, openModal, closeModal]
+  );
 
   return (
-    <AppPreferencesContext.Provider
-      value={{
-        theme,
-        toggleTheme,
-        locale,
-        toggleLocale,
-        activeModal,
-        openModal,
-        closeModal,
-      }}
-    >
+    <AppPreferencesContext.Provider value={value}>
       {children}
     </AppPreferencesContext.Provider>
   );

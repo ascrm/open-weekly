@@ -11,7 +11,23 @@ export const CATEGORIES = [
 
 export type Category = (typeof CATEGORIES)[number];
 
+export const PROJECT_TYPES = ['project', 'collection'] as const;
+
+export type ProjectType = (typeof PROJECT_TYPES)[number];
+
+export const SUB_CATEGORIES: Record<Category, readonly string[]> = {
+  'AI Agent': ['Agent 框架', 'Agent Skills', 'MCP 服务', '垂直 Agent'],
+  AI: ['大模型与推理', '多模态与视觉', 'RAG 与知识库'],
+  开发工具: ['命令行与终端', '编辑器与 IDE', '逆向与安全', '构建与测试'],
+  前端: ['UI 与组件库', 'Web 与跨端框架'],
+  后端: ['API 与服务框架', '运维与自托管'],
+  数据库: ['关系与通用数据库', '向量与图数据库'],
+  效率工具: ['桌面与系统工具', '自动化与工作流'],
+  其他: [],
+};
+
 export interface Project {
+  repoId?: number | null;
   repoFullName: string;
   name: string;
   owner: string;
@@ -19,13 +35,18 @@ export interface Project {
   description: string;
   descriptionZh?: string;
   category: Category;
+  subCategory?: string | null;
+  projectType?: ProjectType;
   latestIssueKey: string;
   latestIssueTitle: string;
   firstCollectedAt: string;
   lastCollectedAt: string;
+  stars?: number | null;
   starsText: string | null;
+  forks?: number | null;
   weeklyStars: number | null;
   repoCreatedAt: string | null;
+  createdAt?: string | null;
   language: string | null;
 }
 
@@ -75,13 +96,16 @@ export interface DiscoveredIssue {
 }
 
 export interface ParsedProject {
+  repoId?: number | null;
   repoFullName: string;
   name: string;
   owner: string;
   githubUrl: string;
   description: string;
   rank: number | null;
+  stars?: number | null;
   starsText: string | null;
+  forks?: number | null;
   weeklyStars: number | null;
   repoCreatedAt: string | null;
   language: string | null;
@@ -101,6 +125,7 @@ export interface DataStore {
 }
 
 export interface RepoSnapshotEntry {
+  repoId?: number | null;
   repoFullName: string;
   name: string;
   owner: string;
@@ -127,7 +152,8 @@ export interface SnapshotIndexItem {
 }
 
 export interface RankedProject {
-  rank: number;
+  rank?: number;
+  repoId?: number | null;
   repoFullName: string;
   name: string;
   owner: string;
@@ -135,6 +161,8 @@ export interface RankedProject {
   description: string;
   descriptionZh: string;
   category: Category;
+  subCategory?: string | null;
+  projectType: ProjectType;
   stars: number;
   starsText: string;
   forks: number;
@@ -144,22 +172,15 @@ export interface RankedProject {
   weeklyStars: number | null;
 }
 
-export interface LanguageRankingGroup {
-  language: string;
-  totalCount: number;
-  items: RankedProject[];
-}
-
 export interface RankingsData {
   updatedAt: string;
   snapshotDate: string;
-  darkHorses: RankedProject[];
-  languages: LanguageRankingGroup[];
-  aiPicks: RankedProject[];
+  items: RankedProject[];
 }
 
 export interface Submission {
   id: string;
+  repoId?: number | null;
   repoFullName: string;
   name: string;
   owner: string;

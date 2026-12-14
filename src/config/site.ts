@@ -1,7 +1,16 @@
+const rawSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : 'https://open-weekly.vercel.app');
+
 export const SITE_CONFIG = {
-  // 配置承载自荐 Issue 的 GitHub 仓库（格式：owner/repo），留空时表单支持一键复制投稿内容
-  githubRepo: '',
+  siteUrl: rawSiteUrl.replace(/\/+$/, ''),
+  // 配置承载自荐 Issue 的 GitHub 仓库（格式：owner/repo）
+  githubRepo:
+    process.env.NEXT_PUBLIC_GITHUB_REPO?.trim() || 'ascrm/open-weekly',
   community: {
+    enabled: false,
     nameZh: 'OpenWeekly 开源交流群',
     nameEn: 'OpenWeekly Community Group',
     descZh: '欢迎关注开源项目与独立开发的同学进群交流、分享项目或参与每周讨论。',
@@ -9,7 +18,7 @@ export const SITE_CONFIG = {
     qrImage: '/images/community-qr.png',
     contactLabelZh: '群主微信号',
     contactLabelEn: 'WeChat ID',
-    contactValue: '请先在 src/config/site.ts 配置微信号',
+    contactValue: '',
     noteZh: '添加好友请备注「开源社区」，通过后拉你进群。',
     noteEn: 'Mention "OpenWeekly" when adding to receive the group invite.',
   },
