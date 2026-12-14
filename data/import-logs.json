@@ -1,5 +1,17 @@
 [
   {
+    "id": "1797259124531-6nfjv1",
+    "runAt": "2026-12-14T14:38:42.674Z",
+    "triggerType": "schedule",
+    "status": "success",
+    "issueKey": "2026-12-14",
+    "issueTitle": "2026年12月第2周",
+    "projectsTotal": 20,
+    "projectsAdded": 10,
+    "projectsUpdated": 10,
+    "message": "成功导入 2026年12月第2周（共 20 个项目，新增 10，更新 10）"
+  },
+  {
     "id": "1796632944624-ogjt6m",
     "runAt": "2026-12-07T08:42:23.333Z",
     "triggerType": "schedule",
