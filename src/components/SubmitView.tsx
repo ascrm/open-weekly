@@ -371,154 +371,156 @@ export function SubmitView({ submissions }: { submissions: Submission[] }) {
           </form>
         </div>
 
-        <div className="lg:col-span-7 space-y-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <Rocket className="h-4 w-4 text-slate-500 dark:text-zinc-400" aria-hidden="true" />
-              <h2 className="text-base font-semibold text-slate-900 dark:text-zinc-100">
-                {t.showcaseTitle}
-              </h2>
+        <div className="lg:col-span-7">
+          <div className="rounded-xl border border-zinc-200/90 dark:border-white/[0.09] bg-white dark:bg-[#151B23] overflow-hidden">
+            <div className="flex items-center justify-between px-5 py-4 border-b border-zinc-100 dark:border-white/[0.07]">
+              <div className="flex items-center gap-2">
+                <Rocket className="h-4 w-4 text-slate-500 dark:text-zinc-400" aria-hidden="true" />
+                <h2 className="text-sm font-semibold text-slate-900 dark:text-zinc-100">
+                  {t.showcaseTitle}
+                </h2>
+              </div>
+              <span className="font-mono tabular-nums text-xs text-slate-500 dark:text-zinc-400">
+                {submissions.length}
+              </span>
             </div>
-            <span className="font-mono tabular-nums text-xs text-slate-500 dark:text-zinc-400">
-              {submissions.length}
-            </span>
-          </div>
 
-          {submissions.length === 0 ? (
-            <div className="rounded-xl border border-dashed border-zinc-300 dark:border-white/[0.12] bg-white/60 dark:bg-[#151B23]/70 py-16 px-6 text-center space-y-2">
-              <Rocket className="h-8 w-8 mx-auto text-slate-400 dark:text-zinc-500" aria-hidden="true" />
-              <p className="text-sm font-medium text-slate-800 dark:text-zinc-200">
-                {t.emptyTitle}
-              </p>
-              <p className="text-xs text-slate-500 dark:text-zinc-400 max-w-md mx-auto leading-relaxed">
-                {t.emptyDesc}
-              </p>
-            </div>
-          ) : (
-            <div className="space-y-4">
-              {submissions.map((item) => {
-                const displayTagline =
-                  locale === 'zh'
-                    ? item.taglineZh || item.tagline
-                    : item.tagline;
+            {submissions.length === 0 ? (
+              <div className="py-16 px-6 text-center space-y-2">
+                <Rocket className="h-8 w-8 mx-auto text-slate-400 dark:text-zinc-500" aria-hidden="true" />
+                <p className="text-sm font-medium text-slate-800 dark:text-zinc-200">
+                  {t.emptyTitle}
+                </p>
+                <p className="text-xs text-slate-500 dark:text-zinc-400 max-w-md mx-auto leading-relaxed">
+                  {t.emptyDesc}
+                </p>
+              </div>
+            ) : (
+              <div className="divide-y divide-zinc-100 dark:divide-white/[0.07]">
+                {submissions.map((item) => {
+                  const displayTagline =
+                    locale === 'zh'
+                      ? item.taglineZh || item.tagline
+                      : item.tagline;
 
-                return (
-                  <article
-                    key={item.id}
-                    className="rounded-xl border border-zinc-200/90 dark:border-white/[0.09] bg-white dark:bg-[#151B23] p-5 space-y-3 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
-                  >
-                    <div className="flex items-start justify-between gap-3">
-                      <div className="min-w-0">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="inline-flex items-center gap-1 rounded-full bg-violet-500/10 border border-violet-500/20 px-2.5 py-0.5 text-[11px] font-medium text-violet-700 dark:text-violet-300">
-                            <Rocket className="h-3 w-3" aria-hidden="true" />
-                            {t.launchBadge}
-                          </span>
-                          <a
-                            href={item.githubUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            translate="no"
-                            className="text-base font-semibold tracking-tight text-slate-900 dark:text-zinc-100 hover:text-black dark:hover:text-white transition-colors"
-                          >
-                            {item.name}
-                          </a>
+                  return (
+                    <article
+                      key={item.id}
+                      className="p-5 space-y-3 hover:bg-[#F8FAFC] dark:hover:bg-[#1C232D] transition-colors"
+                    >
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="inline-flex items-center gap-1 rounded-full bg-violet-500/10 border border-violet-500/20 px-2.5 py-0.5 text-[11px] font-medium text-violet-700 dark:text-violet-300">
+                              <Rocket className="h-3 w-3" aria-hidden="true" />
+                              {t.launchBadge}
+                            </span>
+                            <a
+                              href={item.githubUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              translate="no"
+                              className="text-base font-semibold tracking-tight text-slate-900 dark:text-zinc-100 hover:text-black dark:hover:text-white transition-colors"
+                            >
+                              {item.name}
+                            </a>
+                            <span
+                              translate="no"
+                              className="inline-flex items-center gap-1 font-mono text-xs text-slate-500 dark:text-zinc-400"
+                            >
+                              <User className="h-3 w-3 shrink-0" aria-hidden="true" />
+                              {item.owner}
+                            </span>
+                          </div>
+                        </div>
+
+                        <a
+                          href={item.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${cardText.visitRepoPrefix} ${item.repoFullName} ${cardText.visitRepoSuffix}`}
+                          className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-white/[0.04] text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-100 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
+                        >
+                          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                        </a>
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2">
+                        <CategoryBadge category={item.category} />
+                        {item.language && (
                           <span
                             translate="no"
-                            className="inline-flex items-center gap-1 font-mono text-xs text-slate-500 dark:text-zinc-400"
+                            className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-slate-500 dark:text-zinc-400"
                           >
-                            <User className="h-3 w-3 shrink-0" aria-hidden="true" />
-                            {item.owner}
+                            {item.language}
+                          </span>
+                        )}
+                        {item.license && (
+                          <span
+                            translate="no"
+                            className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-slate-500 dark:text-zinc-400"
+                          >
+                            {item.license}
+                          </span>
+                        )}
+                      </div>
+
+                      <p className="text-sm text-slate-700 dark:text-zinc-200 leading-relaxed">
+                        {displayTagline}
+                      </p>
+
+                      {item.highlights.length > 0 && (
+                        <ul className="space-y-1 pl-4 list-disc text-xs text-slate-600 dark:text-zinc-300">
+                          {item.highlights.map((hl, idx) => (
+                            <li key={idx} className="leading-relaxed">
+                              {hl}
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+
+                      <div className="pt-3 border-t border-zinc-100 dark:border-white/[0.07] flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-zinc-400">
+                        <div className="flex items-center gap-3 font-mono tabular-nums">
+                          {item.starsText && (
+                            <span className="inline-flex items-center gap-1 text-slate-700 dark:text-zinc-300">
+                              <Star
+                                className="h-3.5 w-3.5 text-amber-500 dark:text-amber-400/90"
+                                aria-hidden="true"
+                              />
+                              {item.starsText}
+                            </span>
+                          )}
+                          <span className="inline-flex items-center gap-1">
+                            <User className="h-3 w-3" aria-hidden="true" />
+                            {t.byAuthor}{' '}
+                            <span translate="no">{item.authorGithub}</span>
+                          </span>
+                        </div>
+
+                        <div className="flex items-center gap-3">
+                          {item.issueUrl && (
+                            <a
+                              href={item.issueUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 text-[11px] text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200 transition-colors"
+                            >
+                              {t.viewIssue}
+                              <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                            </a>
+                          )}
+                          <span className="inline-flex items-center gap-1 font-mono tabular-nums text-[11px] text-slate-400 dark:text-zinc-500">
+                            <Calendar className="h-3 w-3" aria-hidden="true" />
+                            {item.submittedAt}
                           </span>
                         </div>
                       </div>
-
-                      <a
-                        href={item.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`${cardText.visitRepoPrefix} ${item.repoFullName} ${cardText.visitRepoSuffix}`}
-                        className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-zinc-200 dark:border-white/[0.10] bg-[#F4F6F9] dark:bg-white/[0.04] text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-100 hover:border-zinc-300 dark:hover:border-white/20 transition-colors"
-                      >
-                        <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                      </a>
-                    </div>
-
-                    <div className="flex flex-wrap items-center gap-2">
-                      <CategoryBadge category={item.category} />
-                      {item.language && (
-                        <span
-                          translate="no"
-                          className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-slate-500 dark:text-zinc-400"
-                        >
-                          {item.language}
-                        </span>
-                      )}
-                      {item.license && (
-                        <span
-                          translate="no"
-                          className="rounded-full border border-zinc-200 dark:border-white/[0.08] px-2 py-0.5 font-mono text-[11px] text-slate-500 dark:text-zinc-400"
-                        >
-                          {item.license}
-                        </span>
-                      )}
-                    </div>
-
-                    <p className="text-sm text-slate-700 dark:text-zinc-200 leading-relaxed">
-                      {displayTagline}
-                    </p>
-
-                    {item.highlights.length > 0 && (
-                      <ul className="space-y-1 pl-4 list-disc text-xs text-slate-600 dark:text-zinc-300">
-                        {item.highlights.map((hl, idx) => (
-                          <li key={idx} className="leading-relaxed">
-                            {hl}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-
-                    <div className="pt-3 border-t border-zinc-100 dark:border-white/[0.07] flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-zinc-400">
-                      <div className="flex items-center gap-3 font-mono tabular-nums">
-                        {item.starsText && (
-                          <span className="inline-flex items-center gap-1 text-slate-700 dark:text-zinc-300">
-                            <Star
-                              className="h-3.5 w-3.5 text-amber-500 dark:text-amber-400/90"
-                              aria-hidden="true"
-                            />
-                            {item.starsText}
-                          </span>
-                        )}
-                        <span className="inline-flex items-center gap-1">
-                          <User className="h-3 w-3" aria-hidden="true" />
-                          {t.byAuthor}{' '}
-                          <span translate="no">{item.authorGithub}</span>
-                        </span>
-                      </div>
-
-                      <div className="flex items-center gap-3">
-                        {item.issueUrl && (
-                          <a
-                            href={item.issueUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 text-[11px] text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200 transition-colors"
-                          >
-                            {t.viewIssue}
-                            <ExternalLink className="h-3 w-3" aria-hidden="true" />
-                          </a>
-                        )}
-                        <span className="inline-flex items-center gap-1 font-mono tabular-nums text-[11px] text-slate-400 dark:text-zinc-500">
-                          <Calendar className="h-3 w-3" aria-hidden="true" />
-                          {item.submittedAt}
-                        </span>
-                      </div>
-                    </div>
-                  </article>
-                );
-              })}
-            </div>
-          )}
+                    </article>
+                  );
+                })}
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </div>
