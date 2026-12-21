@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:33:34.576Z",
+  "updatedAt": "2026-12-21T05:58:42.109Z",
   "snapshotDate": "2026-12-21",
   "items": [
     {
@@ -13,9 +13,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 505865,
+      "stars": 505890,
       "starsText": "505.9k",
-      "forks": 120827,
+      "forks": 120829,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -40,7 +40,7 @@
         "typescript"
       ],
       "createdAt": "2026-04-14",
-      "weeklyStars": 6728
+      "weeklyStars": 6753
     },
     {
       "repoId": 54346799,
@@ -53,9 +53,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "collection",
-      "stars": 505703,
+      "stars": 505707,
       "starsText": "505.7k",
-      "forks": 57551,
+      "forks": 57552,
       "language": "Python",
       "topics": [
         "api",
@@ -73,7 +73,7 @@
         "software"
       ],
       "createdAt": "2016-03-20",
-      "weeklyStars": 917
+      "weeklyStars": 921
     },
     {
       "repoId": 28457823,
@@ -121,7 +121,7 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "collection",
-      "stars": 404045,
+      "stars": 404046,
       "starsText": "404k",
       "forks": 67364,
       "language": "Python",
@@ -133,7 +133,7 @@
         "resource"
       ],
       "createdAt": "2013-10-11",
-      "weeklyStars": 272
+      "weeklyStars": 273
     },
     {
       "repoId": 1103012935,
@@ -146,7 +146,7 @@
       "category": "AI",
       "subCategory": null,
       "projectType": "project",
-      "stars": 396539,
+      "stars": 396540,
       "starsText": "396.5k",
       "forks": 83253,
       "language": "TypeScript",
@@ -160,7 +160,7 @@
         "personal"
       ],
       "createdAt": "2025-11-24",
-      "weeklyStars": 389
+      "weeklyStars": 390
     },
     {
       "repoId": 85077558,
@@ -175,7 +175,7 @@
       "projectType": "collection",
       "stars": 374202,
       "starsText": "374.2k",
-      "forks": 45522,
+      "forks": 45526,
       "language": "TypeScript",
       "topics": [
         "angular-roadmap",
@@ -211,13 +211,13 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 354004,
+      "stars": 354016,
       "starsText": "354k",
-      "forks": 30007,
+      "forks": 30008,
       "language": "Shell",
       "topics": [],
       "createdAt": "2026-02-03",
-      "weeklyStars": 7096
+      "weeklyStars": 7108
     },
     {
       "repoId": 36633370,
@@ -230,7 +230,7 @@
       "category": "后端",
       "subCategory": "运维与自托管",
       "projectType": "collection",
-      "stars": 348270,
+      "stars": 348276,
       "starsText": "348.3k",
       "forks": 16232,
       "language": null,
@@ -245,7 +245,7 @@
         "selfhosted"
       ],
       "createdAt": "2015-06-01",
-      "weeklyStars": 2122
+      "weeklyStars": 2128
     },
     {
       "repoId": 1073224795,
@@ -258,7 +258,7 @@
       "category": "AI",
       "subCategory": null,
       "projectType": "project",
-      "stars": 341413,
+      "stars": 341423,
       "starsText": "341.4k",
       "forks": 30376,
       "language": "Shell",
@@ -273,7 +273,7 @@
         "superpowers"
       ],
       "createdAt": "2025-10-09",
-      "weeklyStars": 3753
+      "weeklyStars": 3763
     },
     {
       "repoId": 21289110,
@@ -286,7 +286,7 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "collection",
-      "stars": 341387,
+      "stars": 341393,
       "starsText": "341.4k",
       "forks": 29266,
       "language": "Python",
@@ -299,7 +299,7 @@
         "python-tools"
       ],
       "createdAt": "2014-06-27",
-      "weeklyStars": 1338
+      "weeklyStars": 1344
     },
     {
       "repoId": 1136590548,
@@ -312,9 +312,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 325846,
-      "starsText": "325.8k",
-      "forks": 47626,
+      "stars": 325855,
+      "starsText": "325.9k",
+      "forks": 47628,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -327,7 +327,7 @@
         "productivity"
       ],
       "createdAt": "2026-01-18",
-      "weeklyStars": 3103
+      "weeklyStars": 3112
     },
     {
       "repoId": 1333065091,
@@ -340,9 +340,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 298045,
+      "stars": 298048,
       "starsText": "298k",
-      "forks": 37559,
+      "forks": 37562,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -351,7 +351,7 @@
         "dsh-plugin"
       ],
       "createdAt": "2026-08-13",
-      "weeklyStars": 3154
+      "weeklyStars": 3157
     },
     {
       "repoId": 1024554267,
@@ -364,9 +364,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 274953,
+      "stars": 274956,
       "starsText": "275k",
-      "forks": 62856,
+      "forks": 62857,
       "language": "Python",
       "topics": [
         "ai",
@@ -384,7 +384,7 @@
         "openai"
       ],
       "createdAt": "2025-07-22",
-      "weeklyStars": 2897
+      "weeklyStars": 2900
     },
     {
       "repoId": 2325298,
@@ -397,9 +397,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 257421,
+      "stars": 257422,
       "starsText": "257.4k",
-      "forks": 66744,
+      "forks": 66748,
       "language": "C",
       "topics": [],
       "createdAt": "2011-09-04",
@@ -418,7 +418,7 @@
       "projectType": "project",
       "stars": 251533,
       "starsText": "251.5k",
-      "forks": 51929,
+      "forks": 51931,
       "language": "JavaScript",
       "topics": [
         "declarative",
@@ -442,13 +442,13 @@
       "category": "AI Agent",
       "subCategory": "垂直 Agent",
       "projectType": "project",
-      "stars": 234861,
+      "stars": 234867,
       "starsText": "234.9k",
       "forks": 32326,
       "language": "Rust",
       "topics": [],
       "createdAt": "2025-04-30",
-      "weeklyStars": 1865
+      "weeklyStars": 1871
     },
     {
       "repoId": 787076358,
@@ -461,7 +461,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 222418,
+      "stars": 222424,
       "starsText": "222.4k",
       "forks": 11704,
       "language": "TypeScript",
@@ -487,7 +487,7 @@
         "webscraping"
       ],
       "createdAt": "2024-04-15",
-      "weeklyStars": 2156
+      "weeklyStars": 2162
     },
     {
       "repoId": 307260205,
@@ -500,7 +500,7 @@
       "category": "开发工具",
       "subCategory": "命令行与终端",
       "projectType": "project",
-      "stars": 217127,
+      "stars": 217130,
       "starsText": "217.1k",
       "forks": 19273,
       "language": "Python",
@@ -514,7 +514,7 @@
         "yt-dlp"
       ],
       "createdAt": "2020-10-26",
-      "weeklyStars": 1679
+      "weeklyStars": 1682
     },
     {
       "repoId": 193215554,
@@ -567,9 +567,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 210314,
+      "stars": 210321,
       "starsText": "210.3k",
-      "forks": 24613,
+      "forks": 24614,
       "language": "Python",
       "topics": [
         "agent-skills"
@@ -588,7 +588,7 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "collection",
-      "stars": 200829,
+      "stars": 200832,
       "starsText": "200.8k",
       "forks": 13877,
       "language": "Go",
@@ -601,7 +601,7 @@
         "hacktoberfest"
       ],
       "createdAt": "2014-07-06",
-      "weeklyStars": 1289
+      "weeklyStars": 1292
     },
     {
       "repoId": 45717250,
@@ -616,7 +616,7 @@
       "projectType": "project",
       "stars": 200278,
       "starsText": "200.3k",
-      "forks": 76829,
+      "forks": 76828,
       "language": "C++",
       "topics": [
         "deep-learning",
@@ -642,9 +642,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 199792,
-      "starsText": "199.8k",
-      "forks": 12945,
+      "stars": 199857,
+      "starsText": "199.9k",
+      "forks": 12949,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -669,7 +669,7 @@
         "yc-backed"
       ],
       "createdAt": "2026-03-17",
-      "weeklyStars": 17632
+      "weeklyStars": 17697
     },
     {
       "repoId": 41881900,
@@ -707,9 +707,9 @@
       "category": "AI Agent",
       "subCategory": null,
       "projectType": "project",
-      "stars": 194239,
+      "stars": 194238,
       "starsText": "194.2k",
-      "forks": 106540,
+      "forks": 106539,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-03-31",
@@ -761,9 +761,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 190901,
+      "stars": 190903,
       "starsText": "190.9k",
-      "forks": 19756,
+      "forks": 19757,
       "language": "Go",
       "topics": [
         "deepseek",
@@ -782,7 +782,7 @@
         "qwen"
       ],
       "createdAt": "2023-06-26",
-      "weeklyStars": 701
+      "weeklyStars": 703
     },
     {
       "repoId": 614765452,
@@ -874,8 +874,8 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "collection",
-      "stars": 180450,
-      "starsText": "180.4k",
+      "stars": 180451,
+      "starsText": "180.5k",
       "forks": 22886,
       "language": "MDX",
       "topics": [
@@ -899,7 +899,7 @@
         "typescript"
       ],
       "createdAt": "2022-12-05",
-      "weeklyStars": 437
+      "weeklyStars": 438
     },
     {
       "repoId": 1075372545,
@@ -912,7 +912,7 @@
       "category": "AI Agent",
       "subCategory": null,
       "projectType": "project",
-      "stars": 177098,
+      "stars": 177099,
       "starsText": "177.1k",
       "forks": 28961,
       "language": "Shell",
@@ -933,7 +933,7 @@
       "projectType": "project",
       "stars": 175218,
       "starsText": "175.2k",
-      "forks": 78685,
+      "forks": 78690,
       "language": "JavaScript",
       "topics": [
         "bootstrap",
@@ -958,7 +958,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 170067,
+      "stars": 170070,
       "starsText": "170.1k",
       "forks": 35549,
       "language": "Python",
@@ -984,7 +984,7 @@
         "vlm"
       ],
       "createdAt": "2018-10-29",
-      "weeklyStars": 256
+      "weeklyStars": 259
     },
     {
       "repoId": 721767116,
@@ -997,7 +997,7 @@
       "category": "后端",
       "subCategory": "运维与自托管",
       "projectType": "project",
-      "stars": 166293,
+      "stars": 166297,
       "starsText": "166.3k",
       "forks": 11894,
       "language": "Rust",
@@ -1012,7 +1012,7 @@
         "windows"
       ],
       "createdAt": "2023-11-21",
-      "weeklyStars": 1857
+      "weeklyStars": 1861
     },
     {
       "repoId": 1106996539,
@@ -1025,7 +1025,7 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 166131,
+      "stars": 166142,
       "starsText": "166.1k",
       "forks": 17409,
       "language": "Python",
@@ -1051,7 +1051,7 @@
         "windsurf-ai"
       ],
       "createdAt": "2025-11-30",
-      "weeklyStars": 2511
+      "weeklyStars": 2522
     },
     {
       "repoId": 626805178,
@@ -1064,7 +1064,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 163430,
+      "stars": 163431,
       "starsText": "163.4k",
       "forks": 25909,
       "language": "Python",
@@ -1090,7 +1090,7 @@
         "workflow"
       ],
       "createdAt": "2023-04-12",
-      "weeklyStars": 383
+      "weeklyStars": 384
     },
     {
       "repoId": 1200597263,
@@ -1103,7 +1103,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 163294,
+      "stars": 163299,
       "starsText": "163.3k",
       "forks": 15801,
       "language": "Python",
@@ -1130,7 +1130,7 @@
         "tree-sitter"
       ],
       "createdAt": "2026-04-03",
-      "weeklyStars": 2465
+      "weeklyStars": 2470
     },
     {
       "repoId": 1031912724,
@@ -1143,7 +1143,7 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 162823,
+      "stars": 162826,
       "starsText": "162.8k",
       "forks": 10570,
       "language": "Rust",
@@ -1169,7 +1169,7 @@
         "wsl-support"
       ],
       "createdAt": "2025-08-04",
-      "weeklyStars": 1641
+      "weeklyStars": 1644
     },
     {
       "repoId": 701547123,
@@ -1182,7 +1182,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 161614,
+      "stars": 161613,
       "starsText": "161.6k",
       "forks": 23433,
       "language": "Svelte",
@@ -1204,7 +1204,26 @@
         "webui"
       ],
       "createdAt": "2023-10-06",
-      "weeklyStars": 563
+      "weeklyStars": 562
+    },
+    {
+      "repoId": 937253475,
+      "repoFullName": "anthropics/claude-code",
+      "name": "claude-code",
+      "owner": "anthropics",
+      "githubUrl": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "descriptionZh": "Claude Code 是一种代理编码工具，它位于您的终端中，了解您的代码库，并通过执行例行任务、解释复杂代码和处理 git 工作流程来帮助您更快地编码 - 所有这些都通过自然语言命令进行。",
+      "category": "AI Agent",
+      "subCategory": "Agent Skills",
+      "projectType": "project",
+      "stars": 159929,
+      "starsText": "159.9k",
+      "forks": 24818,
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2025-02-22",
+      "weeklyStars": 676
     },
     {
       "repoId": 132464395,
@@ -1219,7 +1238,7 @@
       "projectType": "project",
       "stars": 159928,
       "starsText": "159.9k",
-      "forks": 46052,
+      "forks": 46051,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -1240,25 +1259,6 @@
       "weeklyStars": 49
     },
     {
-      "repoId": 937253475,
-      "repoFullName": "anthropics/claude-code",
-      "name": "claude-code",
-      "owner": "anthropics",
-      "githubUrl": "https://github.com/anthropics/claude-code",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "descriptionZh": "Claude Code 是一种代理编码工具，它位于您的终端中，了解您的代码库，并通过执行例行任务、解释复杂代码和处理 git 工作流程来帮助您更快地编码 - 所有这些都通过自然语言命令进行。",
-      "category": "AI Agent",
-      "subCategory": "Agent Skills",
-      "projectType": "project",
-      "stars": 159924,
-      "starsText": "159.9k",
-      "forks": 24817,
-      "language": "TypeScript",
-      "topics": [],
-      "createdAt": "2025-02-22",
-      "weeklyStars": 671
-    },
-    {
       "repoId": 111583593,
       "repoFullName": "genymobile/scrcpy",
       "name": "scrcpy",
@@ -1269,9 +1269,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 158710,
+      "stars": 158711,
       "starsText": "158.7k",
-      "forks": 14508,
+      "forks": 14507,
       "language": "C",
       "topics": [
         "android",
@@ -1286,7 +1286,7 @@
         "virtualdisplay"
       ],
       "createdAt": "2017-11-21",
-      "weeklyStars": 1162
+      "weeklyStars": 1163
     },
     {
       "repoId": 599320067,
@@ -1325,7 +1325,7 @@
       "category": "AI",
       "subCategory": null,
       "projectType": "project",
-      "stars": 156415,
+      "stars": 156413,
       "starsText": "156.4k",
       "forks": 14029,
       "language": "Python",
@@ -1339,7 +1339,7 @@
         "spec-driven"
       ],
       "createdAt": "2025-08-21",
-      "weeklyStars": 897
+      "weeklyStars": 895
     },
     {
       "repoId": 589831718,
@@ -1352,7 +1352,7 @@
       "category": "AI",
       "subCategory": "多模态与视觉",
       "projectType": "project",
-      "stars": 152244,
+      "stars": 152248,
       "starsText": "152.2k",
       "forks": 18360,
       "language": "Python",
@@ -1365,7 +1365,7 @@
         "stable-diffusion"
       ],
       "createdAt": "2023-01-17",
-      "weeklyStars": 955
+      "weeklyStars": 959
     },
     {
       "repoId": 552661142,
@@ -1378,9 +1378,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 151010,
+      "stars": 151011,
       "starsText": "151k",
-      "forks": 25348,
+      "forks": 25349,
       "language": "Python",
       "topics": [
         "agents",
@@ -1405,7 +1405,7 @@
         "typescript"
       ],
       "createdAt": "2022-10-17",
-      "weeklyStars": 224
+      "weeklyStars": 225
     },
     {
       "repoId": 770153867,
@@ -1418,7 +1418,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 150038,
+      "stars": 150043,
       "starsText": "150k",
       "forks": 24260,
       "language": "Python",
@@ -1452,9 +1452,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "collection",
-      "stars": 148719,
+      "stars": 148725,
       "starsText": "148.7k",
-      "forks": 21946,
+      "forks": 21947,
       "language": "Python",
       "topics": [
         "agents",
@@ -1476,9 +1476,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 147287,
+      "stars": 147286,
       "starsText": "147.3k",
-      "forks": 8790,
+      "forks": 8791,
       "language": "TypeScript",
       "topics": [
         "iptv",
@@ -1523,7 +1523,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 100332,
+      "stars": 100339,
       "starsText": "100.3k",
       "forks": 2921,
       "language": "JavaScript",
@@ -1550,7 +1550,7 @@
         "windows-desktop"
       ],
       "createdAt": "2026-09-24",
-      "weeklyStars": 2104
+      "weeklyStars": 2111
     },
     {
       "repoId": 1398080271,
@@ -1563,7 +1563,7 @@
       "category": "开发工具",
       "subCategory": "编辑器与 IDE",
       "projectType": "project",
-      "stars": 85324,
+      "stars": 85326,
       "starsText": "85.3k",
       "forks": 14793,
       "language": "Rust",
@@ -1577,7 +1577,7 @@
         "rust"
       ],
       "createdAt": "2026-09-30",
-      "weeklyStars": 846
+      "weeklyStars": 848
     },
     {
       "repoId": 1432967563,
@@ -1590,8 +1590,8 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 67639,
-      "starsText": "67.6k",
+      "stars": 67678,
+      "starsText": "67.7k",
       "forks": 2568,
       "language": "Dart",
       "topics": [
@@ -1608,7 +1608,7 @@
         "llm"
       ],
       "createdAt": "2026-10-25",
-      "weeklyStars": 14298
+      "weeklyStars": 14337
     },
     {
       "repoId": 1385946301,
@@ -1621,13 +1621,13 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 66979,
+      "stars": 66988,
       "starsText": "67k",
-      "forks": 7492,
+      "forks": 7493,
       "language": "C++",
       "topics": [],
       "createdAt": "2026-09-24",
-      "weeklyStars": 3775
+      "weeklyStars": 3784
     },
     {
       "repoId": 1423101235,
@@ -1640,7 +1640,7 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 65723,
+      "stars": 65727,
       "starsText": "65.7k",
       "forks": 8752,
       "language": "Python",
@@ -1664,7 +1664,7 @@
         "xiaomi"
       ],
       "createdAt": "2026-10-17",
-      "weeklyStars": 978
+      "weeklyStars": 982
     },
     {
       "repoId": 1440956372,
@@ -1677,13 +1677,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 54487,
+      "stars": 54491,
       "starsText": "54.5k",
-      "forks": 10700,
+      "forks": 10701,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-10-31",
-      "weeklyStars": 1893
+      "weeklyStars": 1897
     },
     {
       "repoId": 1383809012,
@@ -1696,7 +1696,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 50815,
+      "stars": 50821,
       "starsText": "50.8k",
       "forks": 4820,
       "language": "Go",
@@ -1718,7 +1718,7 @@
         "windows"
       ],
       "createdAt": "2026-09-23",
-      "weeklyStars": 2145
+      "weeklyStars": 2151
     },
     {
       "repoId": 1410961834,
@@ -1731,9 +1731,9 @@
       "category": "开发工具",
       "subCategory": "逆向与安全",
       "projectType": "project",
-      "stars": 47921,
+      "stars": 47943,
       "starsText": "47.9k",
-      "forks": 17286,
+      "forks": 17291,
       "language": "Go",
       "topics": [
         "ai",
@@ -1758,7 +1758,7 @@
         "typescript"
       ],
       "createdAt": "2026-10-08",
-      "weeklyStars": 6805
+      "weeklyStars": 6827
     },
     {
       "repoId": 1155965274,
@@ -1771,9 +1771,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 43884,
+      "stars": 43886,
       "starsText": "43.9k",
-      "forks": 5821,
+      "forks": 5822,
       "language": "Shell",
       "topics": [
         "ai-agents",
@@ -1788,7 +1788,7 @@
         "indie-game-dev"
       ],
       "createdAt": "2026-02-12",
-      "weeklyStars": 693
+      "weeklyStars": 695
     },
     {
       "repoId": 638513786,
@@ -1801,7 +1801,7 @@
       "category": "AI",
       "subCategory": "多模态与视觉",
       "projectType": "project",
-      "stars": 39613,
+      "stars": 39615,
       "starsText": "39.6k",
       "forks": 7629,
       "language": "JavaScript",
@@ -1818,7 +1818,7 @@
         "midjourney-alternative"
       ],
       "createdAt": "2023-05-09",
-      "weeklyStars": 708
+      "weeklyStars": 710
     },
     {
       "repoId": 1267485499,
@@ -1831,9 +1831,9 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 39383,
+      "stars": 39387,
       "starsText": "39.4k",
-      "forks": 2184,
+      "forks": 2185,
       "language": "Swift",
       "topics": [
         "alt-tab",
@@ -1848,7 +1848,7 @@
         "open-source"
       ],
       "createdAt": "2026-06-12",
-      "weeklyStars": 617
+      "weeklyStars": 621
     },
     {
       "repoId": 1396526702,
@@ -1861,7 +1861,7 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 38074,
+      "stars": 38079,
       "starsText": "38.1k",
       "forks": 2151,
       "language": "C#",
@@ -1888,7 +1888,7 @@
         "windows"
       ],
       "createdAt": "2026-09-29",
-      "weeklyStars": 1920
+      "weeklyStars": 1925
     },
     {
       "repoId": 1131202426,
@@ -1901,13 +1901,13 @@
       "category": "AI Agent",
       "subCategory": "垂直 Agent",
       "projectType": "project",
-      "stars": 36841,
+      "stars": 36845,
       "starsText": "36.8k",
       "forks": 2853,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-01-09",
-      "weeklyStars": 608
+      "weeklyStars": 612
     },
     {
       "repoId": 1497050842,
@@ -1920,9 +1920,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 36697,
+      "stars": 36745,
       "starsText": "36.7k",
-      "forks": 6227,
+      "forks": 6232,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -1945,7 +1945,7 @@
         "windows"
       ],
       "createdAt": "2026-12-15",
-      "weeklyStars": 36697
+      "weeklyStars": 36745
     },
     {
       "repoId": 1481116531,
@@ -1958,9 +1958,9 @@
       "category": "AI Agent",
       "subCategory": "MCP 服务",
       "projectType": "project",
-      "stars": 34359,
+      "stars": 34383,
       "starsText": "34.4k",
-      "forks": 2621,
+      "forks": 2624,
       "language": "Rust",
       "topics": [
         "3d",
@@ -1973,7 +1973,7 @@
         "step"
       ],
       "createdAt": "2026-12-02",
-      "weeklyStars": 8871
+      "weeklyStars": 8895
     },
     {
       "repoId": 1273138090,
@@ -2005,7 +2005,7 @@
       "category": "AI",
       "subCategory": "多模态与视觉",
       "projectType": "project",
-      "stars": 33267,
+      "stars": 33268,
       "starsText": "33.3k",
       "forks": 3992,
       "language": "TypeScript",
@@ -2035,7 +2035,7 @@
       "category": "开发工具",
       "subCategory": "构建与测试",
       "projectType": "project",
-      "stars": 32703,
+      "stars": 32702,
       "starsText": "32.7k",
       "forks": 2856,
       "language": "TypeScript",
@@ -2052,7 +2052,7 @@
         "docx"
       ],
       "createdAt": "2022-09-29",
-      "weeklyStars": 58
+      "weeklyStars": 57
     },
     {
       "repoId": 1438623288,
@@ -2065,13 +2065,13 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 32346,
-      "starsText": "32.3k",
+      "stars": 32351,
+      "starsText": "32.4k",
       "forks": 2178,
       "language": "JavaScript",
       "topics": [],
       "createdAt": "2026-10-29",
-      "weeklyStars": 2264
+      "weeklyStars": 2269
     },
     {
       "repoId": 1410124849,
@@ -2084,9 +2084,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 32127,
+      "stars": 32131,
       "starsText": "32.1k",
-      "forks": 2765,
+      "forks": 2766,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -2095,7 +2095,7 @@
         "vizualization"
       ],
       "createdAt": "2026-10-08",
-      "weeklyStars": 665
+      "weeklyStars": 669
     },
     {
       "repoId": 1389011744,
@@ -2108,7 +2108,7 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 31423,
+      "stars": 31425,
       "starsText": "31.4k",
       "forks": 4207,
       "language": "JavaScript",
@@ -2135,7 +2135,7 @@
         "webgl"
       ],
       "createdAt": "2026-09-26",
-      "weeklyStars": 1775
+      "weeklyStars": 1777
     },
     {
       "repoId": 1407951147,
@@ -2148,13 +2148,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 31149,
-      "starsText": "31.1k",
-      "forks": 3091,
+      "stars": 31170,
+      "starsText": "31.2k",
+      "forks": 3093,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-10-06",
-      "weeklyStars": 2421
+      "weeklyStars": 2442
     },
     {
       "repoId": 1331135699,
@@ -2167,7 +2167,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 30948,
+      "stars": 30949,
       "starsText": "30.9k",
       "forks": 3432,
       "language": "Python",
@@ -2184,7 +2184,7 @@
         "gemini"
       ],
       "createdAt": "2026-08-11",
-      "weeklyStars": 455
+      "weeklyStars": 456
     },
     {
       "repoId": 1415551131,
@@ -2197,9 +2197,9 @@
       "category": "效率工具",
       "subCategory": "自动化与工作流",
       "projectType": "project",
-      "stars": 29692,
+      "stars": 29747,
       "starsText": "29.7k",
-      "forks": 992,
+      "forks": 996,
       "language": "Rust",
       "topics": [
         "gpui",
@@ -2211,7 +2211,7 @@
         "windows-11"
       ],
       "createdAt": "2026-10-12",
-      "weeklyStars": 10311
+      "weeklyStars": 10366
     },
     {
       "repoId": 1421825221,
@@ -2243,7 +2243,7 @@
       "category": "后端",
       "subCategory": "运维与自托管",
       "projectType": "project",
-      "stars": 27162,
+      "stars": 27164,
       "starsText": "27.2k",
       "forks": 3733,
       "language": "JavaScript",
@@ -2260,26 +2260,7 @@
         "pwa"
       ],
       "createdAt": "2026-07-18",
-      "weeklyStars": 549
-    },
-    {
-      "repoId": 1140229822,
-      "repoFullName": "cursor/plugins",
-      "name": "plugins",
-      "owner": "cursor",
-      "githubUrl": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "descriptionZh": "光标插件规范和官方插件",
-      "category": "其他",
-      "subCategory": null,
-      "projectType": "project",
-      "stars": 26724,
-      "starsText": "26.7k",
-      "forks": 3065,
-      "language": "TypeScript",
-      "topics": [],
-      "createdAt": "2026-01-23",
-      "weeklyStars": 2202
+      "weeklyStars": 551
     },
     {
       "repoId": 1500835946,
@@ -2292,13 +2273,32 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 26669,
-      "starsText": "26.7k",
-      "forks": 2060,
+      "stars": 26757,
+      "starsText": "26.8k",
+      "forks": 2071,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-12-17",
-      "weeklyStars": 26669
+      "weeklyStars": 26757
+    },
+    {
+      "repoId": 1140229822,
+      "repoFullName": "cursor/plugins",
+      "name": "plugins",
+      "owner": "cursor",
+      "githubUrl": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "descriptionZh": "光标插件规范和官方插件",
+      "category": "其他",
+      "subCategory": null,
+      "projectType": "project",
+      "stars": 26731,
+      "starsText": "26.7k",
+      "forks": 3066,
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-01-23",
+      "weeklyStars": 2209
     },
     {
       "repoId": 1437814166,
@@ -2311,9 +2311,9 @@
       "category": "效率工具",
       "subCategory": "自动化与工作流",
       "projectType": "project",
-      "stars": 26185,
+      "stars": 26189,
       "starsText": "26.2k",
-      "forks": 2147,
+      "forks": 2145,
       "language": "Rust",
       "topics": [
         "bittorrent-client",
@@ -2338,7 +2338,7 @@
         "yt-dlp"
       ],
       "createdAt": "2026-10-29",
-      "weeklyStars": 1892
+      "weeklyStars": 1896
     },
     {
       "repoId": 1440705679,
@@ -2351,13 +2351,13 @@
       "category": "AI Agent",
       "subCategory": "Agent 框架",
       "projectType": "project",
-      "stars": 25642,
+      "stars": 25643,
       "starsText": "25.6k",
       "forks": 3272,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-10-31",
-      "weeklyStars": 152
+      "weeklyStars": 153
     },
     {
       "repoId": 1385776214,
@@ -2370,13 +2370,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 25388,
+      "stars": 25389,
       "starsText": "25.4k",
       "forks": 1302,
       "language": "Kotlin",
       "topics": [],
       "createdAt": "2026-09-24",
-      "weeklyStars": 593
+      "weeklyStars": 594
     },
     {
       "repoId": 1015815983,
@@ -2389,7 +2389,7 @@
       "category": "AI Agent",
       "subCategory": "MCP 服务",
       "projectType": "project",
-      "stars": 24717,
+      "stars": 24718,
       "starsText": "24.7k",
       "forks": 3155,
       "language": "Python",
@@ -2406,7 +2406,7 @@
         "subtitles"
       ],
       "createdAt": "2025-07-08",
-      "weeklyStars": 568
+      "weeklyStars": 569
     },
     {
       "repoId": 1423892373,
@@ -2419,13 +2419,13 @@
       "category": "AI",
       "subCategory": null,
       "projectType": "project",
-      "stars": 24432,
+      "stars": 24433,
       "starsText": "24.4k",
       "forks": 2524,
       "language": "C",
       "topics": [],
       "createdAt": "2026-10-18",
-      "weeklyStars": 462
+      "weeklyStars": 463
     },
     {
       "repoId": 1398086162,
@@ -2438,9 +2438,9 @@
       "category": "开发工具",
       "subCategory": "编辑器与 IDE",
       "projectType": "project",
-      "stars": 24096,
+      "stars": 24098,
       "starsText": "24.1k",
-      "forks": 8149,
+      "forks": 8150,
       "language": "Rust",
       "topics": [
         "document-processing",
@@ -2453,7 +2453,7 @@
         "rust"
       ],
       "createdAt": "2026-09-30",
-      "weeklyStars": 887
+      "weeklyStars": 889
     },
     {
       "repoId": 1409246014,
@@ -2466,7 +2466,7 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 22382,
+      "stars": 22383,
       "starsText": "22.4k",
       "forks": 3263,
       "language": "Rust",
@@ -2482,7 +2482,7 @@
         "wasm"
       ],
       "createdAt": "2026-10-07",
-      "weeklyStars": 880
+      "weeklyStars": 881
     },
     {
       "repoId": 1413906275,
@@ -2495,13 +2495,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 21888,
-      "starsText": "21.9k",
-      "forks": 2180,
+      "stars": 21965,
+      "starsText": "22k",
+      "forks": 2186,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-10-11",
-      "weeklyStars": 7501
+      "weeklyStars": 7578
     },
     {
       "repoId": 1407950271,
@@ -2514,13 +2514,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 21830,
+      "stars": 21833,
       "starsText": "21.8k",
       "forks": 2311,
       "language": "Lean",
       "topics": [],
       "createdAt": "2026-10-06",
-      "weeklyStars": 1495
+      "weeklyStars": 1498
     },
     {
       "repoId": 1450525814,
@@ -2533,9 +2533,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 21690,
+      "stars": 21726,
       "starsText": "21.7k",
-      "forks": 881,
+      "forks": 883,
       "language": "Rust",
       "topics": [
         "file-explorer",
@@ -2546,7 +2546,7 @@
         "windows-11"
       ],
       "createdAt": "2026-11-08",
-      "weeklyStars": 8124
+      "weeklyStars": 8160
     },
     {
       "repoId": 1444573070,
@@ -2559,13 +2559,13 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 20931,
+      "stars": 20937,
       "starsText": "20.9k",
       "forks": 1452,
       "language": null,
       "topics": [],
       "createdAt": "2026-11-03",
-      "weeklyStars": 2097
+      "weeklyStars": 2103
     },
     {
       "repoId": 1438661890,
@@ -2578,9 +2578,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 20703,
+      "stars": 20709,
       "starsText": "20.7k",
-      "forks": 2913,
+      "forks": 2914,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -2603,7 +2603,7 @@
         "vlm"
       ],
       "createdAt": "2026-10-29",
-      "weeklyStars": 1673
+      "weeklyStars": 1679
     },
     {
       "repoId": 1421822085,
@@ -2616,9 +2616,9 @@
       "category": "AI",
       "subCategory": "RAG 与知识库",
       "projectType": "project",
-      "stars": 20642,
+      "stars": 20644,
       "starsText": "20.6k",
-      "forks": 6219,
+      "forks": 6218,
       "language": "JavaScript",
       "topics": [
         "agent-tools",
@@ -2634,7 +2634,7 @@
         "rollback"
       ],
       "createdAt": "2026-10-16",
-      "weeklyStars": 2731
+      "weeklyStars": 2733
     },
     {
       "repoId": 1398091865,
@@ -2647,9 +2647,9 @@
       "category": "开发工具",
       "subCategory": "编辑器与 IDE",
       "projectType": "project",
-      "stars": 20167,
+      "stars": 20166,
       "starsText": "20.2k",
-      "forks": 7932,
+      "forks": 7933,
       "language": "Rust",
       "topics": [
         "art",
@@ -2660,7 +2660,7 @@
         "video-processing"
       ],
       "createdAt": "2026-09-30",
-      "weeklyStars": 262
+      "weeklyStars": 261
     },
     {
       "repoId": 1408489772,
@@ -2673,13 +2673,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 19543,
+      "stars": 19545,
       "starsText": "19.5k",
       "forks": 5406,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-10-07",
-      "weeklyStars": 231
+      "weeklyStars": 233
     },
     {
       "repoId": 1449548089,
@@ -2692,7 +2692,7 @@
       "category": "效率工具",
       "subCategory": "自动化与工作流",
       "projectType": "project",
-      "stars": 18734,
+      "stars": 18738,
       "starsText": "18.7k",
       "forks": 1844,
       "language": "JavaScript",
@@ -2719,7 +2719,7 @@
         "windows"
       ],
       "createdAt": "2026-11-07",
-      "weeklyStars": 2404
+      "weeklyStars": 2408
     },
     {
       "repoId": 1422597771,
@@ -2732,13 +2732,13 @@
       "category": "AI Agent",
       "subCategory": "Agent 框架",
       "projectType": "project",
-      "stars": 18670,
+      "stars": 18673,
       "starsText": "18.7k",
       "forks": 2172,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-10-16",
-      "weeklyStars": 751
+      "weeklyStars": 754
     },
     {
       "repoId": 1135847870,
@@ -2751,13 +2751,13 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 18588,
+      "stars": 18589,
       "starsText": "18.6k",
       "forks": 1812,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-01-16",
-      "weeklyStars": 529
+      "weeklyStars": 530
     },
     {
       "repoId": 1443186633,
@@ -2770,7 +2770,7 @@
       "category": "后端",
       "subCategory": "运维与自托管",
       "projectType": "project",
-      "stars": 18562,
+      "stars": 18564,
       "starsText": "18.6k",
       "forks": 927,
       "language": "Rust",
@@ -2784,7 +2784,7 @@
         "windows"
       ],
       "createdAt": "2026-11-02",
-      "weeklyStars": 701
+      "weeklyStars": 703
     },
     {
       "repoId": 1390273274,
@@ -2845,9 +2845,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 17809,
+      "stars": 17818,
       "starsText": "17.8k",
-      "forks": 2027,
+      "forks": 2028,
       "language": "C++",
       "topics": [
         "android",
@@ -2855,7 +2855,7 @@
         "ios-on-android"
       ],
       "createdAt": "2026-12-09",
-      "weeklyStars": 5217
+      "weeklyStars": 5226
     },
     {
       "repoId": 1459971684,
@@ -2868,7 +2868,7 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 17772,
+      "stars": 17775,
       "starsText": "17.8k",
       "forks": 1501,
       "language": "Rust",
@@ -2895,7 +2895,7 @@
         "typescript"
       ],
       "createdAt": "2026-11-16",
-      "weeklyStars": 1101
+      "weeklyStars": 1104
     },
     {
       "repoId": 1398185212,
@@ -2908,7 +2908,7 @@
       "category": "开发工具",
       "subCategory": "编辑器与 IDE",
       "projectType": "project",
-      "stars": 17123,
+      "stars": 17122,
       "starsText": "17.1k",
       "forks": 6383,
       "language": "Rust",
@@ -2921,7 +2921,7 @@
         "rust"
       ],
       "createdAt": "2026-09-30",
-      "weeklyStars": 132
+      "weeklyStars": 131
     },
     {
       "repoId": 1449695486,
@@ -2934,9 +2934,9 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 17014,
+      "stars": 17045,
       "starsText": "17k",
-      "forks": 1003,
+      "forks": 1005,
       "language": "Rust",
       "topics": [
         "archive-manager",
@@ -2974,7 +2974,7 @@
       "category": "AI Agent",
       "subCategory": "Agent 框架",
       "projectType": "project",
-      "stars": 16617,
+      "stars": 16618,
       "starsText": "16.6k",
       "forks": 2120,
       "language": "TypeScript",
@@ -2988,7 +2988,7 @@
         "mcp"
       ],
       "createdAt": "2026-08-17",
-      "weeklyStars": 861
+      "weeklyStars": 862
     },
     {
       "repoId": 1486230957,
@@ -3001,13 +3001,13 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 16298,
+      "stars": 16310,
       "starsText": "16.3k",
-      "forks": 1929,
+      "forks": 1932,
       "language": "HLSL",
       "topics": [],
       "createdAt": "2026-12-06",
-      "weeklyStars": 7093
+      "weeklyStars": 7105
     },
     {
       "repoId": 1428347546,
@@ -3020,9 +3020,9 @@
       "category": "开发工具",
       "subCategory": "编辑器与 IDE",
       "projectType": "project",
-      "stars": 16028,
+      "stars": 16033,
       "starsText": "16k",
-      "forks": 1575,
+      "forks": 1576,
       "language": "TypeScript",
       "topics": [
         "code-editor",
@@ -3042,7 +3042,7 @@
         "terminal"
       ],
       "createdAt": "2026-10-21",
-      "weeklyStars": 1343
+      "weeklyStars": 1348
     },
     {
       "repoId": 1403446451,
@@ -3055,7 +3055,7 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 15453,
+      "stars": 15455,
       "starsText": "15.5k",
       "forks": 2603,
       "language": "Rust",
@@ -3072,7 +3072,7 @@
         "wgpu"
       ],
       "createdAt": "2026-10-03",
-      "weeklyStars": 3050
+      "weeklyStars": 3052
     },
     {
       "repoId": 1444372497,
@@ -3085,7 +3085,7 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 15130,
+      "stars": 15132,
       "starsText": "15.1k",
       "forks": 10001,
       "language": "Rust",
@@ -3098,7 +3098,7 @@
         "windows"
       ],
       "createdAt": "2026-11-03",
-      "weeklyStars": 1054
+      "weeklyStars": 1056
     },
     {
       "repoId": 1426780056,
@@ -3111,13 +3111,32 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 15123,
+      "stars": 15126,
       "starsText": "15.1k",
       "forks": 1309,
       "language": "Kotlin",
       "topics": [],
       "createdAt": "2026-10-20",
-      "weeklyStars": 364
+      "weeklyStars": 367
+    },
+    {
+      "repoId": 1503277210,
+      "repoFullName": "the-shop/mitnc",
+      "name": "mitnc",
+      "owner": "the-shop",
+      "githubUrl": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "descriptionZh": "MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人",
+      "category": "AI",
+      "subCategory": "大模型与推理",
+      "projectType": "project",
+      "stars": 14944,
+      "starsText": "14.9k",
+      "forks": 395,
+      "language": null,
+      "topics": [],
+      "createdAt": "2026-12-19",
+      "weeklyStars": 14944
     },
     {
       "repoId": 1385817306,
@@ -3139,25 +3158,6 @@
       "weeklyStars": 141
     },
     {
-      "repoId": 1503277210,
-      "repoFullName": "the-shop/mitnc",
-      "name": "mitnc",
-      "owner": "the-shop",
-      "githubUrl": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "descriptionZh": "MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人",
-      "category": "AI",
-      "subCategory": "大模型与推理",
-      "projectType": "project",
-      "stars": 14744,
-      "starsText": "14.7k",
-      "forks": 389,
-      "language": null,
-      "topics": [],
-      "createdAt": "2026-12-19",
-      "weeklyStars": 14744
-    },
-    {
       "repoId": 720999514,
       "repoFullName": "kunkundi/crossdesk",
       "name": "crossdesk",
@@ -3168,9 +3168,9 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 14544,
+      "stars": 14547,
       "starsText": "14.5k",
-      "forks": 1577,
+      "forks": 1578,
       "language": "C++",
       "topics": [
         "rtc",
@@ -3185,7 +3185,7 @@
         "web-client"
       ],
       "createdAt": "2023-11-20",
-      "weeklyStars": 640
+      "weeklyStars": 643
     },
     {
       "repoId": 1471593203,
@@ -3198,9 +3198,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 14239,
+      "stars": 14244,
       "starsText": "14.2k",
-      "forks": 858,
+      "forks": 860,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-11-25",
@@ -3217,7 +3217,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 13900,
+      "stars": 13899,
       "starsText": "13.9k",
       "forks": 1161,
       "language": "Python",
@@ -3244,7 +3244,7 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 13488,
+      "stars": 13489,
       "starsText": "13.5k",
       "forks": 1680,
       "language": "JavaScript",
@@ -3259,7 +3259,7 @@
         "vfx"
       ],
       "createdAt": "2026-10-30",
-      "weeklyStars": 711
+      "weeklyStars": 712
     },
     {
       "repoId": 1438540053,
@@ -3272,9 +3272,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 11881,
+      "stars": 11882,
       "starsText": "11.9k",
-      "forks": 2647,
+      "forks": 2648,
       "language": "Kotlin",
       "topics": [
         "accessibility",
@@ -3287,7 +3287,7 @@
         "mobile-agent"
       ],
       "createdAt": "2026-10-29",
-      "weeklyStars": 500
+      "weeklyStars": 501
     },
     {
       "repoId": 1440927503,
@@ -3398,7 +3398,7 @@
       "projectType": "project",
       "stars": 9596,
       "starsText": "9.6k",
-      "forks": 566,
+      "forks": 567,
       "language": null,
       "topics": [],
       "createdAt": "2026-10-25",
@@ -3415,7 +3415,7 @@
       "category": "开发工具",
       "subCategory": "逆向与安全",
       "projectType": "project",
-      "stars": 9326,
+      "stars": 9327,
       "starsText": "9.3k",
       "forks": 744,
       "language": "C",
@@ -3427,7 +3427,7 @@
         "windows"
       ],
       "createdAt": "2026-10-29",
-      "weeklyStars": 200
+      "weeklyStars": 201
     },
     {
       "repoId": 1467035512,
@@ -3440,13 +3440,13 @@
       "category": "开发工具",
       "subCategory": "逆向与安全",
       "projectType": "project",
-      "stars": 9245,
+      "stars": 9246,
       "starsText": "9.2k",
       "forks": 306,
       "language": "JavaScript",
       "topics": [],
       "createdAt": "2026-11-21",
-      "weeklyStars": 25
+      "weeklyStars": 26
     },
     {
       "repoId": 1485412935,
@@ -3459,9 +3459,9 @@
       "category": "AI Agent",
       "subCategory": "Agent 框架",
       "projectType": "project",
-      "stars": 8728,
+      "stars": 8735,
       "starsText": "8.7k",
-      "forks": 837,
+      "forks": 838,
       "language": "JavaScript",
       "topics": [
         "agentic-ai",
@@ -3476,7 +3476,7 @@
         "rl-environment"
       ],
       "createdAt": "2026-12-06",
-      "weeklyStars": 1450
+      "weeklyStars": 1457
     },
     {
       "repoId": 1491559010,
@@ -3489,7 +3489,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 8278,
+      "stars": 8280,
       "starsText": "8.3k",
       "forks": 900,
       "language": "Python",
@@ -3509,7 +3509,7 @@
         "uncensored-ai"
       ],
       "createdAt": "2026-12-10",
-      "weeklyStars": 1720
+      "weeklyStars": 1722
     },
     {
       "repoId": 1480450111,
@@ -3522,13 +3522,13 @@
       "category": "效率工具",
       "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 8106,
+      "stars": 8108,
       "starsText": "8.1k",
-      "forks": 518,
+      "forks": 520,
       "language": "C++",
       "topics": [],
       "createdAt": "2026-12-02",
-      "weeklyStars": 699
+      "weeklyStars": 701
     },
     {
       "repoId": 1466635339,
@@ -3541,7 +3541,7 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 8094,
+      "stars": 8095,
       "starsText": "8.1k",
       "forks": 648,
       "language": "Rust",
@@ -3558,7 +3558,7 @@
         "performance"
       ],
       "createdAt": "2026-11-21",
-      "weeklyStars": 545
+      "weeklyStars": 546
     },
     {
       "repoId": 1500399727,
@@ -3571,13 +3571,13 @@
       "category": "开发工具",
       "subCategory": "逆向与安全",
       "projectType": "project",
-      "stars": 7985,
+      "stars": 8024,
       "starsText": "8k",
-      "forks": 977,
+      "forks": 983,
       "language": "C",
       "topics": [],
       "createdAt": "2026-12-17",
-      "weeklyStars": 7985
+      "weeklyStars": 8024
     },
     {
       "repoId": 1443985070,
@@ -3639,7 +3639,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 6711,
+      "stars": 6723,
       "starsText": "6.7k",
       "forks": 969,
       "language": "JavaScript",
@@ -3666,7 +3666,7 @@
         "windows"
       ],
       "createdAt": "2026-12-14",
-      "weeklyStars": 6711
+      "weeklyStars": 6723
     },
     {
       "repoId": 1492178819,
@@ -3679,7 +3679,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 6613,
+      "stars": 6634,
       "starsText": "6.6k",
       "forks": 333,
       "language": "Python",
@@ -3695,7 +3695,7 @@
         "vllm"
       ],
       "createdAt": "2026-12-11",
-      "weeklyStars": 4331
+      "weeklyStars": 4352
     },
     {
       "repoId": 1455006582,
@@ -3717,6 +3717,30 @@
       "weeklyStars": 78
     },
     {
+      "repoId": 1504742978,
+      "repoFullName": "chipbeeregister/lossless-scaling-2026",
+      "name": "Lossless-Scaling-2026",
+      "owner": "ChipBeeRegister",
+      "githubUrl": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "descriptionZh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
+      "category": "开发工具",
+      "subCategory": "构建与测试",
+      "projectType": "project",
+      "stars": 5679,
+      "starsText": "5.7k",
+      "forks": 1,
+      "language": "HTML",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "createdAt": "2026-12-20",
+      "weeklyStars": 5679
+    },
+    {
       "repoId": 1498030094,
       "repoFullName": "azakhary/humanoit",
       "name": "humanoit",
@@ -3727,13 +3751,13 @@
       "category": "开发工具",
       "subCategory": "编辑器与 IDE",
       "projectType": "project",
-      "stars": 5603,
+      "stars": 5617,
       "starsText": "5.6k",
-      "forks": 838,
+      "forks": 841,
       "language": "JavaScript",
       "topics": [],
       "createdAt": "2026-12-15",
-      "weeklyStars": 5603
+      "weeklyStars": 5617
     },
     {
       "repoId": 1488329923,
@@ -3746,7 +3770,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "collection",
-      "stars": 4756,
+      "stars": 4757,
       "starsText": "4.8k",
       "forks": 706,
       "language": "Python",
@@ -3755,7 +3779,7 @@
         "claude"
       ],
       "createdAt": "2026-12-08",
-      "weeklyStars": 206
+      "weeklyStars": 207
     },
     {
       "repoId": 1497571407,
@@ -3768,7 +3792,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 4615,
+      "stars": 4619,
       "starsText": "4.6k",
       "forks": 502,
       "language": "Rust",
@@ -3793,7 +3817,7 @@
         "windows"
       ],
       "createdAt": "2026-12-15",
-      "weeklyStars": 4615
+      "weeklyStars": 4619
     },
     {
       "repoId": 1490501084,
@@ -3832,9 +3856,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 3798,
+      "stars": 3799,
       "starsText": "3.8k",
-      "forks": 435,
+      "forks": 436,
       "language": "TypeScript",
       "topics": [
         "2d-animation",
@@ -3857,7 +3881,7 @@
         "zero-sdk"
       ],
       "createdAt": "2026-12-09",
-      "weeklyStars": 566
+      "weeklyStars": 567
     },
     {
       "repoId": 1488556006,
@@ -3870,13 +3894,13 @@
       "category": "前端",
       "subCategory": "UI 与组件库",
       "projectType": "project",
-      "stars": 3725,
+      "stars": 3730,
       "starsText": "3.7k",
       "forks": 174,
       "language": null,
       "topics": [],
       "createdAt": "2026-12-08",
-      "weeklyStars": 522
+      "weeklyStars": 527
     },
     {
       "repoId": 1488390077,
@@ -3889,7 +3913,7 @@
       "category": "开发工具",
       "subCategory": null,
       "projectType": "project",
-      "stars": 3722,
+      "stars": 3723,
       "starsText": "3.7k",
       "forks": 342,
       "language": "Python",
@@ -3908,31 +3932,7 @@
         "xcode"
       ],
       "createdAt": "2026-12-08",
-      "weeklyStars": 435
-    },
-    {
-      "repoId": 1504742978,
-      "repoFullName": "chipbeeregister/lossless-scaling-2026",
-      "name": "Lossless-Scaling-2026",
-      "owner": "ChipBeeRegister",
-      "githubUrl": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "descriptionZh": "无损缩放是一款多功能应用程序，可在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保跨平台的任何分辨率的清晰度",
-      "category": "开发工具",
-      "subCategory": "构建与测试",
-      "projectType": "project",
-      "stars": 3361,
-      "starsText": "3.4k",
-      "forks": 0,
-      "language": "HTML",
-      "topics": [
-        "lossless-scal-download",
-        "lossless-scaling-3-dlss4-unl-2026",
-        "lossless-scaling-git-version",
-        "lossless-scaling-patched"
-      ],
-      "createdAt": "2026-12-20",
-      "weeklyStars": 3361
+      "weeklyStars": 436
     },
     {
       "repoId": 1491482026,
@@ -3945,7 +3945,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "collection",
-      "stars": 3307,
+      "stars": 3310,
       "starsText": "3.3k",
       "forks": 398,
       "language": "Python",
@@ -3954,7 +3954,7 @@
         "free-llm-api"
       ],
       "createdAt": "2026-12-10",
-      "weeklyStars": 503
+      "weeklyStars": 506
     },
     {
       "repoId": 1493371032,
@@ -3967,7 +3967,7 @@
       "category": "开发工具",
       "subCategory": "命令行与终端",
       "projectType": "project",
-      "stars": 2732,
+      "stars": 2735,
       "starsText": "2.7k",
       "forks": 33,
       "language": null,
@@ -3981,7 +3981,7 @@
         "systems-programming"
       ],
       "createdAt": "2026-12-12",
-      "weeklyStars": 993
+      "weeklyStars": 996
     },
     {
       "repoId": 1490952445,
@@ -3994,7 +3994,7 @@
       "category": "AI Agent",
       "subCategory": "Agent 框架",
       "projectType": "project",
-      "stars": 2508,
+      "stars": 2510,
       "starsText": "2.5k",
       "forks": 90,
       "language": "TypeScript",
@@ -4012,25 +4012,6 @@
       "weeklyStars": null
     },
     {
-      "repoId": 1492916537,
-      "repoFullName": "petergpt/cpp-3d-styles",
-      "name": "cpp-3d-styles",
-      "owner": "petergpt",
-      "githubUrl": "https://github.com/petergpt/cpp-3d-styles",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "descriptionZh": "探索 630 种动画风格和 15 部较长的电影。观察、研究镜头并使 C++ 适应新场景。",
-      "category": "其他",
-      "subCategory": null,
-      "projectType": "project",
-      "stars": 2501,
-      "starsText": "2.5k",
-      "forks": 340,
-      "language": "C++",
-      "topics": [],
-      "createdAt": "2026-12-11",
-      "weeklyStars": 951
-    },
-    {
       "repoId": 1502548912,
       "repoFullName": "bndrwe/bob",
       "name": "bob",
@@ -4041,9 +4022,9 @@
       "category": "AI Agent",
       "subCategory": "MCP 服务",
       "projectType": "project",
-      "stars": 2496,
+      "stars": 2503,
       "starsText": "2.5k",
-      "forks": 215,
+      "forks": 217,
       "language": "Python",
       "topics": [
         "3d",
@@ -4058,7 +4039,26 @@
         "rendering"
       ],
       "createdAt": "2026-12-18",
-      "weeklyStars": 2496
+      "weeklyStars": 2503
+    },
+    {
+      "repoId": 1492916537,
+      "repoFullName": "petergpt/cpp-3d-styles",
+      "name": "cpp-3d-styles",
+      "owner": "petergpt",
+      "githubUrl": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "descriptionZh": "探索 630 种动画风格和 15 部较长的电影。观察、研究镜头并使 C++ 适应新场景。",
+      "category": "其他",
+      "subCategory": null,
+      "projectType": "project",
+      "stars": 2502,
+      "starsText": "2.5k",
+      "forks": 340,
+      "language": "C++",
+      "topics": [],
+      "createdAt": "2026-12-11",
+      "weeklyStars": 952
     },
     {
       "repoId": 1493178280,
@@ -4071,9 +4071,9 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 2442,
+      "stars": 2443,
       "starsText": "2.4k",
-      "forks": 439,
+      "forks": 438,
       "language": "Objective-C",
       "topics": [],
       "createdAt": "2026-12-11",
@@ -4090,13 +4090,13 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 2412,
+      "stars": 2415,
       "starsText": "2.4k",
       "forks": 289,
       "language": "JavaScript",
       "topics": [],
       "createdAt": "2026-12-16",
-      "weeklyStars": 2412
+      "weeklyStars": 2415
     },
     {
       "repoId": 1488346047,
@@ -4109,7 +4109,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 2364,
+      "stars": 2366,
       "starsText": "2.4k",
       "forks": 221,
       "language": "Rust",
@@ -4130,7 +4130,7 @@
         "tokens"
       ],
       "createdAt": "2026-12-08",
-      "weeklyStars": 932
+      "weeklyStars": 934
     },
     {
       "repoId": 1491626650,
@@ -4162,13 +4162,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 2088,
+      "stars": 2094,
       "starsText": "2.1k",
-      "forks": 228,
+      "forks": 229,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-12-16",
-      "weeklyStars": 2088
+      "weeklyStars": 2094
     },
     {
       "repoId": 1489138749,
@@ -4181,9 +4181,9 @@
       "category": "开发工具",
       "subCategory": "命令行与终端",
       "projectType": "project",
-      "stars": 1872,
+      "stars": 1906,
       "starsText": "1.9k",
-      "forks": 165,
+      "forks": 166,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -4210,8 +4210,8 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 1845,
-      "starsText": "1.8k",
+      "stars": 1852,
+      "starsText": "1.9k",
       "forks": 384,
       "language": "TypeScript",
       "topics": [
@@ -4237,7 +4237,7 @@
         "video-generation"
       ],
       "createdAt": "2026-12-14",
-      "weeklyStars": 1845
+      "weeklyStars": 1852
     },
     {
       "repoId": 1489654190,
@@ -4269,13 +4269,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 1737,
+      "stars": 1748,
       "starsText": "1.7k",
       "forks": 304,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-12-19",
-      "weeklyStars": 1737
+      "weeklyStars": 1748
     },
     {
       "repoId": 1490508481,
@@ -4288,7 +4288,7 @@
       "category": "AI Agent",
       "subCategory": "Agent 框架",
       "projectType": "project",
-      "stars": 1728,
+      "stars": 1730,
       "starsText": "1.7k",
       "forks": 130,
       "language": null,
@@ -4302,7 +4302,7 @@
         "software-factory"
       ],
       "createdAt": "2026-12-09",
-      "weeklyStars": 435
+      "weeklyStars": 437
     },
     {
       "repoId": 1499238862,
@@ -4315,9 +4315,9 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 1661,
+      "stars": 1664,
       "starsText": "1.7k",
-      "forks": 121,
+      "forks": 122,
       "language": "Python",
       "topics": [
         "3d-reconstruction",
@@ -4328,7 +4328,7 @@
         "python"
       ],
       "createdAt": "2026-12-16",
-      "weeklyStars": 1661
+      "weeklyStars": 1664
     },
     {
       "repoId": 1488161652,
@@ -4369,9 +4369,9 @@
       "category": "效率工具",
       "subCategory": null,
       "projectType": "project",
-      "stars": 1475,
+      "stars": 1478,
       "starsText": "1.5k",
-      "forks": 107,
+      "forks": 106,
       "language": "Swift",
       "topics": [],
       "createdAt": "2026-12-12",
@@ -4388,13 +4388,13 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 1453,
+      "stars": 1456,
       "starsText": "1.5k",
       "forks": 85,
       "language": "PowerShell",
       "topics": [],
       "createdAt": "2026-12-17",
-      "weeklyStars": 1453
+      "weeklyStars": 1456
     },
     {
       "repoId": 1502267087,
@@ -4505,7 +4505,7 @@
       "category": "AI Agent",
       "subCategory": "Agent Skills",
       "projectType": "project",
-      "stars": 1313,
+      "stars": 1314,
       "starsText": "1.3k",
       "forks": 148,
       "language": "Python",
@@ -4554,7 +4554,7 @@
       "category": "AI",
       "subCategory": "多模态与视觉",
       "projectType": "project",
-      "stars": 1241,
+      "stars": 1240,
       "starsText": "1.2k",
       "forks": 0,
       "language": null,
@@ -4562,7 +4562,7 @@
         "uncensored-ai-image-video-generator"
       ],
       "createdAt": "2026-12-14",
-      "weeklyStars": 1241
+      "weeklyStars": 1240
     },
     {
       "repoId": 1493660300,
@@ -4575,7 +4575,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 1236,
+      "stars": 1237,
       "starsText": "1.2k",
       "forks": 147,
       "language": "Python",
@@ -4594,7 +4594,7 @@
       "category": "AI",
       "subCategory": "多模态与视觉",
       "projectType": "collection",
-      "stars": 1225,
+      "stars": 1232,
       "starsText": "1.2k",
       "forks": 162,
       "language": null,
@@ -4621,7 +4621,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "collection",
-      "stars": 1214,
+      "stars": 1215,
       "starsText": "1.2k",
       "forks": 141,
       "language": "Python",
@@ -4644,7 +4644,7 @@
         "trading-bot"
       ],
       "createdAt": "2026-12-11",
-      "weeklyStars": 183
+      "weeklyStars": 184
     },
     {
       "repoId": 1491887366,
@@ -4657,9 +4657,9 @@
       "category": "AI Agent",
       "subCategory": "Agent 框架",
       "projectType": "project",
-      "stars": 1211,
+      "stars": 1214,
       "starsText": "1.2k",
-      "forks": 12,
+      "forks": 13,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -4687,7 +4687,7 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 1206,
+      "stars": 1207,
       "starsText": "1.2k",
       "forks": 84,
       "language": "Go",
@@ -4714,7 +4714,26 @@
         "windows"
       ],
       "createdAt": "2026-12-17",
-      "weeklyStars": 1206
+      "weeklyStars": 1207
+    },
+    {
+      "repoId": 1499332805,
+      "repoFullName": "guangyiding/oppo-pad-mini-macos-release",
+      "name": "OPPO-Pad-Mini-macOS-Release",
+      "owner": "GuangYiDing",
+      "githubUrl": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "descriptionZh": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级触摸 UX、启动图像和双启动指南",
+      "category": "效率工具",
+      "subCategory": "桌面与系统工具",
+      "projectType": "project",
+      "stars": 1198,
+      "starsText": "1.2k",
+      "forks": 212,
+      "language": "C++",
+      "topics": [],
+      "createdAt": "2026-12-16",
+      "weeklyStars": 1198
     },
     {
       "repoId": 1492410748,
@@ -4727,37 +4746,13 @@
       "category": "其他",
       "subCategory": null,
       "projectType": "project",
-      "stars": 1188,
+      "stars": 1192,
       "starsText": "1.2k",
       "forks": 209,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-12-11",
       "weeklyStars": null
-    },
-    {
-      "repoId": 1498891528,
-      "repoFullName": "yushu-ing/macoverseas",
-      "name": "MacOverseas",
-      "owner": "yushu-ing",
-      "githubUrl": "https://github.com/yushu-ing/MacOverseas",
-      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
-      "descriptionZh": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
-      "category": "效率工具",
-      "subCategory": "桌面与系统工具",
-      "projectType": "project",
-      "stars": 1183,
-      "starsText": "1.2k",
-      "forks": 93,
-      "language": "Swift",
-      "topics": [
-        "cat-app",
-        "liquid-glass",
-        "macos",
-        "swiftui"
-      ],
-      "createdAt": "2026-12-16",
-      "weeklyStars": 1183
     },
     {
       "repoId": 1503702522,
@@ -4770,9 +4765,9 @@
       "category": "AI",
       "subCategory": "大模型与推理",
       "projectType": "project",
-      "stars": 1161,
+      "stars": 1190,
       "starsText": "1.2k",
-      "forks": 333,
+      "forks": 339,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -4787,37 +4782,31 @@
         "pretraining"
       ],
       "createdAt": "2026-12-19",
-      "weeklyStars": 1161
+      "weeklyStars": 1190
     },
     {
-      "repoId": 1493270971,
-      "repoFullName": "shintokosei/opusetta",
-      "name": "Opusetta",
-      "owner": "ShintoKosei",
-      "githubUrl": "https://github.com/ShintoKosei/Opusetta",
-      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-      "descriptionZh": "适用于 Android 的 LSPod (API 102) 设备区域和环境防护模块",
-      "category": "AI",
-      "subCategory": "大模型与推理",
+      "repoId": 1498891528,
+      "repoFullName": "yushu-ing/macoverseas",
+      "name": "MacOverseas",
+      "owner": "yushu-ing",
+      "githubUrl": "https://github.com/yushu-ing/MacOverseas",
+      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "descriptionZh": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "category": "效率工具",
+      "subCategory": "桌面与系统工具",
       "projectType": "project",
-      "stars": 1134,
-      "starsText": "1.1k",
-      "forks": 102,
-      "language": "Kotlin",
+      "stars": 1185,
+      "starsText": "1.2k",
+      "forks": 93,
+      "language": "Swift",
       "topics": [
-        "android",
-        "claude",
-        "jetpack-compose",
-        "kotlin",
-        "libxposed",
-        "lsposed",
-        "miuix",
-        "privacy",
-        "region-spoofing",
-        "xposed"
+        "cat-app",
+        "liquid-glass",
+        "macos",
+        "swiftui"
       ],
-      "createdAt": "2026-12-11",
-      "weeklyStars": null
+      "createdAt": "2026-12-16",
+      "weeklyStars": 1185
     }
   ]
 }

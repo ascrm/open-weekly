@@ -1,5 +1,17 @@
 [
   {
+    "id": "1797832727239-brfbqd",
+    "runAt": "2026-12-21T05:58:44.116Z",
+    "triggerType": "schedule",
+    "status": "success",
+    "issueKey": "2026-12-21",
+    "issueTitle": "2026年12月第3周",
+    "projectsTotal": 20,
+    "projectsAdded": 13,
+    "projectsUpdated": 7,
+    "message": "成功导入 2026年12月第3周（共 20 个项目，新增 13，更新 7）"
+  },
+  {
     "id": "1797259124531-6nfjv1",
     "runAt": "2026-12-14T14:38:42.674Z",
     "triggerType": "schedule",

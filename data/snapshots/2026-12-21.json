@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "capturedAt": "2026-12-21T05:33:34.576Z",
+  "capturedAt": "2026-12-21T05:58:42.109Z",
   "repoCount": 175,
   "repos": [
     {
@@ -10,8 +10,8 @@
       "owner": "morluto",
       "githubUrl": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 505865,
-      "forks": 120827,
+      "stars": 505890,
+      "forks": 120829,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -44,8 +44,8 @@
       "owner": "public-apis",
       "githubUrl": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
-      "stars": 505703,
-      "forks": 57551,
+      "stars": 505707,
+      "forks": 57552,
       "language": "Python",
       "topics": [
         "api",
@@ -100,7 +100,7 @@
       "owner": "EbookFoundation",
       "githubUrl": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stars": 404045,
+      "stars": 404046,
       "forks": 67364,
       "language": "Python",
       "topics": [
@@ -119,7 +119,7 @@
       "owner": "openclaw",
       "githubUrl": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-      "stars": 396539,
+      "stars": 396540,
       "forks": 83253,
       "language": "TypeScript",
       "topics": [
@@ -141,7 +141,7 @@
       "githubUrl": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "stars": 374202,
-      "forks": 45522,
+      "forks": 45526,
       "language": "TypeScript",
       "topics": [
         "angular-roadmap",
@@ -172,8 +172,8 @@
       "owner": "mattpocock",
       "githubUrl": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 354004,
-      "forks": 30007,
+      "stars": 354016,
+      "forks": 30008,
       "language": "Shell",
       "topics": [],
       "createdAt": "2026-02-03"
@@ -185,7 +185,7 @@
       "owner": "awesome-selfhosted",
       "githubUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "stars": 348270,
+      "stars": 348276,
       "forks": 16232,
       "language": null,
       "topics": [
@@ -207,7 +207,7 @@
       "owner": "obra",
       "githubUrl": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 341413,
+      "stars": 341423,
       "forks": 30376,
       "language": "Shell",
       "topics": [
@@ -229,7 +229,7 @@
       "owner": "vinta",
       "githubUrl": "https://github.com/vinta/awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "stars": 341387,
+      "stars": 341393,
       "forks": 29266,
       "language": "Python",
       "topics": [
@@ -249,8 +249,8 @@
       "owner": "affaan-m",
       "githubUrl": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 325846,
-      "forks": 47626,
+      "stars": 325855,
+      "forks": 47628,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -271,8 +271,8 @@
       "owner": "deepseek-ai",
       "githubUrl": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 298045,
-      "forks": 37559,
+      "stars": 298048,
+      "forks": 37562,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -289,8 +289,8 @@
       "owner": "NousResearch",
       "githubUrl": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 274953,
-      "forks": 62856,
+      "stars": 274956,
+      "forks": 62857,
       "language": "Python",
       "topics": [
         "ai",
@@ -316,8 +316,8 @@
       "owner": "torvalds",
       "githubUrl": "https://github.com/torvalds/linux",
       "description": "Linux kernel source tree",
-      "stars": 257421,
-      "forks": 66744,
+      "stars": 257422,
+      "forks": 66748,
       "language": "C",
       "topics": [],
       "createdAt": "2011-09-04"
@@ -330,7 +330,7 @@
       "githubUrl": "https://github.com/react/react",
       "description": "The library for web and native user interfaces.",
       "stars": 251533,
-      "forks": 51929,
+      "forks": 51931,
       "language": "JavaScript",
       "topics": [
         "declarative",
@@ -349,7 +349,7 @@
       "owner": "anomalyco",
       "githubUrl": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
-      "stars": 234861,
+      "stars": 234867,
       "forks": 32326,
       "language": "Rust",
       "topics": [],
@@ -362,7 +362,7 @@
       "owner": "firecrawl",
       "githubUrl": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 222418,
+      "stars": 222424,
       "forks": 11704,
       "language": "TypeScript",
       "topics": [
@@ -395,7 +395,7 @@
       "owner": "yt-dlp",
       "githubUrl": "https://github.com/yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
-      "stars": 217127,
+      "stars": 217130,
       "forks": 19273,
       "language": "Python",
       "topics": [
@@ -450,8 +450,8 @@
       "owner": "anthropics",
       "githubUrl": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
-      "stars": 210314,
-      "forks": 24613,
+      "stars": 210321,
+      "forks": 24614,
       "language": "Python",
       "topics": [
         "agent-skills"
@@ -465,7 +465,7 @@
       "owner": "avelino",
       "githubUrl": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
-      "stars": 200829,
+      "stars": 200832,
       "forks": 13877,
       "language": "Go",
       "topics": [
@@ -486,7 +486,7 @@
       "githubUrl": "https://github.com/tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "stars": 200278,
-      "forks": 76829,
+      "forks": 76828,
       "language": "C++",
       "topics": [
         "deep-learning",
@@ -507,8 +507,8 @@
       "owner": "stablyai",
       "githubUrl": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 199792,
-      "forks": 12945,
+      "stars": 199857,
+      "forks": 12949,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -560,8 +560,8 @@
       "owner": "ultraworkers",
       "githubUrl": "https://github.com/ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "stars": 194239,
-      "forks": 106540,
+      "stars": 194238,
+      "forks": 106539,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-03-31"
@@ -602,8 +602,8 @@
       "owner": "ollama",
       "githubUrl": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 190901,
-      "forks": 19756,
+      "stars": 190903,
+      "forks": 19757,
       "language": "Go",
       "topics": [
         "deepseek",
@@ -697,7 +697,7 @@
       "owner": "f",
       "githubUrl": "https://github.com/f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 180450,
+      "stars": 180451,
       "forks": 22886,
       "language": "MDX",
       "topics": [
@@ -729,7 +729,7 @@
       "owner": "msitarzewski",
       "githubUrl": "https://github.com/msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "stars": 177098,
+      "stars": 177099,
       "forks": 28961,
       "language": "Shell",
       "topics": [],
@@ -743,7 +743,7 @@
       "githubUrl": "https://github.com/twbs/bootstrap",
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "stars": 175218,
-      "forks": 78685,
+      "forks": 78690,
       "language": "JavaScript",
       "topics": [
         "bootstrap",
@@ -763,7 +763,7 @@
       "owner": "huggingface",
       "githubUrl": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "stars": 170067,
+      "stars": 170070,
       "forks": 35549,
       "language": "Python",
       "topics": [
@@ -796,7 +796,7 @@
       "owner": "clash-verge-rev",
       "githubUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stars": 166293,
+      "stars": 166297,
       "forks": 11894,
       "language": "Rust",
       "topics": [
@@ -818,7 +818,7 @@
       "owner": "nextlevelbuilder",
       "githubUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 166131,
+      "stars": 166142,
       "forks": 17409,
       "language": "Python",
       "topics": [
@@ -851,7 +851,7 @@
       "owner": "langgenius",
       "githubUrl": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163430,
+      "stars": 163431,
       "forks": 25909,
       "language": "Python",
       "topics": [
@@ -884,7 +884,7 @@
       "owner": "Graphify-Labs",
       "githubUrl": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 163294,
+      "stars": 163299,
       "forks": 15801,
       "language": "Python",
       "topics": [
@@ -918,7 +918,7 @@
       "owner": "farion1231",
       "githubUrl": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "stars": 162823,
+      "stars": 162826,
       "forks": 10570,
       "language": "Rust",
       "topics": [
@@ -951,7 +951,7 @@
       "owner": "open-webui",
       "githubUrl": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161614,
+      "stars": 161613,
       "forks": 23433,
       "language": "Svelte",
       "topics": [
@@ -974,6 +974,19 @@
       "createdAt": "2023-10-06"
     },
     {
+      "repoId": 937253475,
+      "repoFullName": "anthropics/claude-code",
+      "name": "claude-code",
+      "owner": "anthropics",
+      "githubUrl": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "stars": 159929,
+      "forks": 24818,
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2025-02-22"
+    },
+    {
       "repoId": 132464395,
       "repoFullName": "snailclimb/javaguide",
       "name": "JavaGuide",
@@ -981,7 +994,7 @@
       "githubUrl": "https://github.com/Snailclimb/JavaGuide",
       "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
       "stars": 159928,
-      "forks": 46052,
+      "forks": 46051,
       "language": "JavaScript",
       "topics": [
         "agent",
@@ -1001,27 +1014,14 @@
       "createdAt": "2018-05-07"
     },
     {
-      "repoId": 937253475,
-      "repoFullName": "anthropics/claude-code",
-      "name": "claude-code",
-      "owner": "anthropics",
-      "githubUrl": "https://github.com/anthropics/claude-code",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "stars": 159924,
-      "forks": 24817,
-      "language": "TypeScript",
-      "topics": [],
-      "createdAt": "2025-02-22"
-    },
-    {
       "repoId": 111583593,
       "repoFullName": "genymobile/scrcpy",
       "name": "scrcpy",
       "owner": "Genymobile",
       "githubUrl": "https://github.com/Genymobile/scrcpy",
       "description": "Display and control your Android device",
-      "stars": 158710,
-      "forks": 14508,
+      "stars": 158711,
+      "forks": 14507,
       "language": "C",
       "topics": [
         "android",
@@ -1064,7 +1064,7 @@
       "owner": "github",
       "githubUrl": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 156415,
+      "stars": 156413,
       "forks": 14029,
       "language": "Python",
       "topics": [
@@ -1085,7 +1085,7 @@
       "owner": "Comfy-Org",
       "githubUrl": "https://github.com/Comfy-Org/ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 152244,
+      "stars": 152248,
       "forks": 18360,
       "language": "Python",
       "topics": [
@@ -1105,8 +1105,8 @@
       "owner": "langchain-ai",
       "githubUrl": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
-      "stars": 151010,
-      "forks": 25348,
+      "stars": 151011,
+      "forks": 25349,
       "language": "Python",
       "topics": [
         "agents",
@@ -1139,7 +1139,7 @@
       "owner": "harry0703",
       "githubUrl": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 150038,
+      "stars": 150043,
       "forks": 24260,
       "language": "Python",
       "topics": [
@@ -1167,8 +1167,8 @@
       "owner": "Shubhamsaboo",
       "githubUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 148719,
-      "forks": 21946,
+      "stars": 148725,
+      "forks": 21947,
       "language": "Python",
       "topics": [
         "agents",
@@ -1185,8 +1185,8 @@
       "owner": "iptv-org",
       "githubUrl": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stars": 147287,
-      "forks": 8790,
+      "stars": 147286,
+      "forks": 8791,
       "language": "TypeScript",
       "topics": [
         "iptv",
@@ -1220,7 +1220,7 @@
       "owner": "Ebony-Vinyl",
       "githubUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-      "stars": 100332,
+      "stars": 100339,
       "forks": 2921,
       "language": "JavaScript",
       "topics": [
@@ -1254,7 +1254,7 @@
       "owner": "storytold",
       "githubUrl": "https://github.com/storytold/photocraft",
       "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "stars": 85324,
+      "stars": 85326,
       "forks": 14793,
       "language": "Rust",
       "topics": [
@@ -1275,7 +1275,7 @@
       "owner": "ccch1mneyyy",
       "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "stars": 67639,
+      "stars": 67678,
       "forks": 2568,
       "language": "Dart",
       "topics": [
@@ -1300,8 +1300,8 @@
       "owner": "Niko1221",
       "githubUrl": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "stars": 66979,
-      "forks": 7492,
+      "stars": 66988,
+      "forks": 7493,
       "language": "C++",
       "topics": [],
       "createdAt": "2026-09-24"
@@ -1313,7 +1313,7 @@
       "owner": "Gathin23",
       "githubUrl": "https://github.com/Gathin23/cleanyourtv",
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "stars": 65723,
+      "stars": 65727,
       "forks": 8752,
       "language": "Python",
       "topics": [
@@ -1344,8 +1344,8 @@
       "owner": "storytold",
       "githubUrl": "https://github.com/storytold/craft-anything",
       "description": "Craft Anything: understand how any software works, and craft your own.",
-      "stars": 54487,
-      "forks": 10700,
+      "stars": 54491,
+      "forks": 10701,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-10-31"
@@ -1357,7 +1357,7 @@
       "owner": "yetone",
       "githubUrl": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "stars": 50815,
+      "stars": 50821,
       "forks": 4820,
       "language": "Go",
       "topics": [
@@ -1386,8 +1386,8 @@
       "owner": "BaaRai",
       "githubUrl": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stars": 47921,
-      "forks": 17286,
+      "stars": 47943,
+      "forks": 17291,
       "language": "Go",
       "topics": [
         "ai",
@@ -1420,8 +1420,8 @@
       "owner": "Donchitos",
       "githubUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-      "stars": 43884,
-      "forks": 5821,
+      "stars": 43886,
+      "forks": 5822,
       "language": "Shell",
       "topics": [
         "ai-agents",
@@ -1444,7 +1444,7 @@
       "owner": "Anil-matcha",
       "githubUrl": "https://github.com/Anil-matcha/Open-Generative-AI",
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-      "stars": 39613,
+      "stars": 39615,
       "forks": 7629,
       "language": "JavaScript",
       "topics": [
@@ -1468,8 +1468,8 @@
       "owner": "vorssaint",
       "githubUrl": "https://github.com/vorssaint/vorssaint-utils",
       "description": "Free and open-source macOS menu bar toolkit.",
-      "stars": 39383,
-      "forks": 2184,
+      "stars": 39387,
+      "forks": 2185,
       "language": "Swift",
       "topics": [
         "alt-tab",
@@ -1492,7 +1492,7 @@
       "owner": "KnifeLemon",
       "githubUrl": "https://github.com/KnifeLemon/Filee",
       "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
-      "stars": 38074,
+      "stars": 38079,
       "forks": 2151,
       "language": "C#",
       "topics": [
@@ -1526,7 +1526,7 @@
       "owner": "meta",
       "githubUrl": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
-      "stars": 36841,
+      "stars": 36845,
       "forks": 2853,
       "language": "TypeScript",
       "topics": [],
@@ -1539,8 +1539,8 @@
       "owner": "walidboulanouar",
       "githubUrl": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 36697,
-      "forks": 6227,
+      "stars": 36745,
+      "forks": 6232,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -1571,8 +1571,8 @@
       "owner": "wrong-nebula",
       "githubUrl": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 34359,
-      "forks": 2621,
+      "stars": 34383,
+      "forks": 2624,
       "language": "Rust",
       "topics": [
         "3d",
@@ -1606,7 +1606,7 @@
       "owner": "hypit-ai",
       "githubUrl": "https://github.com/hypit-ai/hypit",
       "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-      "stars": 33267,
+      "stars": 33268,
       "forks": 3992,
       "language": "TypeScript",
       "topics": [
@@ -1630,7 +1630,7 @@
       "owner": "dream-num",
       "githubUrl": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "stars": 32703,
+      "stars": 32702,
       "forks": 2856,
       "language": "TypeScript",
       "topics": [
@@ -1654,7 +1654,7 @@
       "owner": "heydamir",
       "githubUrl": "https://github.com/heydamir/unslop",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "stars": 32346,
+      "stars": 32351,
       "forks": 2178,
       "language": "JavaScript",
       "topics": [],
@@ -1667,8 +1667,8 @@
       "owner": "wheresryan22",
       "githubUrl": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "stars": 32127,
-      "forks": 2765,
+      "stars": 32131,
+      "forks": 2766,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -1685,7 +1685,7 @@
       "owner": "lemomo-ai",
       "githubUrl": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "stars": 31423,
+      "stars": 31425,
       "forks": 4207,
       "language": "JavaScript",
       "topics": [
@@ -1719,8 +1719,8 @@
       "owner": "google-research",
       "githubUrl": "https://github.com/google-research/harness2",
       "description": "",
-      "stars": 31149,
-      "forks": 3091,
+      "stars": 31170,
+      "forks": 3093,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-10-06"
@@ -1732,7 +1732,7 @@
       "owner": "guillaumemeyer",
       "githubUrl": "https://github.com/guillaumemeyer/watermarks-remover",
       "description": "A privacy-first app that strips AI watermarks from content you own.",
-      "stars": 30948,
+      "stars": 30949,
       "forks": 3432,
       "language": "Python",
       "topics": [
@@ -1756,8 +1756,8 @@
       "owner": "Ray-lea",
       "githubUrl": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "stars": 29692,
-      "forks": 992,
+      "stars": 29747,
+      "forks": 996,
       "language": "Rust",
       "topics": [
         "gpui",
@@ -1790,7 +1790,7 @@
       "owner": "DuarteSantos8",
       "githubUrl": "https://github.com/DuarteSantos8/openGym",
       "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-      "stars": 27162,
+      "stars": 27164,
       "forks": 3733,
       "language": "JavaScript",
       "topics": [
@@ -1808,30 +1808,30 @@
       "createdAt": "2026-07-18"
     },
     {
-      "repoId": 1140229822,
-      "repoFullName": "cursor/plugins",
-      "name": "plugins",
-      "owner": "cursor",
-      "githubUrl": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "stars": 26724,
-      "forks": 3065,
-      "language": "TypeScript",
-      "topics": [],
-      "createdAt": "2026-01-23"
-    },
-    {
       "repoId": 1500835946,
       "repoFullName": "anthropics/rattle",
       "name": "rattle",
       "owner": "anthropics",
       "githubUrl": "https://github.com/anthropics/rattle",
       "description": "",
-      "stars": 26669,
-      "forks": 2060,
+      "stars": 26757,
+      "forks": 2071,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-12-17"
+    },
+    {
+      "repoId": 1140229822,
+      "repoFullName": "cursor/plugins",
+      "name": "plugins",
+      "owner": "cursor",
+      "githubUrl": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 26731,
+      "forks": 3066,
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-01-23"
     },
     {
       "repoId": 1437814166,
@@ -1840,8 +1840,8 @@
       "owner": "anefzaoui",
       "githubUrl": "https://github.com/anefzaoui/misterdownloadmanager",
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-      "stars": 26185,
-      "forks": 2147,
+      "stars": 26189,
+      "forks": 2145,
       "language": "Rust",
       "topics": [
         "bittorrent-client",
@@ -1874,7 +1874,7 @@
       "owner": "deepseek-ai",
       "githubUrl": "https://github.com/deepseek-ai/dsh-superagent-prototype",
       "description": "Towards a More Autonomous Agent System",
-      "stars": 25642,
+      "stars": 25643,
       "forks": 3272,
       "language": "TypeScript",
       "topics": [],
@@ -1887,7 +1887,7 @@
       "owner": "Droid-Deck",
       "githubUrl": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stars": 25388,
+      "stars": 25389,
       "forks": 1302,
       "language": "Kotlin",
       "topics": [],
@@ -1900,7 +1900,7 @@
       "owner": "zhouxiaoka",
       "githubUrl": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "stars": 24717,
+      "stars": 24718,
       "forks": 3155,
       "language": "Python",
       "topics": [
@@ -1924,7 +1924,7 @@
       "owner": "Zagitta",
       "githubUrl": "https://github.com/Zagitta/gpu-unlock",
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-      "stars": 24432,
+      "stars": 24433,
       "forks": 2524,
       "language": "C",
       "topics": [],
@@ -1937,8 +1937,8 @@
       "owner": "storytold",
       "githubUrl": "https://github.com/storytold/pdfcraft",
       "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
-      "stars": 24096,
-      "forks": 8149,
+      "stars": 24098,
+      "forks": 8150,
       "language": "Rust",
       "topics": [
         "document-processing",
@@ -1959,7 +1959,7 @@
       "owner": "tangency-labs",
       "githubUrl": "https://github.com/tangency-labs/solidcraft",
       "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-      "stars": 22382,
+      "stars": 22383,
       "forks": 3263,
       "language": "Rust",
       "topics": [
@@ -1982,8 +1982,8 @@
       "owner": "twobirdsfly",
       "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "stars": 21888,
-      "forks": 2180,
+      "stars": 21965,
+      "forks": 2186,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-10-11"
@@ -1995,7 +1995,7 @@
       "owner": "openai",
       "githubUrl": "https://github.com/openai/math",
       "description": "",
-      "stars": 21830,
+      "stars": 21833,
       "forks": 2311,
       "language": "Lean",
       "topics": [],
@@ -2008,8 +2008,8 @@
       "owner": "Koimsurai",
       "githubUrl": "https://github.com/Koimsurai/Arke",
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "stars": 21690,
-      "forks": 881,
+      "stars": 21726,
+      "forks": 883,
       "language": "Rust",
       "topics": [
         "file-explorer",
@@ -2028,7 +2028,7 @@
       "owner": "janestreet",
       "githubUrl": "https://github.com/janestreet/agent_skills",
       "description": "Agent skills",
-      "stars": 20931,
+      "stars": 20937,
       "forks": 1452,
       "language": null,
       "topics": [],
@@ -2041,8 +2041,8 @@
       "owner": "JuneYaooo",
       "githubUrl": "https://github.com/JuneYaooo/rea-video",
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "stars": 20703,
-      "forks": 2913,
+      "stars": 20709,
+      "forks": 2914,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -2073,8 +2073,8 @@
       "owner": "kingcharleslzy-ai",
       "githubUrl": "https://github.com/kingcharleslzy-ai/dsh-purge",
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "stars": 20642,
-      "forks": 6219,
+      "stars": 20644,
+      "forks": 6218,
       "language": "JavaScript",
       "topics": [
         "agent-tools",
@@ -2098,8 +2098,8 @@
       "owner": "storytold",
       "githubUrl": "https://github.com/storytold/filmcraft",
       "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
-      "stars": 20167,
-      "forks": 7932,
+      "stars": 20166,
+      "forks": 7933,
       "language": "Rust",
       "topics": [
         "art",
@@ -2118,7 +2118,7 @@
       "owner": "storytold",
       "githubUrl": "https://github.com/storytold/wordcraft",
       "description": "WordCraft: an open-source, clean-room word processor in pure Rust",
-      "stars": 19543,
+      "stars": 19545,
       "forks": 5406,
       "language": "Rust",
       "topics": [],
@@ -2131,7 +2131,7 @@
       "owner": "ersinkoc",
       "githubUrl": "https://github.com/ersinkoc/phonebox",
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
-      "stars": 18734,
+      "stars": 18738,
       "forks": 1844,
       "language": "JavaScript",
       "topics": [
@@ -2165,7 +2165,7 @@
       "owner": "amosblomqvist",
       "githubUrl": "https://github.com/amosblomqvist/learnharness",
       "description": "Agent harness for learning difficult things.",
-      "stars": 18670,
+      "stars": 18673,
       "forks": 2172,
       "language": "TypeScript",
       "topics": [],
@@ -2178,7 +2178,7 @@
       "owner": "google-labs-code",
       "githubUrl": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "stars": 18588,
+      "stars": 18589,
       "forks": 1812,
       "language": "TypeScript",
       "topics": [],
@@ -2191,7 +2191,7 @@
       "owner": "libracoder",
       "githubUrl": "https://github.com/libracoder/kiri",
       "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
-      "stars": 18562,
+      "stars": 18564,
       "forks": 927,
       "language": "Rust",
       "topics": [
@@ -2248,8 +2248,8 @@
       "owner": "tiann",
       "githubUrl": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
-      "stars": 17809,
-      "forks": 2027,
+      "stars": 17818,
+      "forks": 2028,
       "language": "C++",
       "topics": [
         "android",
@@ -2265,7 +2265,7 @@
       "owner": "erkamyaman",
       "githubUrl": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "stars": 17772,
+      "stars": 17775,
       "forks": 1501,
       "language": "Rust",
       "topics": [
@@ -2299,7 +2299,7 @@
       "owner": "storytold",
       "githubUrl": "https://github.com/storytold/lightcraft",
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
-      "stars": 17123,
+      "stars": 17122,
       "forks": 6383,
       "language": "Rust",
       "topics": [
@@ -2319,8 +2319,8 @@
       "owner": "gelenmedya",
       "githubUrl": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "stars": 17014,
-      "forks": 1003,
+      "stars": 17045,
+      "forks": 1005,
       "language": "Rust",
       "topics": [
         "archive-manager",
@@ -2353,7 +2353,7 @@
       "owner": "CopilotKit",
       "githubUrl": "https://github.com/CopilotKit/OpenBot",
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "stars": 16617,
+      "stars": 16618,
       "forks": 2120,
       "language": "TypeScript",
       "topics": [
@@ -2374,8 +2374,8 @@
       "owner": "skuza-oss",
       "githubUrl": "https://github.com/skuza-oss/vodka",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "stars": 16298,
-      "forks": 1929,
+      "stars": 16310,
+      "forks": 1932,
       "language": "HLSL",
       "topics": [],
       "createdAt": "2026-12-06"
@@ -2387,8 +2387,8 @@
       "owner": "l0ng-ai",
       "githubUrl": "https://github.com/l0ng-ai/openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "stars": 16028,
-      "forks": 1575,
+      "stars": 16033,
+      "forks": 1576,
       "language": "TypeScript",
       "topics": [
         "code-editor",
@@ -2416,7 +2416,7 @@
       "owner": "horizon-rust",
       "githubUrl": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
-      "stars": 15453,
+      "stars": 15455,
       "forks": 2603,
       "language": "Rust",
       "topics": [
@@ -2440,7 +2440,7 @@
       "owner": "Minireel",
       "githubUrl": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stars": 15130,
+      "stars": 15132,
       "forks": 10001,
       "language": "Rust",
       "topics": [
@@ -2460,11 +2460,24 @@
       "owner": "pengchujin",
       "githubUrl": "https://github.com/pengchujin/aerial-tv",
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-      "stars": 15123,
+      "stars": 15126,
       "forks": 1309,
       "language": "Kotlin",
       "topics": [],
       "createdAt": "2026-10-20"
+    },
+    {
+      "repoId": 1503277210,
+      "repoFullName": "the-shop/mitnc",
+      "name": "mitnc",
+      "owner": "the-shop",
+      "githubUrl": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "stars": 14944,
+      "forks": 395,
+      "language": null,
+      "topics": [],
+      "createdAt": "2026-12-19"
     },
     {
       "repoId": 1385817306,
@@ -2480,27 +2493,14 @@
       "createdAt": "2026-09-24"
     },
     {
-      "repoId": 1503277210,
-      "repoFullName": "the-shop/mitnc",
-      "name": "mitnc",
-      "owner": "the-shop",
-      "githubUrl": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "stars": 14744,
-      "forks": 389,
-      "language": null,
-      "topics": [],
-      "createdAt": "2026-12-19"
-    },
-    {
       "repoId": 720999514,
       "repoFullName": "kunkundi/crossdesk",
       "name": "crossdesk",
       "owner": "kunkundi",
       "githubUrl": "https://github.com/kunkundi/crossdesk",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "stars": 14544,
-      "forks": 1577,
+      "stars": 14547,
+      "forks": 1578,
       "language": "C++",
       "topics": [
         "rtc",
@@ -2523,8 +2523,8 @@
       "owner": "rokartur",
       "githubUrl": "https://github.com/rokartur/rscode",
       "description": "Visual Studio Code, rebuilt in Rust",
-      "stars": 14239,
-      "forks": 858,
+      "stars": 14244,
+      "forks": 860,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-11-25"
@@ -2536,7 +2536,7 @@
       "owner": "microsoft",
       "githubUrl": "https://github.com/microsoft/FreeHand",
       "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-      "stars": 13900,
+      "stars": 13899,
       "forks": 1161,
       "language": "Python",
       "topics": [
@@ -2557,7 +2557,7 @@
       "owner": "patch-gg",
       "githubUrl": "https://github.com/patch-gg/pixelfx",
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "stars": 13488,
+      "stars": 13489,
       "forks": 1680,
       "language": "JavaScript",
       "topics": [
@@ -2579,8 +2579,8 @@
       "owner": "wangzan101",
       "githubUrl": "https://github.com/wangzan101/Mika",
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "stars": 11881,
-      "forks": 2647,
+      "stars": 11882,
+      "forks": 2648,
       "language": "Kotlin",
       "topics": [
         "accessibility",
@@ -2674,7 +2674,7 @@
       "githubUrl": "https://github.com/unclebob/ub-mode",
       "description": "",
       "stars": 9596,
-      "forks": 566,
+      "forks": 567,
       "language": null,
       "topics": [],
       "createdAt": "2026-10-25"
@@ -2686,7 +2686,7 @@
       "owner": "valentderah",
       "githubUrl": "https://github.com/valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "stars": 9326,
+      "stars": 9327,
       "forks": 744,
       "language": "C",
       "topics": [
@@ -2705,7 +2705,7 @@
       "owner": "4lwayz",
       "githubUrl": "https://github.com/4lwayz/portwatch-vi",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "stars": 9245,
+      "stars": 9246,
       "forks": 306,
       "language": "JavaScript",
       "topics": [],
@@ -2718,8 +2718,8 @@
       "owner": "HKUDS",
       "githubUrl": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 8728,
-      "forks": 837,
+      "stars": 8735,
+      "forks": 838,
       "language": "JavaScript",
       "topics": [
         "agentic-ai",
@@ -2742,7 +2742,7 @@
       "owner": "51bodila",
       "githubUrl": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 8278,
+      "stars": 8280,
       "forks": 900,
       "language": "Python",
       "topics": [
@@ -2769,8 +2769,8 @@
       "owner": "mxhm11cr",
       "githubUrl": "https://github.com/mxhm11cr/WSM",
       "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-      "stars": 8106,
-      "forks": 518,
+      "stars": 8108,
+      "forks": 520,
       "language": "C++",
       "topics": [],
       "createdAt": "2026-12-02"
@@ -2782,7 +2782,7 @@
       "owner": "EL4CTEO",
       "githubUrl": "https://github.com/EL4CTEO/fast-anything",
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-      "stars": 8094,
+      "stars": 8095,
       "forks": 648,
       "language": "Rust",
       "topics": [
@@ -2806,8 +2806,8 @@
       "owner": "jonathanmuller",
       "githubUrl": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "stars": 7985,
-      "forks": 977,
+      "stars": 8024,
+      "forks": 983,
       "language": "C",
       "topics": [],
       "createdAt": "2026-12-17"
@@ -2856,7 +2856,7 @@
       "owner": "saadkamal",
       "githubUrl": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 6711,
+      "stars": 6723,
       "forks": 969,
       "language": "JavaScript",
       "topics": [
@@ -2890,7 +2890,7 @@
       "owner": "ACE-Music",
       "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 6613,
+      "stars": 6634,
       "forks": 333,
       "language": "Python",
       "topics": [
@@ -2920,14 +2920,32 @@
       "createdAt": "2026-11-12"
     },
     {
+      "repoId": 1504742978,
+      "repoFullName": "chipbeeregister/lossless-scaling-2026",
+      "name": "Lossless-Scaling-2026",
+      "owner": "ChipBeeRegister",
+      "githubUrl": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "stars": 5679,
+      "forks": 1,
+      "language": "HTML",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "createdAt": "2026-12-20"
+    },
+    {
       "repoId": 1498030094,
       "repoFullName": "azakhary/humanoit",
       "name": "humanoit",
       "owner": "azakhary",
       "githubUrl": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 5603,
-      "forks": 838,
+      "stars": 5617,
+      "forks": 841,
       "language": "JavaScript",
       "topics": [],
       "createdAt": "2026-12-15"
@@ -2939,7 +2957,7 @@
       "owner": "RitOnchain",
       "githubUrl": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4756,
+      "stars": 4757,
       "forks": 706,
       "language": "Python",
       "topics": [
@@ -2955,7 +2973,7 @@
       "owner": "lymvista",
       "githubUrl": "https://github.com/lymvista/DeskDive",
       "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 4615,
+      "stars": 4619,
       "forks": 502,
       "language": "Rust",
       "topics": [
@@ -3007,8 +3025,8 @@
       "owner": "Misakago",
       "githubUrl": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "stars": 3798,
-      "forks": 435,
+      "stars": 3799,
+      "forks": 436,
       "language": "TypeScript",
       "topics": [
         "2d-animation",
@@ -3039,7 +3057,7 @@
       "owner": "QwenLM",
       "githubUrl": "https://github.com/QwenLM/Qwen-SVG",
       "description": "",
-      "stars": 3725,
+      "stars": 3730,
       "forks": 174,
       "language": null,
       "topics": [],
@@ -3052,7 +3070,7 @@
       "owner": "anshpay",
       "githubUrl": "https://github.com/anshpay/simbox",
       "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
-      "stars": 3722,
+      "stars": 3723,
       "forks": 342,
       "language": "Python",
       "topics": [
@@ -3072,31 +3090,13 @@
       "createdAt": "2026-12-08"
     },
     {
-      "repoId": 1504742978,
-      "repoFullName": "chipbeeregister/lossless-scaling-2026",
-      "name": "Lossless-Scaling-2026",
-      "owner": "ChipBeeRegister",
-      "githubUrl": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "stars": 3361,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [
-        "lossless-scal-download",
-        "lossless-scaling-3-dlss4-unl-2026",
-        "lossless-scaling-git-version",
-        "lossless-scaling-patched"
-      ],
-      "createdAt": "2026-12-20"
-    },
-    {
       "repoId": 1491482026,
       "repoFullName": "ritonchain/awesome-free-ai-apis",
       "name": "awesome-free-ai-apis",
       "owner": "RitOnchain",
       "githubUrl": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": 3307,
+      "stars": 3310,
       "forks": 398,
       "language": "Python",
       "topics": [
@@ -3112,7 +3112,7 @@
       "owner": "anomalyco",
       "githubUrl": "https://github.com/anomalyco/blood",
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "stars": 2732,
+      "stars": 2735,
       "forks": 33,
       "language": null,
       "topics": [
@@ -3133,7 +3133,7 @@
       "owner": "future-agi",
       "githubUrl": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": 2508,
+      "stars": 2510,
       "forks": 90,
       "language": "TypeScript",
       "topics": [
@@ -3149,27 +3149,14 @@
       "createdAt": "2026-12-10"
     },
     {
-      "repoId": 1492916537,
-      "repoFullName": "petergpt/cpp-3d-styles",
-      "name": "cpp-3d-styles",
-      "owner": "petergpt",
-      "githubUrl": "https://github.com/petergpt/cpp-3d-styles",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "stars": 2501,
-      "forks": 340,
-      "language": "C++",
-      "topics": [],
-      "createdAt": "2026-12-11"
-    },
-    {
       "repoId": 1502548912,
       "repoFullName": "bndrwe/bob",
       "name": "bob",
       "owner": "Bndrwe",
       "githubUrl": "https://github.com/Bndrwe/bob",
       "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
-      "stars": 2496,
-      "forks": 215,
+      "stars": 2503,
+      "forks": 217,
       "language": "Python",
       "topics": [
         "3d",
@@ -3186,14 +3173,27 @@
       "createdAt": "2026-12-18"
     },
     {
+      "repoId": 1492916537,
+      "repoFullName": "petergpt/cpp-3d-styles",
+      "name": "cpp-3d-styles",
+      "owner": "petergpt",
+      "githubUrl": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "stars": 2502,
+      "forks": 340,
+      "language": "C++",
+      "topics": [],
+      "createdAt": "2026-12-11"
+    },
+    {
       "repoId": 1493178280,
       "repoFullName": "lostfnm/hotd0g",
       "name": "hotd0g",
       "owner": "lostfnm",
       "githubUrl": "https://github.com/lostfnm/hotd0g",
       "description": "",
-      "stars": 2442,
-      "forks": 439,
+      "stars": 2443,
+      "forks": 438,
       "language": "Objective-C",
       "topics": [],
       "createdAt": "2026-12-11"
@@ -3205,7 +3205,7 @@
       "owner": "SirilLM",
       "githubUrl": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": 2412,
+      "stars": 2415,
       "forks": 289,
       "language": "JavaScript",
       "topics": [],
@@ -3218,7 +3218,7 @@
       "owner": "erkamyaman",
       "githubUrl": "https://github.com/erkamyaman/sleepytoken",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 2364,
+      "stars": 2366,
       "forks": 221,
       "language": "Rust",
       "topics": [
@@ -3259,8 +3259,8 @@
       "owner": "emberian",
       "githubUrl": "https://github.com/emberian/swarmholler",
       "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "stars": 2088,
-      "forks": 228,
+      "stars": 2094,
+      "forks": 229,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-12-16"
@@ -3272,8 +3272,8 @@
       "owner": "stencil-hq",
       "githubUrl": "https://github.com/stencil-hq/tern",
       "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-      "stars": 1872,
-      "forks": 165,
+      "stars": 1906,
+      "forks": 166,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -3295,7 +3295,7 @@
       "owner": "nexu-io",
       "githubUrl": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "stars": 1845,
+      "stars": 1852,
       "forks": 384,
       "language": "TypeScript",
       "topics": [
@@ -3342,7 +3342,7 @@
       "owner": "khanhduytran0",
       "githubUrl": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "stars": 1737,
+      "stars": 1748,
       "forks": 304,
       "language": "Python",
       "topics": [],
@@ -3355,7 +3355,7 @@
       "owner": "warpdotdev",
       "githubUrl": "https://github.com/warpdotdev/open-factory-spec",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "stars": 1728,
+      "stars": 1730,
       "forks": 130,
       "language": null,
       "topics": [
@@ -3376,8 +3376,8 @@
       "owner": "TiElixir",
       "githubUrl": "https://github.com/TiElixir/blender-anything",
       "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 1661,
-      "forks": 121,
+      "stars": 1664,
+      "forks": 122,
       "language": "Python",
       "topics": [
         "3d-reconstruction",
@@ -3418,8 +3418,8 @@
       "owner": "huami1314",
       "githubUrl": "https://github.com/huami1314/Facet",
       "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-      "stars": 1475,
-      "forks": 107,
+      "stars": 1478,
+      "forks": 106,
       "language": "Swift",
       "topics": [],
       "createdAt": "2026-12-12"
@@ -3431,7 +3431,7 @@
       "owner": "51bodila",
       "githubUrl": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "stars": 1453,
+      "stars": 1456,
       "forks": 85,
       "language": "PowerShell",
       "topics": [],
@@ -3524,7 +3524,7 @@
       "owner": "cayden970207",
       "githubUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-      "stars": 1313,
+      "stars": 1314,
       "forks": 148,
       "language": "Python",
       "topics": [
@@ -3561,7 +3561,7 @@
       "owner": "IA-pour-adultes",
       "githubUrl": "https://github.com/IA-pour-adultes/ai-best-video-tool",
       "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "stars": 1241,
+      "stars": 1240,
       "forks": 0,
       "language": null,
       "topics": [
@@ -3576,7 +3576,7 @@
       "owner": "zhenbai123",
       "githubUrl": "https://github.com/zhenbai123/GPT-code-video-skills",
       "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "stars": 1236,
+      "stars": 1237,
       "forks": 147,
       "language": "Python",
       "topics": [],
@@ -3589,7 +3589,7 @@
       "owner": "museaigen",
       "githubUrl": "https://github.com/museaigen/awesome-muse-prompts",
       "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
-      "stars": 1225,
+      "stars": 1232,
       "forks": 162,
       "language": null,
       "topics": [
@@ -3610,7 +3610,7 @@
       "owner": "51bodila",
       "githubUrl": "https://github.com/51bodila/awesome-chatgpt-trading",
       "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "stars": 1214,
+      "stars": 1215,
       "forks": 141,
       "language": "Python",
       "topics": [
@@ -3640,8 +3640,8 @@
       "owner": "O2eg",
       "githubUrl": "https://github.com/O2eg/prompt-and-agent-engineering",
       "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "stars": 1211,
-      "forks": 12,
+      "stars": 1214,
+      "forks": 13,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -3664,7 +3664,7 @@
       "owner": "web-casa",
       "githubUrl": "https://github.com/web-casa/divemakeup",
       "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "stars": 1206,
+      "stars": 1207,
       "forks": 84,
       "language": "Go",
       "topics": [
@@ -3692,35 +3692,30 @@
       "createdAt": "2026-12-17"
     },
     {
+      "repoId": 1499332805,
+      "repoFullName": "guangyiding/oppo-pad-mini-macos-release",
+      "name": "OPPO-Pad-Mini-macOS-Release",
+      "owner": "GuangYiDing",
+      "githubUrl": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "stars": 1198,
+      "forks": 212,
+      "language": "C++",
+      "topics": [],
+      "createdAt": "2026-12-16"
+    },
+    {
       "repoId": 1492410748,
       "repoFullName": "deepcybo-physai/360-jepa",
       "name": "360-JEPA",
       "owner": "DeepCybo-PhysAI",
       "githubUrl": "https://github.com/DeepCybo-PhysAI/360-JEPA",
       "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
-      "stars": 1188,
+      "stars": 1192,
       "forks": 209,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-12-11"
-    },
-    {
-      "repoId": 1498891528,
-      "repoFullName": "yushu-ing/macoverseas",
-      "name": "MacOverseas",
-      "owner": "yushu-ing",
-      "githubUrl": "https://github.com/yushu-ing/MacOverseas",
-      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
-      "stars": 1183,
-      "forks": 93,
-      "language": "Swift",
-      "topics": [
-        "cat-app",
-        "liquid-glass",
-        "macos",
-        "swiftui"
-      ],
-      "createdAt": "2026-12-16"
     },
     {
       "repoId": 1503702522,
@@ -3729,8 +3724,8 @@
       "owner": "Sudhendra",
       "githubUrl": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": 1161,
-      "forks": 333,
+      "stars": 1190,
+      "forks": 339,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -3747,28 +3742,22 @@
       "createdAt": "2026-12-19"
     },
     {
-      "repoId": 1493270971,
-      "repoFullName": "shintokosei/opusetta",
-      "name": "Opusetta",
-      "owner": "ShintoKosei",
-      "githubUrl": "https://github.com/ShintoKosei/Opusetta",
-      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-      "stars": 1134,
-      "forks": 102,
-      "language": "Kotlin",
+      "repoId": 1498891528,
+      "repoFullName": "yushu-ing/macoverseas",
+      "name": "MacOverseas",
+      "owner": "yushu-ing",
+      "githubUrl": "https://github.com/yushu-ing/MacOverseas",
+      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "stars": 1185,
+      "forks": 93,
+      "language": "Swift",
       "topics": [
-        "android",
-        "claude",
-        "jetpack-compose",
-        "kotlin",
-        "libxposed",
-        "lsposed",
-        "miuix",
-        "privacy",
-        "region-spoofing",
-        "xposed"
+        "cat-app",
+        "liquid-glass",
+        "macos",
+        "swiftui"
       ],
-      "createdAt": "2026-12-11"
+      "createdAt": "2026-12-16"
     }
   ]
 }

@@ -1,5 +1,16 @@
 [
   {
+    "issueKey": "2026-12-21",
+    "title": "2026年12月第3周",
+    "publishedDate": "2026-12-21",
+    "periodLabel": "2026.12.14-2026.12.21",
+    "sourceRepo": "self-snapshot",
+    "sourcePath": "data/snapshots/2026-12-21.json",
+    "sourceUrl": "",
+    "projectCount": 20,
+    "importedAt": "2026-12-21T05:58:44.116Z"
+  },
+  {
     "issueKey": "2026-12-14",
     "title": "2026年12月第2周",
     "publishedDate": "2026-12-14",
