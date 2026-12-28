@@ -1,5 +1,17 @@
 [
   {
+    "id": "1798441602694-nr8rp6",
+    "runAt": "2026-12-28T07:06:36.860Z",
+    "triggerType": "schedule",
+    "status": "success",
+    "issueKey": "2026-12-28",
+    "issueTitle": "2026年12月第4周",
+    "projectsTotal": 20,
+    "projectsAdded": 6,
+    "projectsUpdated": 14,
+    "message": "成功导入 2026年12月第4周（共 20 个项目，新增 6，更新 14）"
+  },
+  {
     "id": "1797832727239-brfbqd",
     "runAt": "2026-12-21T05:58:44.116Z",
     "triggerType": "schedule",
